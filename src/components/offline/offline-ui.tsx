@@ -10,7 +10,7 @@ function offlineMessage(supported: boolean, coreReady: boolean): string {
   if (!supported)
     return "You're offline. Offline access isn't available in this browser or window, so only the page you have open keeps working. Your progress is still saved on this device.";
   return coreReady
-    ? "You're offline. Saved screens, practice, flashcards and exams keep working, and your progress is saved on this device. The AI tutor needs internet; the built-in tutor works."
+    ? "You're offline. Saved screens, practice, flashcards and exams keep working, and your progress is saved on this device. Videos and the AI tutor need internet; the notes and the built-in tutor work."
     : "You're offline. This page keeps working and your progress is saved on this device. Other pages need to be saved first: Settings → Offline access.";
 }
 

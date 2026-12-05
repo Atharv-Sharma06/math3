@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LessonView } from "@/components/lesson/lesson-view";
+import { getNotes } from "@/content/notes";
 import { LESSONS, getLesson } from "@/lib/curriculum";
 
 type Props = { params: Promise<{ lessonId: string }> };
@@ -20,5 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function LessonPage({ params }: Props) {
   const { lessonId } = await params;
   if (!getLesson(lessonId)) notFound();
-  return <LessonView lessonId={lessonId} />;
+  // Only the main video and the note id cross to the client, not the whole note.
+  const note = getNotes(lessonId);
+  return <LessonView lessonId={lessonId} notes={note ? { noteId: note.id, video: note.videos[0] } : undefined} />;
 }

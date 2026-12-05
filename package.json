@@ -12,6 +12,8 @@
     "test:watch": "vitest",
     "test:e2e": "playwright test",
     "verify:questions": "vitest run src/lib/questions",
+    "notes:index": "node scripts/gen-notes-index.mjs",
+    "notes:videos": "node scripts/verify-note-videos.mjs",
     "postbuild": "node scripts/build-offline-manifest.mjs"
   },
   "dependencies": {

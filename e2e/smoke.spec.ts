@@ -1,4 +1,10 @@
 import { expect, test, type Page } from "@playwright/test";
+import { stubYouTube } from "./helpers";
+
+// Lesson pages show a video thumbnail; keep the tests off YouTube.
+test.beforeEach(async ({ page }) => {
+  await stubYouTube(page);
+});
 
 const ROUTES = [
   "/",

@@ -350,6 +350,25 @@ export default function SourcesPage() {
       </Section>
 
       <Section
+        id="notes-videos"
+        title="Notes from scratch and videos"
+        intro="The Notes pages are written for a student starting from zero. They are original explanations that follow Mr. Gloade's lessons and notation; the 18 &ldquo;Math from zero&rdquo; topics before Unit 1 are extra material, not part of his course."
+      >
+        <ul className="grid gap-2 text-[14px] leading-relaxed text-fg-2">
+          <li>
+            Every video is by <ExtLink href="https://www.youtube.com/@TheOrganicChemistryTutor">The Organic Chemistry Tutor</ExtLink> on YouTube, chosen
+            by matching the topic against the channel&apos;s video titles and descriptions. Each one was checked to be public, playable without a channel
+            membership and allowed to be embedded. The videos themselves were not watched, so each note says what a video covers based on its title and
+            description.
+          </li>
+          <li>
+            Videos play from YouTube (using its privacy-enhanced youtube-nocookie.com player) only after you press play; the thumbnail is loaded from
+            YouTube when a notes page opens. Videos need an internet connection; the notes work offline.
+          </li>
+        </ul>
+      </Section>
+
+      <Section
         id="gaps"
         title="Coverage gaps and supplemental content"
         intro="Topics the teacher's materials do not cover, or cover only briefly, but that the course standards or the end-of-course exam can reach. Lessons, practice and flashcards for these are added and labeled supplemental so you can tell them apart from what was taught in class."

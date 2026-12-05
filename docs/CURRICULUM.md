@@ -102,6 +102,37 @@ linear equations, factoring, radicals, the Pythagorean theorem) are supplemental
 prerequisites. They power **Fix my weaknesses**: repeated sign errors route to sign
 and distribution drills, not to a whole unit.
 
+## Notes from scratch and videos
+
+The **Notes** section (`/notes`, content in `src/content/notes/`) has one page per
+topic, written for a student who knows no math:
+
+- 18 **"Math from zero"** pages (`src/lib/curriculum/foundations.ts`), from what a
+  number is through basic statistics. They are supplemental: the teacher's materials
+  assume this background and don't teach it.
+- One page for each of the 64 lessons. Each page follows its lesson and the
+  teacher's notes, but starts from definitions and goes more slowly.
+
+Every equation on a notes page is shown with its name, a plain-English reading,
+what each symbol means, when to use it and a worked example. Each page also lists
+all of its equations in one place, and ends with a summary review table.
+
+Each page links 1–3 videos from **The Organic Chemistry Tutor**, a third-party YouTube
+channel that is not affiliated with the teacher or NCDPI. How they were chosen:
+
+- Picked from the channel's full upload list by title match to the topic.
+- Each one is checked by `npm run notes:videos`. A video passes only if YouTube's
+  oEmbed endpoint lists the channel as its author and it actually starts playing in
+  an embedded player. That rules out private, removed, non-embeddable and
+  members-only videos. The script writes `src/content/notes/videos.verified.json`,
+  and the notes test checks every video's title and length against that list.
+- The videos were not watched. The sentence under each video, saying why it's there,
+  is based on its title and description. A video can teach a method in a different
+  order or with different names from the class, so the notes page is the reference.
+
+Videos load only when the student presses play, using `youtube-nocookie.com`. They
+need internet; the notes work offline.
+
 ## Exams
 
 - **Midterm:** Units 1–3. This follows the student's study guide as described in the

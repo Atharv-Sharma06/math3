@@ -47,7 +47,7 @@ The y-intercept is a point on the y-axis: write it as $(0,6)$, not as a zero lik
     {
       id: "turning-points",
       title: "Turning points and local extrema",
-      body: r`A bounce at a zero is itself a local extremum: it touches the axis and turns around. Between two simple zeros the graph must turn around once to come back to the axis. A flat (odd multiplicity at least 3) zero is **not** a turning point.
+      body: r`A bounce at a zero is itself a local extremum: it touches the axis and turns around. Between two simple zeros the graph must turn around at least once (usually exactly once) to come back to the axis. A flat (odd multiplicity at least 3) zero is **not** a turning point.
 
 A degree-$n$ polynomial has at most $n-1$ turning points. Mr. Gloade uses a graphing calculator to find the extremum coordinates and rounds to 3 decimals.`,
       visual: {
@@ -211,7 +211,7 @@ The domain of a polynomial is always $(-\infty,\infty)$. The range is $(-\infty,
     },
     {
       mistake: r`Putting a local max or min at a simple zero.`,
-      why: r`At a simple zero the graph passes straight through the axis. Between two simple zeros the graph must turn around once.`,
+      why: r`At a simple zero the graph passes straight through the axis. Between two simple zeros the graph must turn around at least once (usually exactly once).`,
       fix: r`Look for extrema between zeros, and at bounce zeros.`,
     },
   ],

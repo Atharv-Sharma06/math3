@@ -18,6 +18,7 @@ import { fileURLToPath } from "node:url";
 export const CORE_ROUTES = [
   "/",
   "/curriculum",
+  "/notes",
   "/practice",
   "/exams",
   "/exams/take",

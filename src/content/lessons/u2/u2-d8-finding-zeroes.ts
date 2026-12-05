@@ -217,8 +217,8 @@ Complex zeros are not x-intercepts and are not points $(x,0)$ on the real graph.
       id: "factoring-error",
     },
     {
-      mistake: r`Forgetting the GCF, so the quadratic formula runs on the wrong coefficients (for example on $8x^3+1000$).`,
-      why: r`The pattern requires perfect cubes. Without removing the 8, $a$ and $b$ are wrong.`,
+      mistake: r`Skipping the GCF, so the cubes pattern runs on bigger numbers or is not allowed at all (for example $8x^3+1000$ or $2x^3+54$).`,
+      why: r`Without pulling out the 8, you must write $(2x)^3+10^3$ and get $(2x+10)(4x^2-20x+100)$, which is easy to botch and still has a common factor. In $2x^3+54$ the $2$ is not a perfect cube, so the pattern fails until it is removed.`,
       fix: r`Factor out the GCF first: $8(x^3+125)$.`,
     },
     {

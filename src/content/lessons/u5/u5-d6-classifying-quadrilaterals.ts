@@ -78,7 +78,7 @@ A figure with four congruent sides and four right angles is a square, and also a
             ["Trapezoid", "Sometimes", "Sometimes", "Never", "Never"],
             ["Isosceles trapezoid", "Always", "Sometimes", "Never", "Never"],
           ],
-          "Sometimes means: only for a special case (a rhombus has congruent diagonals only when it is a square). Bisect the angles means each diagonal bisects the two angles at its ends.",
+          "Sometimes means: only for a special case (a rhombus has congruent diagonals only when it is a square). Bisect the angles means both diagonals each bisect the two angles at their ends. A kite has one diagonal that does this, so its entry is Never.",
         ),
       },
       callout: { tone: "warning", text: r`This chart corrects three entries on the Day 6 summary sheet. See the corrections section.` },

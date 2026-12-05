@@ -50,6 +50,7 @@ describe("dashboard", () => {
     expect(screen.getByText("Your progress will appear here")).toBeTruthy();
     expect(screen.getByRole("link", { name: /take the diagnostic/i }).getAttribute("href")).toBe("/diagnostic");
     expect(screen.getByRole("link", { name: /start unit 1/i })).toBeTruthy();
+    expect(screen.getByRole("link", { name: /start from zero/i }).getAttribute("href")).toBe("/notes");
     expect(screen.getByRole("button", { name: /set an exam date/i })).toBeTruthy();
     expect(screen.queryByText("Course mastery")).toBeNull();
     expect(screen.queryByText("Questions answered")).toBeNull();

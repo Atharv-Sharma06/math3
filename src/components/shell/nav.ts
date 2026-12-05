@@ -1,5 +1,6 @@
 import {
   BookOpen,
+  BookText,
   BrainCircuit,
   CalendarDays,
   ClipboardCheck,
@@ -28,6 +29,7 @@ export interface NavItem {
 export const NAV_ITEMS: readonly NavItem[] = [
   { id: "overview", label: "Overview", href: "/", icon: Home, chord: "o" },
   { id: "curriculum", label: "Curriculum", href: "/curriculum", icon: BookOpen, chord: "c", alsoActiveFor: ["/learn"] },
+  { id: "notes", label: "Notes", href: "/notes", icon: BookText, chord: "r" },
   { id: "practice", label: "Practice", href: "/practice", icon: PencilLine, chord: "p" },
   { id: "exams", label: "Exams", href: "/exams", icon: ClipboardCheck, chord: "e", alsoActiveFor: ["/diagnostic"] },
   { id: "flashcards", label: "Flashcards", href: "/flashcards", icon: Layers, chord: "f" },

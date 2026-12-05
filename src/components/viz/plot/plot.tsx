@@ -211,6 +211,15 @@ export function Plot({
   const axisY = yMin <= 0 && yMax >= 0 ? ctx.sy(0) : yMin > 0 ? height : 0;
   const axisX = xMin <= 0 && xMax >= 0 ? ctx.sx(0) : xMin > 0 ? 0 : width;
 
+  // Left margin: wide enough for the longest y-axis label drawn to the left of the
+  // axis (12-unit digits are about 7 units wide), so 4-digit labels like 1600 fit.
+  const yLabelX = Math.max(-4, Math.min(width - 4, axisX - 6));
+  const yLabelChars =
+    yTicks === "none" || !axes
+      ? 0
+      : Math.max(0, ...yLines.filter((v) => Math.abs(v) >= 1e-9 && Math.round(v / stepY) % everyY === 0).map((v) => fmtTick(v).length));
+  const padLeft = Math.max(28 * ts, yLabelChars * 7.1 * ts - yLabelX + 3);
+
   const handle = (fn?: (p: { x: number; y: number }, e: RPointerEvent<SVGSVGElement>) => void) =>
     fn
       ? (e: RPointerEvent<SVGSVGElement>) => {
@@ -223,7 +232,7 @@ export function Plot({
     <Ctx.Provider value={ctx}>
       <svg
         ref={setSvgEl}
-        viewBox={`${-28 * ctx.textScale} ${-14 * ctx.textScale} ${width + 42 * ctx.textScale} ${height + 40 * ctx.textScale}`}
+        viewBox={`${-padLeft} ${-14 * ctx.textScale} ${width + padLeft + 14 * ctx.textScale} ${height + 40 * ctx.textScale}`}
         className={cn("block h-auto w-full select-none touch-none text-fg", className)}
         role="figure"
         aria-label={title ?? "Coordinate graph"}

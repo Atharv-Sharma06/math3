@@ -132,6 +132,11 @@ function DashboardLoaded() {
 function FirstRun({ onAddExam }: { onAddExam: () => void }) {
   const options = [
     {
+      title: "Start from zero",
+      body: "New to math, or rusty? Notes and videos that start with numbers and build up to Math 3.",
+      href: "/notes",
+    },
+    {
       title: "Take the diagnostic",
       body: "Optional. A short check across the course to find where to start.",
       href: "/diagnostic",

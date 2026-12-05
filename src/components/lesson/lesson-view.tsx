@@ -40,10 +40,11 @@ import { MasteryBlock } from "./mastery-block";
 import { PracticeBlock } from "./practice-block";
 import { LessonRail } from "./rail";
 import { Sheet } from "./sheet";
+import { StartHere, type LessonNotesLink } from "./start-here";
 import { ToolsPanel } from "./tools-panel";
 import { useLessonTracking, useScrollSpy, useSectionTracking } from "./use-lesson-tracking";
 
-export function LessonView({ lessonId }: { lessonId: string }) {
+export function LessonView({ lessonId, notes }: { lessonId: string; notes?: LessonNotesLink }) {
   const lesson = getLesson(lessonId)!;
   const content = getLessonContent(lessonId);
   const unit = getUnit(lesson.unitId);
@@ -259,6 +260,7 @@ export function LessonView({ lessonId }: { lessonId: string }) {
               checksPassed={content ? content.checkpoints.filter((c) => progress?.checkpointsPassed.includes(c.id)).length : 0}
               checkTotal={content?.checkpoints.length ?? 0}
             />
+            {notes && <StartHere notes={notes} />}
 
             <Objectives items={content?.objectives.length ? content.objectives : lesson.objectives} />
 

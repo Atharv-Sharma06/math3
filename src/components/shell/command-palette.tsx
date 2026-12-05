@@ -3,6 +3,7 @@
 import { Command } from "cmdk";
 import { Dialog as RDialog } from "radix-ui";
 import {
+  BookText,
   Download,
   FlaskConical,
   FunctionSquare,
@@ -23,6 +24,7 @@ import { Kbd } from "@/components/ui/kbd";
 import { LESSONS, SKILLS, getUnit } from "@/lib/curriculum";
 import { LAB_TOOLS, VISUALS } from "@/lib/content/visuals";
 import { FORMULAS } from "@/content/formulas";
+import { NOTE_GROUPS, noteHref } from "@/lib/notes";
 import { cn } from "@/lib/utils";
 import { downloadProgress } from "./export-progress";
 import { useFocusMode } from "./focus-mode";
@@ -179,6 +181,20 @@ export function buildPaletteItems(): PaletteItem[] {
         ...l.objectives,
       ],
     });
+  }
+
+  for (const g of NOTE_GROUPS) {
+    for (const n of g.items) {
+      items.push({
+        key: `notes:${n.id}`,
+        group: "Notes from scratch",
+        title: n.title,
+        hint: `Notes · ${g.label}`,
+        icon: BookText,
+        href: noteHref(n.id),
+        keywords: ["notes", "video", "from scratch", "beginner", g.title, n.summary],
+      });
+    }
   }
 
   for (const s of SKILLS) {

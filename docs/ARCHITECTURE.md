@@ -90,6 +90,35 @@ e2e/                       Playwright browser tests
    state to IndexedDB (flushed on page hide). Export/import uses a zod-validated JSON
    file; an invalid file never overwrites local progress.
 
+## Notes from scratch
+
+`/notes` has one structured notes page per topic for a student who is assumed to know
+no math: the 18 "Math from zero" foundation topics (`lib/curriculum/foundations.ts`,
+supplemental) followed by every lesson in Mr. Gloade's order. The layout follows a
+structured-notes site: topic list on the left, notes in the middle, "On this page" on
+the right.
+
+- **Content** lives in `src/content/notes/<unit>/<id>.ts` as `TopicNotes`
+  (`lib/content/notes-types.ts`): headed sections and subsections made of blocks
+  (text, lists, key-word definitions, equations, worked examples, tables, callouts,
+  visuals and "try it" checks), a summary review table and 1–3 videos.
+  `npm run notes:index` regenerates `src/content/notes/index.ts`.
+- **Equations.** Each equation block has the equation read in words and every symbol
+  explained. The page gathers them into "Every equation on this page". For a course
+  topic, the test requires every formula the interactive lesson uses (`formulaIds`)
+  to appear as an explained equation.
+- **Videos** are by The Organic Chemistry Tutor on YouTube. `npm run notes:videos`
+  (`scripts/verify-note-videos.mjs`, needs network and Playwright's Chromium) checks
+  each id used: it must be public, by that channel, playable without a membership and
+  embeddable. It writes `src/content/notes/videos.verified.json` with the checked
+  title and length. The test rejects any video that isn't in that list, or whose
+  title or length (within 2 s) doesn't match. The player shows only the thumbnail until the
+  student presses play, then loads `youtube-nocookie.com`; offline it says videos need
+  a connection while the notes keep working.
+- **Loading.** The server page passes one note to the client view, so a notes page
+  never ships the other notes. Lesson pages receive only the main video and the note
+  id for their "Start here" box.
+
 ## Offline support
 
 `public/sw.js` (registered as `/sw.js?build=<id>` in production only):

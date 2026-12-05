@@ -103,7 +103,17 @@ export function GeometryDiagram({ d }: { d: Spec }) {
   );
 }
 
-function build(d: Spec, clipId: string) {
+/** Round to 0.01: server and browser trig can differ in the last digit, which breaks hydration. */
+const r2 = (x: number) => Math.round(x * 100) / 100;
+function roundDeep<T>(v: T): T {
+  if (typeof v === "number") return (Number.isFinite(v) ? r2(v) : v) as T;
+  if (Array.isArray(v)) return v.map(roundDeep) as T;
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, roundDeep(x)])) as T;
+  return v;
+}
+
+function build(spec: Spec, clipId: string) {
+  const d = roundDeep(spec);
   const w = Number.isFinite(d.width) && d.width > 0 ? d.width : 300;
   const h = Number.isFinite(d.height) && d.height > 0 ? d.height : 300;
   const pad = Math.max(w, h) * 0.05 + 8;
@@ -146,7 +156,7 @@ function build(d: Spec, clipId: string) {
     const y = at[1] + off[1];
     const baseline = off[1] > 3 * s ? fs(size) * 0.8 : off[1] < -3 * s ? 0 : fs(size) * 0.34;
     front.push(
-      <text key={key} x={x} y={y + baseline + dyBase} textAnchor={anchorFor(off[0])} fontSize={fs(size)} fill={TEXT_TONE[tone ?? "default"]} fontFamily="var(--font-sans)" {...halo}>
+      <text key={key} x={r2(x)} y={r2(y + baseline + dyBase)} textAnchor={anchorFor(off[0])} fontSize={fs(size)} fill={TEXT_TONE[tone ?? "default"]} fontFamily="var(--font-sans)" {...halo}>
         {t}
       </text>,
     );
@@ -185,7 +195,7 @@ function build(d: Spec, clipId: string) {
           for (let t = 0; t < n; t++) {
             const o = (t - (n - 1) / 2) * gap;
             const cx = m[0] + ux * o, cy = m[1] + uy * o;
-            mid.push(<line key={`${key}t${t}`} x1={cx - nx * 5 * s} y1={cy - ny * 5 * s} x2={cx + nx * 5 * s} y2={cy + ny * 5 * s} stroke={stroke} strokeWidth={1.7 * s} strokeLinecap="round" />);
+            mid.push(<line key={`${key}t${t}`} x1={r2(cx - nx * 5 * s)} y1={r2(cy - ny * 5 * s)} x2={r2(cx + nx * 5 * s)} y2={r2(cy + ny * 5 * s)} stroke={stroke} strokeWidth={1.7 * s} strokeLinecap="round" />);
           }
         }
         if (e.label && l > 1e-6) {
@@ -218,7 +228,7 @@ function build(d: Spec, clipId: string) {
         const x1 = e.kind === "ray" ? a[0] : a[0] - dx * k;
         const y1 = e.kind === "ray" ? a[1] : a[1] - dy * k;
         back.push(
-          <line key={key} x1={x1} y1={y1} x2={a[0] + dx * k} y2={a[1] + dy * k} stroke={stroke} strokeWidth={sw} strokeLinecap="round" strokeDasharray={"dashed" in e && e.dashed ? `${6 * s} ${5 * s}` : undefined} />,
+          <line key={key} x1={r2(x1)} y1={r2(y1)} x2={r2(a[0] + dx * k)} y2={r2(a[1] + dy * k)} stroke={stroke} strokeWidth={sw} strokeLinecap="round" strokeDasharray={"dashed" in e && e.dashed ? `${6 * s} ${5 * s}` : undefined} />,
         );
         if (e.kind === "ray" && e.label) labelNode(`${key}l`, [b[0], b[1]], e.label, e.tone, away(b, 12 * s));
         return;
@@ -277,14 +287,14 @@ function build(d: Spec, clipId: string) {
         let shape: ReactNode;
         if (e.right) {
           const q = r * 0.72;
-          const u1: V = [Math.cos(a1) * q, Math.sin(a1) * q];
-          const u2: V = [Math.cos(a2) * q, Math.sin(a2) * q];
+          const u1: V = [r2(Math.cos(a1) * q), r2(Math.sin(a1) * q)];
+          const u2: V = [r2(Math.cos(a2) * q), r2(Math.sin(a2) * q)];
           shape = <path d={`M${vx},${vy}l${u1[0]},${u1[1]}l${u2[0]},${u2[1]}l${-u1[0]},${-u1[1]}Z`} fill={color} fillOpacity={0.14} stroke={color} strokeWidth={1.5 * s} strokeLinejoin="round" />;
         } else {
           const sweepFlag = dd > 0 ? 1 : 0;
           shape = (
             <path
-              d={`M${vx},${vy}L${vx + r * Math.cos(a1)},${vy + r * Math.sin(a1)}A${r},${r} 0 0 ${sweepFlag} ${vx + r * Math.cos(a2)},${vy + r * Math.sin(a2)}Z`}
+              d={`M${vx},${vy}L${r2(vx + r * Math.cos(a1))},${r2(vy + r * Math.sin(a1))}A${r2(r)},${r2(r)} 0 0 ${sweepFlag} ${r2(vx + r * Math.cos(a2))},${r2(vy + r * Math.sin(a2))}Z`}
               fill={color}
               fillOpacity={0.14}
               stroke={color}

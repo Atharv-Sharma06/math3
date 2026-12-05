@@ -190,7 +190,7 @@ To write a line through a point parallel or perpendicular to a given line, find 
     { mistake: r`Subtracting in one order on top and the other order on the bottom: $\frac{y_2 - y_1}{x_1 - x_2}$.`, why: "That gives the opposite sign for the slope.", fix: "Pick a first point and a second point, then use that same order for both subtractions.", id: "sign-error" },
     { mistake: r`Forgetting the sign change when solving $3x - 2y = 9$ for $y$ and writing $y = \tfrac{3}{2}x + \tfrac{9}{2}$.`, why: "Moving 3x flips its sign, and dividing by -2 flips every sign again.", fix: r`Write $-2y = -3x + 9$, then divide each term: $y = \tfrac{3}{2}x - \tfrac{9}{2}$.`, id: "sign-error" },
     { mistake: r`Reporting the $x$-intercept as just a number, or mixing up which intercept is which.`, why: "An intercept is a point. The y-intercept has x = 0; the x-intercept has y = 0.", fix: r`Write $(0, b)$ for the y-intercept and $(a, 0)$ for the x-intercept.` },
-    { mistake: r`Writing $B(35) = 36$ with no explanation.`, why: "A model answer needs units and meaning, or it is just a number.", fix: "Write a sentence: after 35 minutes, 36 bracelets have been made." },
+    { mistake: r`Writing $B(40) = 24$ with no explanation.`, why: "A model answer needs units and meaning, or it is just a number.", fix: "Write a sentence: after 40 minutes, 24 bracelets have been made." },
   ],
   practice: {
     templateIds: [

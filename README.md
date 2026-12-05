@@ -13,7 +13,9 @@ Everything runs in the browser. Progress is stored locally (IndexedDB). There is
 account, no subscription and no required API. In production builds a service worker
 makes the app work **offline**: the main screens are saved on the first visit, any page
 you open is saved as you go, and Settings → Offline access → **Download the whole
-course** saves every lesson and lab tool (about 35 MB) for studying without internet.
+course** saves every lesson, notes page and lab tool for studying without internet
+(about 99 MB on the device; much less to download, because pages are sent compressed).
+Videos need a connection.
 The app can also be installed to the home screen.
 
 > All questions are **original, unofficial practice**. They are not affiliated with
@@ -25,6 +27,7 @@ The app can also be installed to the home screen.
 | --- | --- |
 | **Overview** (`/`) | What to study next: recommendations, today's plan, course and unit mastery, weakest concepts, mistake patterns, flashcards due, accuracy history, upcoming exams with readiness. All numbers come from your own activity. |
 | **Curriculum** (`/curriculum`) | All 8 units and 64 lessons in the teacher's order with status (Not started → Mastered), search and filters. |
+| **Notes from scratch** (`/notes`) | 82 notes pages, one for every topic, written for someone starting from zero: 1–3 videos from The Organic Chemistry Tutor (170 in all, each checked to play), every key word defined, every equation read in plain words with each symbol explained, worked examples, "try it" checks, a summary review table and a printable copy. 18 "Math from zero" topics (numbers through statistics) come before Unit 1, and every lesson opens with a "Start here" video and a link to its notes. |
 | **Lessons** (`/learn/<id>`) | Objectives, an intuitive explanation, vocabulary, step-by-step sections with interactive visuals, 3+ worked examples revealed one step at a time, checkpoints, common mistakes, practice, a mastery check, and links to the teacher's materials. Focus mode included. |
 | **Practice** (`/practice`) | Unlimited questions from ~360 templates across every skill and five difficulty levels, keyboard-first (Enter, H, S, N), adaptive difficulty, hints, full solutions, a contextual tutor and **Fix my weaknesses** mode. |
 | **Exams** (`/exams`) | Unit tests, midterm (Units 1–3), final (configurable; defaults to all 8 units), NC Math 3 EOC-style practice (50 items, domain-weighted), custom exams; timer, navigator, flags, results by unit/skill, time analysis and targeted retakes. |
@@ -75,19 +78,28 @@ npm run typecheck    # TypeScript (strict)
 npm run lint         # ESLint (Next.js + React compiler rules)
 npm test             # Vitest: validation, generators, engines, components
 npm run test:e2e     # Playwright: every route at desktop / tablet / mobile
+npm run notes:index  # rebuild src/content/notes/index.ts after adding a notes file
+npm run notes:videos # re-check every notes video on YouTube (needs network)
 ```
 
-Current status: TypeScript clean, ESLint 0 errors / 0 warnings, **2,060 Vitest tests
-passing** (74 files), **60 Playwright tests passing** across desktop, tablet and mobile,
+Current status: TypeScript clean, ESLint 0 errors / 0 warnings, **2,235 Vitest tests
+passing** (77 files), **81 Playwright tests passing** across desktop, tablet and mobile,
 including the offline flow (3 are skipped by design: the keyboard-shortcut test on mobile,
 and the offline test on tablet and mobile because it runs once, on desktop). The production build prerenders
-122 pages. App updates with a saved offline copy were also tested across two real
+205 pages. App updates with a saved offline copy were also tested across two real
 deploys (see [Offline mode](#offline-mode)).
 
 Content at a glance: 8 units, 64 lessons (316 worked examples, 332 checkpoints),
 124 skills, **368 question templates** across 16 answer formats and 5 difficulty levels
-(365 with an independent `verify()`), 194 formulas, 339 built-in flashcards, and 35
-interactive tools.
+(365 with an independent `verify()`), 194 formulas, 339 built-in flashcards, 35
+interactive tools, and 82 notes pages.
+
+- **Notes.** Every notes page is checked for valid LaTeX, unique section ids, enough
+  key words, worked examples and "try it" checks, a full summary table, an explained
+  equation for every formula its lesson uses, and videos that match
+  `src/content/notes/videos.verified.json`. Each page was written, math-checked and
+  reviewed for beginners by separate agents. Every page also renders in the test suite
+  and was loaded at phone and desktop width.
 
 - **Question templates.** Every template is generated with 150 seeds at every
   supported difficulty and checked: the canonical answer is accepted, every

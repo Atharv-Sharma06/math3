@@ -59,16 +59,20 @@ const halo = { paintOrder: "stroke", stroke: "var(--surface)", strokeWidth: 4, s
 /** Everything drawn on the unit circle; must be rendered inside <Plot>. */
 export function UnitCircleLayer({ angleDeg, showPoint, showReference, showQuadrant, tickLabels, unit = "degrees", pointText = true }: UnitCircleLayerProps) {
   const ctx = usePlot();
+  // Round to 0.01 px: the server's and the browser's Math.sin/cos can differ in
+  // the last digit, which would make hydration fail on these attributes.
+  const sx = (x: number) => Math.round(ctx.sx(x) * 100) / 100;
+  const sy = (y: number) => Math.round(ctx.sy(y) * 100) / 100;
   const hasAngle = angleDeg !== undefined && Number.isFinite(angleDeg);
   const theta = hasAngle ? normalizeDeg(angleDeg) : 0;
   // keep 360° visible as a full turn when asked for exactly 360
   const sweep = hasAngle ? (angleDeg === 360 ? 360 : theta) : 0;
   const v = trigValues(theta);
   const q = quadrantOf(theta);
-  const px = ctx.sx(v.cos);
-  const py = ctx.sy(v.sin);
-  const cx = ctx.sx(0);
-  const cy = ctx.sy(0);
+  const px = sx(v.cos);
+  const py = sy(v.sin);
+  const cx = sx(0);
+  const cy = sy(0);
   const rx = ctx.unitX;
   const ry = ctx.unitY;
   const drawPoint = hasAngle && (showPoint ?? true);
@@ -81,10 +85,10 @@ export function UnitCircleLayer({ angleDeg, showPoint, showReference, showQuadra
     <g>
       {hasAngle && showQuadrant && !onAxis && (
         <rect
-          x={q === 1 || q === 4 ? cx : ctx.sx(ctx.xMin)}
-          y={q === 1 || q === 2 ? ctx.sy(ctx.yMax) : cy}
-          width={q === 1 || q === 4 ? ctx.sx(ctx.xMax) - cx : cx - ctx.sx(ctx.xMin)}
-          height={q === 1 || q === 2 ? cy - ctx.sy(ctx.yMax) : ctx.sy(ctx.yMin) - cy}
+          x={q === 1 || q === 4 ? cx : sx(ctx.xMin)}
+          y={q === 1 || q === 2 ? sy(ctx.yMax) : cy}
+          width={q === 1 || q === 4 ? sx(ctx.xMax) - cx : cx - sx(ctx.xMin)}
+          height={q === 1 || q === 2 ? cy - sy(ctx.yMax) : sy(ctx.yMin) - cy}
           fill="var(--accent-soft)"
           opacity={0.9}
         />
@@ -98,17 +102,17 @@ export function UnitCircleLayer({ angleDeg, showPoint, showReference, showQuadra
         return (
           <g key={d}>
             <line
-              x1={ctx.sx(r0 * Math.cos(a))}
-              y1={ctx.sy(r0 * Math.sin(a))}
-              x2={ctx.sx(r1 * Math.cos(a))}
-              y2={ctx.sy(r1 * Math.sin(a))}
+              x1={sx(r0 * Math.cos(a))}
+              y1={sy(r0 * Math.sin(a))}
+              x2={sx(r1 * Math.cos(a))}
+              y2={sy(r1 * Math.sin(a))}
               stroke="var(--fg-2)"
               strokeWidth={major ? 1.75 : 1.25}
             />
             {tickLabels && (
               <text
-                x={ctx.sx(1.2 * Math.cos(a))}
-                y={ctx.sy(1.2 * Math.sin(a)) + 4}
+                x={sx(1.2 * Math.cos(a))}
+                y={sy(1.2 * Math.sin(a)) + 4}
                 textAnchor="middle"
                 fontSize={11}
                 fill="var(--muted)"
@@ -130,8 +134,8 @@ export function UnitCircleLayer({ angleDeg, showPoint, showReference, showQuadra
       {hasAngle && sweep > 0 && <path d={arcPath(ctx, 0, sweep, 0.2)} fill="none" stroke={ACCENT} strokeWidth={2} />}
       {hasAngle && sweep > 0 && (
         <text
-          x={ctx.sx(0.42 * Math.cos(bis))}
-          y={ctx.sy(0.42 * Math.sin(bis)) + 4}
+          x={sx(0.42 * Math.cos(bis))}
+          y={sy(0.42 * Math.sin(bis)) + 4}
           textAnchor="middle"
           fontSize={13}
           fill="var(--accent-text)"
@@ -166,8 +170,8 @@ export function UnitCircleLayer({ angleDeg, showPoint, showReference, showQuadra
           )}
           {refOn && (
             <text
-              x={ctx.sx(0.62 * Math.cos(degToRad(refMid)))}
-              y={ctx.sy(0.62 * Math.sin(degToRad(refMid))) + (Math.sin(degToRad(refMid)) >= 0 ? -2 : 12)}
+              x={sx(0.62 * Math.cos(degToRad(refMid)))}
+              y={sy(0.62 * Math.sin(degToRad(refMid))) + (Math.sin(degToRad(refMid)) >= 0 ? -2 : 12)}
               textAnchor="middle"
               fontSize={12}
               fill="var(--warning)"
