@@ -1,0 +1,320 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens. Neutral cool grayscale + one electric-indigo accent.
+ * Semantic colors (success/danger/warning) are reserved for feedback and
+ * mastery state — never decoration.
+ */
+:root {
+  --bg: #fbfbfc;
+  --surface: #ffffff;
+  --surface-2: #f5f5f7;
+  --surface-3: #eeeef1;
+  --border: #e4e4e8;
+  --border-strong: #d2d2d9;
+  --fg: #18181b;
+  --fg-2: #3f3f46;
+  --muted: #6b6b76;
+  --faint: #9a9aa5;
+
+  --accent: #4c5bf5;
+  --accent-hover: #3b49e0;
+  --accent-fg: #ffffff;
+  --accent-soft: #eef0ff;
+  --accent-soft-2: #dfe3ff;
+  --accent-text: #3340d8;
+
+  --success: #16865c;
+  --success-soft: #e6f6ef;
+  --danger: #d23f3f;
+  --danger-soft: #fdecec;
+  --warning: #b7790b;
+  --warning-soft: #fdf4e3;
+
+  /* Mastery scale (knowledge map, skill bars) */
+  --m-mastered: #4c5bf5;
+  --m-proficient: #7f8af8;
+  --m-developing: #b9c0fb;
+  --m-weak: #e5484d;
+  --m-untested: #d2d2d9;
+
+  --plot-grid: #ececf0;
+  --plot-axis: #a1a1aa;
+  --plot-curve: #4c5bf5;
+  --plot-curve-2: #18181b;
+
+  --shadow-pop: 0 12px 32px -8px rgb(24 24 27 / 0.18), 0 2px 6px rgb(24 24 27 / 0.06);
+  --ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+}
+
+.dark {
+  --bg: #121318;
+  --surface: #17181d;
+  --surface-2: #1d1e24;
+  --surface-3: #25262d;
+  --border: #2a2b33;
+  --border-strong: #3a3b45;
+  --fg: #ededf0;
+  --fg-2: #c9c9d1;
+  --muted: #9090a0;
+  --faint: #62626e;
+
+  --accent: #7380ff;
+  --accent-hover: #8a95ff;
+  --accent-fg: #0d0e14;
+  --accent-soft: #1f2240;
+  --accent-soft-2: #2a2f5c;
+  --accent-text: #a5adff;
+
+  --success: #3fbf8a;
+  --success-soft: #13291f;
+  --danger: #f2685f;
+  --danger-soft: #331b1c;
+  --warning: #e1a73a;
+  --warning-soft: #2e2413;
+
+  --m-mastered: #7380ff;
+  --m-proficient: #5560c9;
+  --m-developing: #353b80;
+  --m-weak: #f2685f;
+  --m-untested: #3a3b45;
+
+  --plot-grid: #22232a;
+  --plot-axis: #5a5a66;
+  --plot-curve: #8a95ff;
+  --plot-curve-2: #ededf0;
+
+  --shadow-pop: 0 16px 40px -8px rgb(0 0 0 / 0.6), 0 2px 8px rgb(0 0 0 / 0.4);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-soft-2: var(--accent-soft-2);
+  --color-accent-text: var(--accent-text);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-m-mastered: var(--m-mastered);
+  --color-m-proficient: var(--m-proficient);
+  --color-m-developing: var(--m-developing);
+  --color-m-weak: var(--m-weak);
+  --color-m-untested: var(--m-untested);
+
+  --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-prose), ui-serif, Georgia, serif;
+  --font-mono: var(--font-code), ui-monospace, "SF Mono", monospace;
+
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+
+  --shadow-pop: var(--shadow-pop);
+
+  /* Type scale (1.2 minor third around a 15px UI base) */
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: var(--accent-soft-2);
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+/* Reading column for lesson prose */
+.prose-math {
+  font-family: var(--font-serif);
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--fg);
+  font-optical-sizing: auto;
+}
+.prose-math p + p {
+  margin-top: 0.85em;
+}
+.prose-math ul,
+.prose-math ol {
+  margin: 0.6em 0 0.6em 1.25em;
+}
+.prose-math ul {
+  list-style: disc;
+}
+.prose-math ol {
+  list-style: decimal;
+}
+.prose-math li + li {
+  margin-top: 0.3em;
+}
+.prose-math strong {
+  font-weight: 600;
+}
+.prose-math code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--surface-2);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+/* KaTeX tuning */
+.katex {
+  font-size: 1.08em;
+  text-rendering: auto;
+}
+.katex-display {
+  margin: 0.75em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.15em 0;
+  scrollbar-width: thin;
+}
+.math-stage .katex {
+  font-size: 1.45em;
+}
+.math-stage .katex-display > .katex {
+  font-size: 1.6em;
+}
+@media (max-width: 640px) {
+  .math-stage .katex-display > .katex {
+    font-size: 1.2em;
+  }
+}
+
+/* MathLive field */
+math-field {
+  font-size: 1.25rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 0.35rem 0.6rem;
+  background: var(--surface);
+  color: var(--fg);
+  width: 100%;
+  --caret-color: var(--accent);
+  --selection-background-color: var(--accent-soft-2);
+  --contains-highlight-background-color: transparent;
+}
+math-field:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Printable formula sheet */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-break {
+    break-inside: avoid;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  transition-duration: 0.001ms !important;
+}
+
+/* Thin scrollbars inside panels */
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+/* Touch targets: at least 36px on coarse pointers (switches get an invisible hit area instead of growing) */
+@media (pointer: coarse) {
+  button:not([role="switch"]),
+  [role="tab"],
+  select,
+  summary,
+  input:not([type="checkbox"], [type="radio"], [type="range"], [type="hidden"]) {
+    min-height: 36px;
+  }
+  button:not([role="switch"]) {
+    min-width: 36px;
+  }
+  [role="switch"],
+  input[type="checkbox"],
+  input[type="radio"] {
+    position: relative;
+  }
+  [role="switch"]::after,
+  input[type="checkbox"]::after,
+  input[type="radio"]::after {
+    content: "";
+    position: absolute;
+    inset: -9px -6px;
+  }
+}

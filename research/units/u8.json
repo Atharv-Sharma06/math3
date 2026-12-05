@@ -1,0 +1,960 @@
+{
+  "unitId": "u8",
+  "number": 8,
+  "title": "Statistical Sampling",
+  "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling",
+  "summary": "Unit 8 teaches how data are collected and judged: populations vs samples, random/systematic/cluster/stratified sampling, types of bias, observational vs experimental studies vs surveys, and how to describe data with center and spread. Students then estimate margin of error and confidence intervals (informally, using sample-to-sample variability and mean +/- 1 or 2 standard deviations), run calculator simulations with randInt, and critique media articles. It is the final content unit before the Final Exam Review.",
+  "notes": "Site nav order is: Day 1 Data Collection and Sampling, Data Analysis (labelled 'Extra'), Day 2 Margin of Error, Day 3 Simulations, Day 4 Reading Statistical Articles, Day 5 Unit 8 Review; the unit index page also lists a Day 6 Unit 8 Test (no page/files). File names use older numbering: the Data Analysis notes/practice are 'Day 3 Data Anaylsis [sic]', the Margin of Error task is titled 'Day 5 - Not All Errors Are Bad' (header 'Unit 8 - Day 5'), the Simulation notes are 'Day 4', and the review packet is 'Day 4 Stats Review New' (the review page's own heading even reads 'Day 8 Unit 5 Review'). The index page lists Day 2 as 'Confidence Intervals and Margin of Error (Deltamath Only)', Day 4 as 'Reading for Statistical Understanding'. Deltamath/Canvas codes: U8D1..U8D5. The Margin of Error task and the Reading Articles task are NCDPI/ASU-adapted Google Docs (read as extracted text via gdoc). All teacher notes keys are handwritten CamScanner scans; I read them visually (rendered to PNG with macOS PDFKit because pdftoppm is missing). All calculator work is TI-84 style (randInt, 1-Var Stats). The student-requested 'NC Math 3 Honors Study Guide' was not found. No homework keys exist for Day 1 homework; only the review packet has a key. The two linked articles in Day 4 (NPR health-data poll, Science news sleep/colds study) were not downloaded, only the task questions were read. Audit note: the two review-packet .doc files are legacy OLE files read via crude text extraction. Unlisted placeholder resources (a nonexistent Day 2 notes key, the unposted Day 6 test) were removed from resources; the Day 6 test is recorded here and in unitTest. 11 skills are used (all from the draft taxonomy).",
+  "lessons": [
+    {
+      "id": "u8-d1-data-collection-sampling",
+      "order": 1,
+      "day": "Day 1",
+      "title": "Data Collection and Sampling",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/day-1-data-collection-and-sampling",
+      "skills": [
+        "u8.population-sample",
+        "u8.sampling-methods",
+        "u8.bias",
+        "u8.study-types"
+      ],
+      "objectives": [
+        "Distinguish a population from a sample, and a parameter from a statistic.",
+        "Explain why every member of the population needs an equal chance of being chosen and why random sampling reduces bias.",
+        "Identify random, systematic, cluster and stratified sampling from a description.",
+        "Classify a study as observational, experimental or a survey.",
+        "Name common sources of bias: under-coverage, nonresponse, voluntary response, leading questions, social desirability."
+      ],
+      "topicsFromSource": [
+        "Statistics = a collection of data that provides information",
+        "Population (entire group) vs sample (a part of the group); parameter (about population) vs statistic (about sample)",
+        "Three worked examples naming population, sample and statistic (math class music preferences, co-workers dreaming in color, neighbors polled on presidential vote)",
+        "'More on Sample Data': each member must have an equal chance of being chosen so the sample is a true representation; take a large number of random samples to eliminate bias",
+        "Types of bias list: under-coverage, nonresponse, voluntary, leading questions, social desirability",
+        "Methods of sampling: random (names from a hat), systematic (random start then every nth), cluster (divide into groups, randomly select SOME groups; ex: exit polls), stratified (divide into at least two groups, collect data from EACH group; ex: by grade level)",
+        "Types of studies: observational (researchers watch; subjects unaware, no interaction or modification), experimental (researcher manipulates one variable to see its effect; ex: clinical trials), survey (researchers ask the sample questions)"
+      ],
+      "teacherConventions": [
+        "Fill-in-the-blank guided notes; answers handwritten in purple/pink on the key.",
+        "Parameter/statistic are described as 'a specific question/quantity we want to know' and the worked examples name the variable (e.g. 'music preference') rather than a number.",
+        "'Random' is the name used for simple random sampling; systematic is described as 'not used much'.",
+        "Cluster = survey ALL individuals in the randomly chosen groups; stratified = sample from EVERY group.",
+        "Bias is named by a one-or-two-word label and the student must explain how it would push the results."
+      ],
+      "exampleTypes": [
+        "Given a one-sentence scenario, state population, sample and statistic (typically a school, town, or national group; sample sizes like 100-150).",
+        "Given a headline, state the population and parameter.",
+        "Multiple choice: pick the best study type (survey for 'most liked teacher'), identify the population for a statewide poll, pick a valid systematic procedure (1,800 students, sample 150, so every 12th from a random start).",
+        "Classify short scenarios as observational, experiment or survey (self-selected voluntary email survey counts as a survey).",
+        "Name the sampling method for 5 scenarios: names in a hat, separate hats for males/females, groups by grade level with 2 from each, every 33rd phonebook entry, randomly chosen cities.",
+        "Name the bias in 5 one-line scenarios (loaded question, grandparent asking about school, call-in radio poll, pollster interviewing only one group, online survey with low response)."
+      ],
+      "vocabulary": [
+        {
+          "term": "Population",
+          "definition": "The entire group of people or objects you want to know about."
+        },
+        {
+          "term": "Sample",
+          "definition": "The part of the population that is actually studied."
+        },
+        {
+          "term": "Parameter",
+          "definition": "A number that describes the whole population."
+        },
+        {
+          "term": "Statistic",
+          "definition": "A number computed from a sample that estimates a parameter."
+        },
+        {
+          "term": "Random sampling",
+          "definition": "Chosen by chance so everyone has an equal opportunity to be picked."
+        },
+        {
+          "term": "Systematic sampling",
+          "definition": "Pick a random starting point, then take every nth member."
+        },
+        {
+          "term": "Cluster sampling",
+          "definition": "Split the population into groups, randomly choose some groups, and survey everyone in them."
+        },
+        {
+          "term": "Stratified sampling",
+          "definition": "Split the population into groups (at least two) and sample from each group."
+        },
+        {
+          "term": "Observational study",
+          "definition": "Researchers only watch or record what happens; they do not change anything."
+        },
+        {
+          "term": "Experiment",
+          "definition": "Researchers change one variable to see how it affects another."
+        },
+        {
+          "term": "Survey",
+          "definition": "Researchers ask the sample questions."
+        },
+        {
+          "term": "Under-coverage",
+          "definition": "Some part of the population has little or no chance of being in the sample."
+        },
+        {
+          "term": "Nonresponse bias",
+          "definition": "Chosen people do not answer, and those who answer differ from those who don't."
+        },
+        {
+          "term": "Voluntary response bias",
+          "definition": "People choose to respond themselves, so strong opinions are over-represented."
+        },
+        {
+          "term": "Leading question",
+          "definition": "Wording that pushes people toward a particular answer."
+        },
+        {
+          "term": "Social desirability bias",
+          "definition": "People answer the way they think looks good to the asker."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Systematic sampling interval",
+          "latex": "k=\\dfrac{N}{n}",
+          "conditions": "N = population size, n = sample size; choose a random start between 1 and k, then take every k-th member (e.g. 1800/150 = 12). Works cleanly when N/n is a whole number and the list order is unrelated to the variable studied. Not stated explicitly in the notes; derived from homework question 4."
+        }
+      ],
+      "misconceptions": [
+        "Calling the variable ('music preference') the statistic; a statistic is a number such as a percent or mean from the sample.",
+        "Thinking a bigger sample fixes bias; a large biased sample is still biased.",
+        "Mixing up cluster and stratified: cluster samples SOME groups (everyone inside), stratified samples FROM EVERY group.",
+        "Thinking a systematic sample is random without a random start, or choosing 'first N people who walk in' (that is convenience).",
+        "Treating a volunteer/online survey as a random sample.",
+        "Confusing nonresponse (chosen but don't answer) with voluntary response (self-selected).",
+        "Thinking an observational study with a hat-draw is an experiment; an experiment must impose a treatment."
+      ],
+      "honorsExtensions": [
+        "Supplemental (not in teacher materials): sampling distribution of a proportion and why random selection allows inference; undercoverage vs convenience sampling; combining bias types."
+      ],
+      "resources": [
+        {
+          "name": "Day 1 Data Collection and Sampling Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1U88mG0khEzq5RWnQ_G4iVUAjH7UkZpl1",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 1 Data Collection and Sampling Homework 1.docx",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1nnfv1q9-zwxDlFBncfy9k9rOCxxi_E8e",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u8-data-analysis",
+      "order": 2,
+      "day": "Extra",
+      "title": "Data Analysis",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/data-analysis",
+      "skills": [
+        "u8.data-analysis",
+        "u8.experiment-design",
+        "u8.confidence-interval",
+        "u8.bias",
+        "u8.margin-of-error"
+      ],
+      "objectives": [
+        "Choose mean or median for center and range, standard deviation or IQR for spread, depending on outliers.",
+        "Compute 1-Var Stats on the calculator (range, mean, median, Sx, IQR = Q3 - Q1).",
+        "Compare two data sets by center and spread and justify with a specific measure.",
+        "Give a likely interval as mean +/- 1 SD (68%) or +/- 2 SD (95%).",
+        "Explain why subjects in an experiment are randomly assigned, and compare two groups' dot plots/box plots."
+      ],
+      "topicsFromSource": [
+        "Mean (uses every value; add/count; use when no outliers) vs median (middle of ordered data; not affected by outliers; use when outliers)",
+        "Spread: range (max - min), standard deviation (use when mean is the better center; calculator), IQR = Q3 - Q1 (use when median is the better center)",
+        "Margin of Error defined as 'the most amount a value could be smaller or bigger than the mean with a percent of confidence'",
+        "Confidence Interval: 68% = mean +/- 1 SD; 95% = mean +/- 2 SD (most frequently used)",
+        "Student Height Scenario: three students (Alex stratified/random 2 males per classroom, Bella systematic with a leading question, Caleb using his basketball teammates (the key labels his method 'None! Bias!' and names under-coverage; it is really a convenience sample)) with calculator stats (Stat, Calc, 1-Var Stats, Enter) and follow-up questions on sampling method, bias, which has tallest data/least spread/outlier, 95% margin of error for Bella (2 x 3.11 = 6.22) and likely range for Caleb (61.83 to 81.47) on a bell curve",
+        "Practice doc: types of data (categorical vs quantitative) and types of graphs; investigation where students were randomly assigned fractions vs decimals task, graph completion times, compare speed and consistency and shape; read an NPR article about screen time and sixth-grader emotion recognition (source, publisher, study type, evaluate claim, one source of bias)"
+      ],
+      "teacherConventions": [
+        "Rule: mean + SD when no outliers; median + IQR when outliers.",
+        "Uses TI-84: STAT, CALC, 1-Var Stats; reports Sx (sample SD).",
+        "Writes 'MOE = 2 x SD' and the 95% interval as mean - 2SD to mean + 2SD, drawn on a bell curve with five tick marks at mean, +/-1 SD, +/-2 SD.",
+        "Outlier suspected when mean and median are far apart.",
+        "Compares 'which has most spread' by largest range or SD, and 'least spread' by smallest range."
+      ],
+      "exampleTypes": [
+        "Compute range, mean, median, SD, IQR for three lists of ~20 heights (values 61-85 inches).",
+        "Name sampling method and possible bias for three student studies.",
+        "Interpret a bell curve with +/-2 SD marked (about 62 to 81 inches).",
+        "Investigation: compare two groups' completion times; decide which is faster (center) and more consistent (spread); describe shape.",
+        "Evaluate a news article's claim using a graph; identify source, study type, and a possible bias."
+      ],
+      "vocabulary": [
+        {
+          "term": "Mean",
+          "definition": "The average; sum of the values divided by how many there are."
+        },
+        {
+          "term": "Median",
+          "definition": "The middle value of ordered data."
+        },
+        {
+          "term": "Outlier",
+          "definition": "A value far from the rest of the data."
+        },
+        {
+          "term": "Range",
+          "definition": "Highest value minus lowest value."
+        },
+        {
+          "term": "Standard deviation",
+          "definition": "A typical distance of data values from the mean (use calculator)."
+        },
+        {
+          "term": "Interquartile range (IQR)",
+          "definition": "Q3 - Q1; the spread of the middle half of data."
+        },
+        {
+          "term": "Margin of error",
+          "definition": "How far above or below the center a value could be, at a stated confidence level."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "A range of values that likely contains the true value."
+        },
+        {
+          "term": "Categorical data",
+          "definition": "Data sorted into categories (names or labels)."
+        },
+        {
+          "term": "Quantitative data",
+          "definition": "Numerical measurements."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "IQR",
+          "latex": "\\mathrm{IQR}=Q_3-Q_1",
+          "conditions": "Use with median."
+        },
+        {
+          "name": "68% interval (teacher's rule)",
+          "latex": "\\bar{x}\\pm 1s",
+          "conditions": "Approximately normal data; describes about 68% / 95% of individual values (empirical rule, approximate; 95% is really 1.96 SD)."
+        },
+        {
+          "name": "95% interval (teacher's rule)",
+          "latex": "\\bar{x}\\pm 2s",
+          "conditions": "Approximately normal data; describes about 68% / 95% of individual values (empirical rule, approximate; 95% is really 1.96 SD)."
+        },
+        {
+          "name": "Margin of error (teacher's usage)",
+          "latex": "\\mathrm{MOE}=2s",
+          "conditions": "As used in the notes for 95%; see discrepancies, this is a spread of individual values, not the standard error of a mean."
+        }
+      ],
+      "misconceptions": [
+        "Using the mean and SD when there is a clear outlier.",
+        "Using range to decide spread when an outlier inflates it.",
+        "Reporting Q3 - Q1 using the wrong quartile method; use the calculator values.",
+        "Thinking a 95% interval means 95% of means; here it is 95% of data values.",
+        "Forgetting to say what the data type is (categorical vs quantitative).",
+        "Not justifying 'which group is faster' with a measure (median or mean) and 'more consistent' with a spread measure."
+      ],
+      "honorsExtensions": [
+        "Supplemental: standard error of the mean s/sqrt(n) and how a CI for the mean differs from mean +/- 2s; Q1 - 1.5 IQR / Q3 + 1.5 IQR outlier fences."
+      ],
+      "resources": [
+        {
+          "name": "Day 3 Data Anaylsis Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1mmxFxupzBtSoLNkbnOfdbn_NJ828PKoh",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Graphs and Articles.docx",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1Y9j5BQVUDn6RIFF9ZjHfJb5TLIIo8VXk",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u8-d2-margin-of-error",
+      "order": 3,
+      "day": "Day 2",
+      "title": "Margin of Error (Not All Errors Are Bad)",
+      "kind": "investigation",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/day-2-margin-of-error",
+      "skills": [
+        "u8.margin-of-error",
+        "u8.confidence-interval",
+        "u8.population-sample"
+      ],
+      "objectives": [
+        "Explain that sample statistics vary around the population parameter and that this variation is not a mistake.",
+        "Estimate a margin of error from the spread of a dot plot of sample proportions.",
+        "Write a confidence interval as estimate - MOE to estimate + MOE.",
+        "Interpret a poll result with its margin of error in context."
+      ],
+      "topicsFromSource": [
+        "Expected proportion of heads for a fair coin = 0.5 (population proportion)",
+        "Class simulation: flip a coin 20 times virtually, find the proportion of heads, repeat 5 times, pool class results in a dot plot (proportions 0.25 to 0.75 by 0.05)",
+        "Compare mean of sample proportions to 0.5; draw a vertical line at the expected proportion; estimate variation",
+        "Margin of error (sampling error) defined as the natural variability between sample statistics and the population parameter",
+        "Estimating MOE from the range of sample statistics",
+        "Barnum's animal cracker boxes: dot plot of 28 sample boxes; estimate population mean with a margin of error; write a confidence interval; state a sentence about the likely true mean",
+        "Poll problem: 69% of 1003 respondents rated the economy good, MOE 3.8%; name population and sample, say statistic vs parameter, build interval, explain in a sentence"
+      ],
+      "teacherConventions": [
+        "Estimate +/- MOE written as an interval (lower, upper).",
+        "Uses the terms 'population of interest' and 'sample statistic vs population parameter'.",
+        "MOE is presented as natural variability, 'not a mistake'.",
+        "Task is NCDPI 'Develop Understanding' task; student fills tables and graphs by hand."
+      ],
+      "exampleTypes": [
+        "Virtual coin flips: 20 flips x 5 repetitions, proportions in steps of 0.05.",
+        "Estimate center and MOE from a dot plot of ~28 box counts (cracker count per box).",
+        "Poll: percent +/- margin (69% +/- 3.8%) and n = 1003; build 65.2% to 72.8% and explain it."
+      ],
+      "vocabulary": [
+        {
+          "term": "Margin of error (sampling error)",
+          "definition": "The natural variation between a sample statistic and the population parameter."
+        },
+        {
+          "term": "Confidence interval",
+          "definition": "The interval estimate - MOE to estimate + MOE that likely contains the true value."
+        },
+        {
+          "term": "Population proportion",
+          "definition": "The true fraction of the whole population with a trait."
+        },
+        {
+          "term": "Sample proportion",
+          "definition": "The fraction of a sample with the trait; varies from sample to sample."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Confidence interval from a poll",
+          "latex": "\\hat{p}-\\mathrm{MOE}\\,<\\,p\\,<\\,\\hat{p}+\\mathrm{MOE}",
+          "conditions": "Random sample; confidence level (commonly 95%) must be stated; the task does not state it."
+        },
+        {
+          "name": "Supplemental: MOE for a proportion",
+          "latex": "\\mathrm{MOE}\\approx z^{*}\\sqrt{\\dfrac{\\hat p(1-\\hat p)}{n}}",
+          "conditions": "Random sample, n p-hat >= 10 and n(1-p-hat) >= 10; z* = 1.96 for 95%. Not taught by the teacher. For the poll (p-hat=0.69, n=1003) this gives about 2.9%, not 3.8%."
+        }
+      ],
+      "misconceptions": [
+        "Thinking margin of error means the poll made a mistake.",
+        "Thinking the CI says 69% +/- 3.8% of people... instead of the TRUE percent likely lies in 65.2% to 72.8%.",
+        "Treating the interval as a statement about 95% of individual people rather than the population proportion.",
+        "Ignoring that MOE only covers random sampling variation, not bias.",
+        "Thinking bigger MOE means a better poll (larger n gives smaller MOE)."
+      ],
+      "honorsExtensions": [
+        "Supplemental: formula for MOE of a proportion; relating n to MOE (halving MOE needs 4x n); conditions for the interval."
+      ],
+      "resources": [
+        {
+          "name": "Day 5 - Not All Errors Are Bad (Google Doc)",
+          "type": "practice",
+          "url": "https://docs.google.com/document/d/1_xkKwXLoYLjr7_jASUCWEjdDn_lRyiQy7GbOPn82J8c",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u8-d3-simulations",
+      "order": 4,
+      "day": "Day 3",
+      "title": "Simulations",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/day-3-simulations",
+      "skills": [
+        "u8.simulations"
+      ],
+      "objectives": [
+        "Explain what a simulation is and when it is used.",
+        "Use randInt(lower, upper, number of trials) on the TI calculator to model dice, spinners and probabilities.",
+        "Count outcomes with sum(L1=k) and convert to simulated probabilities.",
+        "Explain why more trials bring simulated probability closer to theoretical probability."
+      ],
+      "topicsFromSource": [
+        "Simulation = using a computer to determine outcomes of random events; use when a real experiment is impractical or to save time, money or effort",
+        "Random number generator in MATH, PRB, 5:randInt(lower, upper, number of rolls)",
+        "Simulate one die: randInt(1,6,1); ten rolls into L1: STAT Edit, highlight L1, randInt(1,6,10)",
+        "Counting outcomes: 2nd STAT MATH 5:sum( with 2nd 1 = k; simulated probability = times / trials",
+        "Compare 10, 100, 999 rolls; probabilities approach 16.6% (1/6)",
+        "Two dice: possible sums 2-12, randInt(2,12,10)",
+        "Baseball scenario: 500 at-bats, 1/10 chance of a home run and 3/10 chance of a non-HR hit; assign outcomes 1 = HR, 2-4 = hit, 5-10 = no hit; randInt(1,10,500); count with sum(L1=1) etc.",
+        "Practice: simulate a 9-sided die with randInt(1,9,20) and table of counts and percents; 250-roll table with percents"
+      ],
+      "teacherConventions": [
+        "Calculator syntax randInt(low, high, #trials) and 'formula' language.",
+        "Assign counts of numbers to events in proportion to probability (e.g. 1 of 10 for 10%).",
+        "Simulated probability = number of times / number of trials, written as fraction then percent.",
+        "Closing explanation uses 'the more simulations taken, the closer the probabilities reach their true probability'."
+      ],
+      "exampleTypes": [
+        "Simulate a fair die for 10, 100, 999 rolls and find each face's percent.",
+        "Assign digits of 1-10 to home run/hit/out with probabilities 10%/30%/60%, 500 trials.",
+        "Complete a counts/percents table for a 9-sided die with 20 and 250 trials (percent = count/trials)."
+      ],
+      "vocabulary": [
+        {
+          "term": "Simulation",
+          "definition": "A model that uses random numbers to imitate a random process."
+        },
+        {
+          "term": "randInt",
+          "definition": "Calculator command that returns random integers: randInt(low, high, count)."
+        },
+        {
+          "term": "Simulated (experimental) probability",
+          "definition": "Times an outcome occurred divided by number of trials."
+        },
+        {
+          "term": "Theoretical probability",
+          "definition": "The probability predicted by the model, e.g. 1/6 for a fair die face."
+        },
+        {
+          "term": "Law of large numbers",
+          "definition": "With more trials the simulated probability gets closer to the theoretical one (the teacher states the idea without the name)."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Simulated probability",
+          "latex": "P_{sim}(A)=\\dfrac{\\text{number of trials with }A}{\\text{total trials}}",
+          "conditions": "Any number of trials; accuracy improves with more trials."
+        },
+        {
+          "name": "randInt syntax",
+          "latex": "\\mathrm{randInt}(\\text{low},\\text{high},\\text{trials})",
+          "conditions": "Each integer low..high equally likely."
+        }
+      ],
+      "misconceptions": [
+        "Expecting exactly 10% or 16.7% in a small simulation (the teacher's key rounds 1/6 down to 16.6%; 16.7% is the usual rounding).",
+        "Using randInt(2,12) to model the sum of two dice (this makes every sum equally likely, which is wrong).",
+        "Assigning the wrong number of digits to an event so the probabilities don't match (3/10 needs three digits of ten).",
+        "Forgetting to enter the number of trials or mixing up the argument order.",
+        "Thinking results from one run are 'wrong' if they differ from another run."
+      ],
+      "honorsExtensions": [
+        "Supplemental: model two dice as randInt(1,6,n)+randInt(1,6,n) to get the triangular distribution; simulate a CI by repeated sampling."
+      ],
+      "resources": [
+        {
+          "name": "Day 4 Simulation Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1XHU_D4lRkDbdP3_h0f4bfvs19HkPNSr9",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u8-d4-reading-articles",
+      "order": 5,
+      "day": "Day 4",
+      "title": "Reading Statistical Articles",
+      "kind": "practice",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/day-4-reading-statistical-articles",
+      "skills": [
+        "u8.statistical-articles",
+        "u8.study-types",
+        "u8.bias",
+        "u8.correlation-causation"
+      ],
+      "objectives": [
+        "Decide whether an article describes an experiment or an observational study and justify it.",
+        "Identify the population, sample and how the sample was collected.",
+        "Judge how representative the sample is and name possible bias.",
+        "Describe and evaluate the graph (type, axes, trends, whether it is a good display).",
+        "State a statistic and a parameter in context and decide whether cause-and-effect conclusions are supported."
+      ],
+      "topicsFromSource": [
+        "Practice task adapted from Travis Weiland (ASU): 'When Am I Going to Use This?'",
+        "Part I: NPR poll on sharing health data for research: 12 questions (study type, population, sample, representativeness/bias, graph type and axes, patterns, graph quality, missing information, a statistic, a parameter or interval, evaluate the headline claim, cause-and-effect?)",
+        "Part II: Science news article 'Lack of sleep puts you at higher risk for colds' with the parallel 10 questions",
+        "Instruction: if needed information is not in the article, state that it is unavailable"
+      ],
+      "teacherConventions": [
+        "Fixed question checklist: source of data, study design, graph display, claim evaluation, cause-and-effect.",
+        "Written answers in full sentences with justification.",
+        "Distinguishes experiment (imposed treatment) from observational for cause-and-effect conclusions."
+      ],
+      "exampleTypes": [
+        "NPR health-data poll: decide survey/observational, name population and sample, judge representativeness, read the graph, state a statistic and a parameter or interval, evaluate the headline, decide on cause-and-effect.",
+        "Science news sleep-and-colds article: the same checklist (10 questions), plus judging whether the design supports cause-and-effect. The task text only; the two articles themselves were not read, so their sample sizes and designs are not recorded here."
+      ],
+      "vocabulary": [
+        {
+          "term": "Source of the data",
+          "definition": "Who collected or paid for the data and where it was published."
+        },
+        {
+          "term": "Representative sample",
+          "definition": "A sample whose makeup matches the population."
+        },
+        {
+          "term": "Cause-and-effect conclusion",
+          "definition": "A claim that one variable changes another; supported only by a well-designed experiment."
+        },
+        {
+          "term": "Statistic vs parameter (in context)",
+          "definition": "The sample's number vs the population's value it estimates."
+        }
+      ],
+      "formulas": [],
+      "misconceptions": [
+        "Assuming any study that finds a pattern shows causation.",
+        "Thinking a large sample removes bias.",
+        "Accepting a headline without checking who was sampled and how.",
+        "Calling every study with two groups an experiment without random assignment of treatments.",
+        "Judging a graph only by the trend and ignoring axis scales and labels."
+      ],
+      "honorsExtensions": [
+        "Supplemental (not in teacher materials): confounding and lurking variables, role of random assignment and blinding; note that a study can randomize one factor (e.g. virus exposure) while merely observing another (e.g. sleep duration)."
+      ],
+      "resources": [
+        {
+          "name": "U8D4 When Am I Going to Use This? (Google Doc)",
+          "type": "practice",
+          "url": "https://docs.google.com/document/d/1RULdEJnf_6cgYVbZFHfxtdVs4YxM73VN-sJJhnrcmng",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "NPR health-data poll article (linked)",
+          "type": "other",
+          "url": "https://www.npr.org/sections/health-shots/2015/01/09/375621393/poll-most-americans-would-share-health-data-for-research",
+          "inspected": false,
+          "reason": "external article not downloaded"
+        },
+        {
+          "name": "Science news sleep and colds article (linked)",
+          "type": "other",
+          "url": "http://www.sciencemag.org/news/2015/09/lack-sleep-puts-you-higher-risk-colds-first-experimental-study-finds",
+          "inspected": false,
+          "reason": "external article not downloaded"
+        }
+      ]
+    },
+    {
+      "id": "u8-d5-review",
+      "order": 6,
+      "day": "Day 5",
+      "title": "Unit 8 Review",
+      "kind": "review",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-8-statistical-sampling/day-5-unit-8-review",
+      "skills": [
+        "u8.sampling-methods",
+        "u8.bias",
+        "u8.data-analysis",
+        "u8.confidence-interval",
+        "u8.margin-of-error",
+        "u8.simulations"
+      ],
+      "objectives": [
+        "Identify sampling methods (random, stratified, systematic, cluster) from scenarios.",
+        "Name a bias, justify it and describe how it could affect results.",
+        "Compute and compare center and spread for two samples and give 68%/95% intervals.",
+        "Write randInt formulas and build a dice simulation table."
+      ],
+      "topicsFromSource": [
+        "Q1-5 identify random, stratified, systematic or cluster sampling",
+        "Q6-9 bias: identify, explain why, explain effect (undercoverage, social desirability, leading question)",
+        "Q10-19 Timon (phone book every 100th number, called until 20 responses) vs Pumba (counted cars in nearest driveways): mean, median, range, SD, IQR, study type, bias, comparisons, 95% margin of error, 68% and 95% intervals with bell curves",
+        "Q20-23 Yahtzee (five dice) simulation formula, 10 rolls, 25-trial table and why sums 1-4 do not occur"
+      ],
+      "teacherConventions": [
+        "Cluster = all members of randomly chosen groups; stratified = fixed number from each group.",
+        "Answers state both the bias name and the effect on the data.",
+        "Intervals written (low, high) with a bell curve showing mean, +/-1 SD, +/-2 SD.",
+        "Keys list data collection method as Survey or Observational and sampling method as Systematic or None."
+      ],
+      "exampleTypes": [
+        "Match sampling labels to 5 scenarios.",
+        "Bias explanation for 4 scenarios.",
+        "Two lists of 20 cars-per-household values (0 to 7): compute stats and compare.",
+        "Simulation formula and frequency table, 25 trials."
+      ],
+      "vocabulary": [],
+      "formulas": [
+        {
+          "name": "95% / 68% interval",
+          "latex": "\\bar{x}\\pm 2s,\\;\\bar{x}\\pm s",
+          "conditions": "Approximately normal data."
+        }
+      ],
+      "misconceptions": [
+        "Reporting a negative lower bound (cars per household) without noticing the normal model does not fit count data.",
+        "Labeling Pumba's driveway count as a sample method of 'none' without recognizing convenience sampling.",
+        "Using range alone to compare spread when an outlier is present."
+      ],
+      "honorsExtensions": [],
+      "resources": [
+        {
+          "name": "Day 4 Stats Review New.doc",
+          "type": "review",
+          "url": "https://drive.google.com/open?id=1-UD_cPYXAEKKHLPM-rtN4nzUxhrUOvti",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 4 Stats Review New Key.doc",
+          "type": "review-key",
+          "url": "https://drive.google.com/open?id=1OeRpBx1FavU5GJNwtfSq9dNVRZmSb2AL",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "u8.population-sample",
+      "name": "Population, sample, parameter, statistic",
+      "description": "Identify the group studied, the subset sampled, and the number each describes.",
+      "lessonIds": [
+        "u8-d1-data-collection-sampling",
+        "u8-d2-margin-of-error"
+      ],
+      "prerequisites": [
+        "f.fractions"
+      ],
+      "related": [
+        "u8.sampling-methods"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "naming the variable instead of a number as the statistic",
+        "using the sample group as the population"
+      ]
+    },
+    {
+      "id": "u8.sampling-methods",
+      "name": "Sampling methods",
+      "description": "Recognize random, systematic, cluster and stratified sampling.",
+      "lessonIds": [
+        "u8-d1-data-collection-sampling",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "u8.population-sample"
+      ],
+      "related": [
+        "u8.bias"
+      ],
+      "keyFormulas": [
+        "k=N/n"
+      ],
+      "commonErrors": [
+        "cluster vs stratified mix-up"
+      ]
+    },
+    {
+      "id": "u8.bias",
+      "name": "Sources of bias",
+      "description": "Name and explain under-coverage, nonresponse, voluntary response, leading and social-desirability bias.",
+      "lessonIds": [
+        "u8-d1-data-collection-sampling",
+        "u8-data-analysis",
+        "u8-d4-reading-articles",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "u8.sampling-methods"
+      ],
+      "related": [
+        "u8.statistical-articles"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "nonresponse vs voluntary response",
+        "larger sample fixes bias"
+      ]
+    },
+    {
+      "id": "u8.study-types",
+      "name": "Observational, experimental, survey",
+      "description": "Classify a study by how data are gathered.",
+      "lessonIds": [
+        "u8-d1-data-collection-sampling",
+        "u8-d4-reading-articles"
+      ],
+      "prerequisites": [
+        "u8.population-sample"
+      ],
+      "related": [
+        "u8.experiment-design",
+        "u8.correlation-causation"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "calling two-group comparisons without a treatment an experiment"
+      ]
+    },
+    {
+      "id": "u8.experiment-design",
+      "name": "Experiments and random assignment",
+      "description": "Understand why subjects are randomly assigned to treatments and compare groups.",
+      "lessonIds": [
+        "u8-data-analysis"
+      ],
+      "prerequisites": [
+        "u8.study-types"
+      ],
+      "related": [
+        "u8.correlation-causation"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "confusing random sampling with random assignment"
+      ]
+    },
+    {
+      "id": "u8.margin-of-error",
+      "name": "Margin of error",
+      "description": "Interpret and estimate natural sampling variability of a statistic.",
+      "lessonIds": [
+        "u8-data-analysis",
+        "u8-d2-margin-of-error",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "u8.population-sample",
+        "f.fractions"
+      ],
+      "related": [
+        "u8.confidence-interval"
+      ],
+      "keyFormulas": [
+        "MOE=2s (teacher's informal usage; not the standard error of a mean)"
+      ],
+      "commonErrors": [
+        "thinking MOE is a mistake"
+      ]
+    },
+    {
+      "id": "u8.confidence-interval",
+      "name": "Confidence intervals",
+      "description": "Write and interpret an estimate +/- margin of error interval.",
+      "lessonIds": [
+        "u8-data-analysis",
+        "u8-d2-margin-of-error",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "u8.margin-of-error"
+      ],
+      "related": [
+        "u8.data-analysis"
+      ],
+      "keyFormulas": [
+        "x-bar +/- 2s (teacher's informal individual-value interval; not a CI for the mean)",
+        "p-hat +/- MOE"
+      ],
+      "commonErrors": [
+        "interpreting as % of data rather than where the true value lies"
+      ]
+    },
+    {
+      "id": "u8.simulations",
+      "name": "Simulations with randInt",
+      "description": "Model random events with a random integer generator and compute simulated probabilities.",
+      "lessonIds": [
+        "u8-d3-simulations",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "f.fractions"
+      ],
+      "related": [
+        "u8.margin-of-error"
+      ],
+      "keyFormulas": [
+        "randInt(low,high,n)"
+      ],
+      "commonErrors": [
+        "randInt(2,12) for two dice"
+      ]
+    },
+    {
+      "id": "u8.data-analysis",
+      "name": "Center and spread",
+      "description": "Choose and compute mean/median and range/SD/IQR and compare data sets.",
+      "lessonIds": [
+        "u8-data-analysis",
+        "u8-d5-review"
+      ],
+      "prerequisites": [
+        "f.fractions"
+      ],
+      "related": [
+        "u8.confidence-interval"
+      ],
+      "keyFormulas": [
+        "IQR=Q3-Q1"
+      ],
+      "commonErrors": [
+        "mean with outliers"
+      ]
+    },
+    {
+      "id": "u8.statistical-articles",
+      "name": "Evaluating statistical articles",
+      "description": "Judge a news article's data source, design, sample, graph and claim.",
+      "lessonIds": [
+        "u8-d4-reading-articles"
+      ],
+      "prerequisites": [
+        "u8.study-types",
+        "u8.bias"
+      ],
+      "related": [
+        "u8.correlation-causation"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "accepting headline claims"
+      ]
+    },
+    {
+      "id": "u8.correlation-causation",
+      "name": "Correlation vs causation",
+      "description": "Decide whether a study design supports a cause-and-effect conclusion.",
+      "lessonIds": [
+        "u8-d4-reading-articles"
+      ],
+      "prerequisites": [
+        "u8.study-types",
+        "u8.experiment-design"
+      ],
+      "related": [
+        "u8.statistical-articles"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "observational study does not show causation"
+      ]
+    }
+  ],
+  "skillChanges": [],
+  "discrepancies": [
+    {
+      "location": "Day 4 Stats Review New Key.doc, Q20-21 and Q22; Simulation notes key p.2 (two-dice randInt(2,12,10))",
+      "issue": "randInt(5,30,1) is offered as the simulation of rolling five dice once, and randInt(2,12,10) for the sum of two dice. randInt(a,b) makes every integer in the range equally likely, but sums of several dice are not equally likely (bell/triangular shaped, 7 most likely for two dice).",
+      "correction": "Simulate each die: sum(randInt(1,6,5)) for five dice once; for two dice use randInt(1,6,n)+randInt(1,6,n) (two lists added). randInt(2,12) is correct only for a single 11-sided spinner.",
+      "severity": "error"
+    },
+    {
+      "location": "Data Analysis Notes key p.1; Day 4 Stats Review New Key.doc Q17-19",
+      "issue": "Margin of error is defined as 'the most amount a value could be smaller or bigger than the mean' and computed as 2 x SD (e.g. 2x3.11=6.22, 2x1.62=3.24), and 'confidence interval' is mean +/- 1 or 2 SD. This is the empirical-rule range for individual data values, not the margin of error or CI for a population mean/proportion (which uses the standard error s/sqrt(n), or sqrt(p(1-p)/n)). The wording 'values you can be certain...' also overstates certainty.",
+      "correction": "Call mean +/- 2s the interval containing about 95% of individual values (for roughly normal data). A 95% CI for a population mean is x-bar +/- t* s/sqrt(n): for Timon (n=20, s=1.62, t* about 2.09) about +/- 0.76, i.e. roughly 1.14 to 2.66.",
+      "severity": "error"
+    },
+    {
+      "location": "Day 4 Stats Review New Key.doc Q19 (question asks 'What's wrong about this graph?'); Data Analysis Notes key p.1",
+      "issue": "The 95% interval (-1.34, 5.14) for cars per household is negative and the data are skewed counts (an outlier of 7), so the normal-curve model does not apply. The question 'What's wrong about this graph?' has no answer in the key.",
+      "correction": "Note that a negative number of cars is impossible, the data are not normal, so mean +/- 2 SD is not a valid 95% interval here.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 4 Stats Review New Key.doc Q12 and Q11",
+      "issue": "Key says Timon's phone-book study has no bias and that Pumba's sampling method is 'None'. A phone book (landlines) can under-cover households, and skipping non-answers to the next number is a nonresponse issue. Pumba's method is convenience sampling (first 20 driveways he came to).",
+      "correction": "Timon: possible under-coverage/nonresponse, though approximately systematic; Pumba: convenience sample with under-coverage.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 4 Stats Review New Key.doc Q16; Data Analysis Notes key p.2 Q10 (Alex's data, mean 68.85 vs median 68)",
+      "issue": "Outliers are identified by 'mean and median furthest apart'. In the review, Timon's mean/median are 1.9 vs 2 (gap 0.1) and Pumba's 1.05 vs 1 (gap 0.05), so the gaps are trivial; the real evidence is the value 7, far above Q3 = 2.5 (upper fence Q3 + 1.5 IQR = 4.75). The heuristic can point to the right data set but is weak.",
+      "correction": "Use IQR fences or visible distance from the rest; the mean-median gap is a weak heuristic.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 1 Notes key p.1 ('More on Sample Data')",
+      "issue": "States that each member must have an equal chance of being chosen and that a large number of random samples 'eliminates' bias. Equal chance applies to simple random sampling only (stratified and cluster samples give unequal inclusion/need weights), and random sampling does not remove nonresponse, leading-question or social-desirability bias.",
+      "correction": "Random selection avoids selection bias; response and wording bias must be handled separately.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 1 Notes key p.1-2",
+      "issue": "Parameter and statistic are described as a 'question/quantity' and the examples name the variable (music preference, who dreams in color); stratified sampling lacks 'random sample within each group'; experiments lack random assignment, control group and placebo; observational studies 'sample is unaware' is not always true. Also, 'Sample' is described as 'a proportion of the entire group' (a subset, not a proportion) and its examples (grade level, gender, clubs) are subgroups, not a sample.",
+      "correction": "A parameter/statistic is a numerical summary (e.g. 62% of students prefer pop); sample randomly within strata; experiments need random assignment and a comparison group.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 2 Margin of Error doc (Q9 Barnum's, Q10 poll)",
+      "issue": "The task estimates MOE from the range of sample statistics without stating a confidence level, and the poll interval 69% +/- 3.8% needs a random sample and a stated confidence level (usually 95%). A 95% margin for p-hat=0.69 and n=1003 is about 2.9% (about 3.1% at p=0.5), so the reported 3.8% likely reflects weighting/design effects.",
+      "correction": "State the 95% level and the random-sample condition; interpret as the true proportion likely lies in 65.2% to 72.8%.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 2 Margin of Error doc",
+      "issue": "Question numbering repeats '9' (two Q9s).",
+      "correction": "Renumber the second as 10 and the poll as 11.",
+      "severity": "typo"
+    },
+    {
+      "location": "Simulation notes key p.2 (baseball scenario)",
+      "issue": "'How many hits AND homeruns' uses sum(L1=1 and (L1=2 or 3 or 4)), which is always 0 because the outcomes are mutually exclusive; the generator also treats a home run as separate from a hit.",
+      "correction": "Use sum(L1<=4) for any hit including home runs.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Data Analysis Notes key p.2 (Alex's study, Q2-3)",
+      "issue": "Alex's method (2 random males from every classroom) is correctly labelled stratified (classroom = stratum). But the key says bias is 'Not possible' and 'not influenced'; heights are self-reported, only classes in 3rd block and only males present/responding are reached, so under-coverage, nonresponse and self-report error are still possible.",
+      "correction": "Stratified is acceptable; say 'little selection bias' rather than 'no bias possible'.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 4 Stats Review New Key.doc Q22",
+      "issue": "The five-dice frequency table is laid out for sums 1 through 10, but five-dice sums range from 5 to 30, so most possible sums cannot be recorded; the extracted table is also garbled.",
+      "correction": "Tabulate sums 5-30 (or bin them) and model each die separately.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 4 Stats Review New Key.doc Q6-7",
+      "issue": "Bias explanations overstate: 'everyone's answer would be the same' and 'everyone would say they would vote for him'.",
+      "correction": "Say responses would likely be skewed toward that group's views, not identical.",
+      "severity": "ambiguity"
+    }
+  ],
+  "unitTest": {
+    "reviewResources": [
+      "Day 4 Stats Review New.doc",
+      "Day 4 Stats Review New Key.doc"
+    ],
+    "topicsEmphasized": [
+      "Identify sampling method (random, stratified, systematic, cluster)",
+      "Bias type and its effect",
+      "Center/spread, 68/95% intervals",
+      "Simulation formulas with randInt and tables",
+      "Study types"
+    ],
+    "notes": "A Unit 8 Test (Day 6) is listed on the unit index page but has no page or files. Test format unknown."
+  },
+  "coverageGaps": [
+    "Convenience sampling is never named (Pumba's driveway study is implicit); undercoverage/'only asked basketball players' is used instead.",
+    "Simple random sampling is called just 'random'.",
+    "Experiments: no explicit coverage of control groups, placebo, blinding or replication; random assignment only appears as one investigation question.",
+    "Confidence intervals and margin of error are taught informally (mean +/- 2 SD, range of sample statistics, given poll MOE); no standard-error formulas or conditions (random sample, large enough n).",
+    "Correlation versus causation is not named; only the 'can we draw cause-and-effect conclusions' question appears.",
+    "Evaluating articles is covered; scatterplots/correlation coefficient are not covered."
+  ]
+}

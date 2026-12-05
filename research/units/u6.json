@@ -1,0 +1,1402 @@
+{
+  "unitId": "u6",
+  "number": 6,
+  "title": "Rational Expressions",
+  "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions",
+  "summary": "Unit 6 extends fraction arithmetic to polynomials: simplify, multiply, divide, add and subtract rational expressions, solve rational equations (checking for extraneous solutions), apply them to rate and work problems, and graph rational functions by reading zeros, vertical asymptotes, holes, intercepts and horizontal asymptotes from the factored form. It builds directly on factoring (Unit 2) and prepares students to analyze graphs with discontinuities.",
+  "notes": "Naming mismatch: the unit page and files use new numbering (Unit 6) but handwritten notes headers say \"Unit 5\" (old numbering), and the Day 5 notes key file is named \"Day 8\". The Day 6 page combines two days: Part 1 (Day 6) and Part 2 (Day 7); videos are labeled U6D5/U6D6. The site syllabus lists Day 4 practice, Day 5 application problems, Day 6 graphing, Day 7 review, Day 8 test (the test page itself is not in the unit index). \"Rational Functions Applications.pdf\" (linked as Day 5 homework) downloaded as a 404 error page, so Day 5 homework problems were not seen; the Day 5 notes key already lists 14 word problems. The .ppt decks for Day 3 and Day 7 were only crudely extracted and add little beyond titles. The student-mentioned NC Math 3 Honors Study Guide was not found and not read. Review packet includes inverse-of-rational questions that rely on Unit 1.",
+  "lessons": [
+    {
+      "id": "u6-d1-simplify-multiply-divide",
+      "order": 1,
+      "day": "Day 1",
+      "title": "Simplifying, Multiplying and Dividing Rational Expressions",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-1-simplifying-multiplying-and-dividing-rational-expressions",
+      "skills": [
+        "u6.simplify-rational",
+        "u6.rational-domain",
+        "u6.multiply-divide-rational"
+      ],
+      "objectives": [
+        "Factor numerators and denominators (GCF first) and cancel common factors to simplify a rational expression.",
+        "State the excluded values (restrictions on the domain) of a rational expression before cancelling.",
+        "Multiply rational expressions by factoring everything and cancelling across numerators and denominators.",
+        "Divide rational expressions by multiplying by the reciprocal of the second fraction.",
+        "Recognise sum/difference of cubes and other special patterns inside rational expressions."
+      ],
+      "topicsFromSource": [
+        "Rules for simplifying: state restrictions, factor (GCF first), cancel like factors top and bottom, reduce coefficients",
+        "Three simplify examples: difference of squares over a trinomial; trinomial with GCF over monomial times binomial; cubic polynomials (sum/difference of cubes factoring, with a margin note pointing back to the earlier polynomial unit)",
+        "Rules for multiplying: factor, multiply across cancelling like factors, reduce coefficients (four examples, the last cancelling completely to 1)",
+        "Rules for dividing: factor, multiply by reciprocal (circled second fraction), cancel, reduce (four examples including a stacked/complex-fraction layout and a sum-of-cubes example)",
+        "Kuta practice sheet: 10 multiply and 10 divide problems, each with \"state the excluded values\""
+      ],
+      "teacherConventions": [
+        "Slide rule list puts \"State any restrictions on the domain (excluded numbers)\" as step 1 of simplify/multiply/divide, but the handwritten key examples (viewed) never list restrictions",
+        "Always factor GCF first, then factor trinomials/special patterns, then cancel; final answer boxed in factored form",
+        "For division, circle the divisor, flip it, then \"cancel out like factors by cross multiplication\"",
+        "Kuta key lists excluded values as a set, using every zero of every ORIGINAL denominator (including the divisor numerator after flipping)",
+        "Calls the objects \"rational functions\" and \"rational expressions\" interchangeably; notes header says \"Unit 5\" (old numbering)"
+      ],
+      "exampleTypes": [
+        "Simplify a quadratic over a quadratic where one binomial factor cancels (difference-of-squares numerator over a factorable trinomial), integer coefficients under about 30",
+        "Simplify a trinomial with a leading GCF of 2 over a monomial times a binomial; result is a factored quotient with a monomial in the denominator",
+        "Simplify a degree-2 over degree-3 expression needing a difference-of-cubes denominator and a trinomial with leading coefficient greater than 1",
+        "Multiply two rational expressions with monomial/binomial factors where numeric cross-cancelling leaves a numeric fraction",
+        "Multiply two rational expressions where all four polynomials factor and everything cancels to 1",
+        "Divide rational expressions of difference-of-squares / x^2+x type; divide using a stacked complex-fraction layout",
+        "Divide where one numerator is a sum of cubes with a GCF of 3 and the other is a quadratic with GCF 2; everything cancels to a constant",
+        "Kuta mixed set: monomial-only products, binomial products, trinomials with leading coefficients up to about 25, each requiring excluded values"
+      ],
+      "vocabulary": [
+        {
+          "term": "Rational expression",
+          "definition": "A fraction whose numerator and denominator are polynomials."
+        },
+        {
+          "term": "Excluded value (restriction)",
+          "definition": "A value of the variable that makes a denominator equal to 0, so the expression is undefined there."
+        },
+        {
+          "term": "Reciprocal",
+          "definition": "The fraction flipped upside down; dividing by a fraction is the same as multiplying by its reciprocal."
+        },
+        {
+          "term": "Like factors",
+          "definition": "Identical factors that appear once on top and once on bottom and can be cancelled (only factors, never terms)."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Cancelling a common factor",
+          "latex": "\\frac{a\\,c}{b\\,c}=\\frac{a}{b}",
+          "conditions": "c \\neq 0 (and b \\neq 0); the restriction on c must still be stated for the original expression"
+        },
+        {
+          "name": "Multiplying fractions",
+          "latex": "\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}",
+          "conditions": "b \\neq 0, d \\neq 0"
+        },
+        {
+          "name": "Dividing fractions",
+          "latex": "\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}",
+          "conditions": "b, c, d all nonzero (c = 0 is also excluded because you cannot divide by 0)"
+        },
+        {
+          "name": "Sum of cubes",
+          "latex": "a^3+b^3=(a+b)(a^2-ab+b^2)",
+          "conditions": "a and b may be numbers or expressions; the quadratic factor does not factor further over the reals"
+        },
+        {
+          "name": "Difference of cubes",
+          "latex": "a^3-b^3=(a-b)(a^2+ab+b^2)",
+          "conditions": "a and b may be numbers or expressions; the quadratic factor does not factor further over the reals"
+        }
+      ],
+      "misconceptions": [
+        "Cancelling terms instead of factors, e.g. cancelling the x in (x+5)/x, or cancelling a numeric term in the numerator against a numeric term in a cubic denominator",
+        "Forgetting to factor out the GCF first, which hides a common binomial factor",
+        "Finding excluded values from the simplified answer instead of the original denominators",
+        "In division, forgetting that the excluded values also include zeros of the numerator of the divisor (it ends up in the denominator after flipping)",
+        "Flipping the first fraction instead of the second",
+        "Sign slip when a factor is (a-x) vs (x-a): they are opposites, not equal",
+        "Treating the trinomial x^2+3x+9 (irreducible) as if it could factor and cancel"
+      ],
+      "honorsExtensions": [
+        "Sum/difference of cubes inside rational expressions, tied back to the polynomial unit (margin note in the key points to the earlier unit)",
+        "Bonus problem at the end of the homework: a product whose trinomials have large leading coefficients",
+        "Stacked complex-fraction division example in the notes"
+      ],
+      "resources": [
+        {
+          "name": "U6D1 Simplify Rational Expressions.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12vS3ZQj6K_IpjMFMyZ2RaLIR6i00UkzX",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Unit 6 Day 1.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1HJZBvaScgVXh3J7jlUfVaTBBltVidIps",
+          "inspected": true,
+          "method": "text",
+          "note": "Extracted text gave only the rule lists; example slides are images"
+        },
+        {
+          "name": "Day 1 Rational Operations Notes.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=13H1R9vdEIrOBLiwwwhN19szeUiXnZA21",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Unit 6 Day 1 Multiplying and Dividing Rational Expressions.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1g8l4HXKJYQfDn_7bFtknPk2o9nciYLgL",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 6 Day 1 Multiplying and Dividing Rational Expressions with Answers.pdf",
+          "type": "practice-key",
+          "url": "https://drive.google.com/open?id=11hnMr7KVzXL-GDbn23USOAr0a0sLcoeV",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Rational Operations Homework 1.docx",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=11XnxbCf3f4aZrn11-Y_0F0e2vtYbLV8b",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Rational Operations Homework 1 Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=13I_cvkRgyDKOLlik0a-pAQxX1YmrwOoI",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u6-d2-add-subtract",
+      "order": 2,
+      "day": "Day 2",
+      "title": "Adding and Subtracting Rational Expressions",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-2-adding-and-subtracting-rational-expressions",
+      "skills": [
+        "u6.add-subtract-rational",
+        "u6.rational-domain",
+        "u6.complex-fractions"
+      ],
+      "objectives": [
+        "Find the least common denominator (LCD) of polynomial denominators by factoring.",
+        "Rewrite each rational expression over the LCD and add or subtract the numerators.",
+        "Distribute a subtraction sign across the whole second numerator.",
+        "Recognise (a-x) vs (x-a) and rewrite using a factor of -1 to get a common denominator.",
+        "Simplify complex fractions by rewriting the numerator and denominator as single fractions and dividing."
+      ],
+      "topicsFromSource": [
+        "Warm-up: divide rational expressions (review of Day 1)",
+        "Review of LCD from numeric fractions and the reminder that multiply/divide need no common denominator but add/subtract do",
+        "Five steps: factor denominators, create common denominator, add/subtract numerators, refactor if possible, reduce coefficients; denominators left in factored form",
+        "Ten worked examples in increasing difficulty: same monomial denominator; same factored quadratic denominator; one denominator a numeric multiple of the other; two different linear binomials; linear vs quadratic sharing that linear factor; opposite denominators; then three complex fractions and one three-term expression with a whole-number term",
+        "Opposite-binomial trick: rewrite a reversed denominator as the negative of the standard form and flip the sign of its numerator",
+        "Slide deck \"you try\" examples with LCDs of two distinct factors, a repeated factor, and three distinct factors; slides list excluded values next to the LCD",
+        "Kuta homework (20 problems) with answers and Homework 1 (10 problems + bonus)"
+      ],
+      "teacherConventions": [
+        "Rewrites an adding/subtracting problem as a vertical set of steps: factor, show multiplier above each fraction in a different colour, build the LCD, then combine numerators",
+        "Leaves the LCD denominator in factored form; only multiplies numerator out",
+        "Rewrites a reversed denominator as the negative of the standard form (writes \"rewrite!\") and flips the sign of the numerator",
+        "For complex fractions: rewrite the big fraction bar as a division sign with parentheses, simplify each part separately, flip and multiply",
+        "Slide examples list excluded values as \"x ≠ -1, -3\" next to the LCD",
+        "Again the handwritten pages are headed \"Unit 5\" (old numbering)"
+      ],
+      "exampleTypes": [
+        "Subtract two fractions with the same monomial denominator, small integer numerators",
+        "Add two fractions with the same factored quadratic denominator",
+        "Add fractions where one denominator is a numeric multiple of the other after factoring out a GCF; answer reduces by a common numeric factor",
+        "Add/subtract two different linear binomial denominators",
+        "Add where one denominator is a quadratic containing the other linear factor; numerator result factors out a GCF",
+        "Add where denominators are opposites (a quadratic and its reverse-ordered negative)",
+        "Complex fraction with one repeated linear denominator throughout; result is a linear-over-linear quotient",
+        "Complex fraction with two different linear denominators in both numerator and denominator; result is a monomial over a linear",
+        "Complex fraction mixing a difference-of-squares denominator, a constant, and a second linear denominator; final answer left as an unfactorable numerator over a product",
+        "Three-term expression with a whole-number third term; LCD is the product of two factors",
+        "Kuta Day 2 set: 20 problems from same-denominator monomials to three-factor LCDs"
+      ],
+      "vocabulary": [
+        {
+          "term": "Least common denominator (LCD)",
+          "definition": "The smallest expression that every denominator divides evenly into; built from each distinct factor at its highest power."
+        },
+        {
+          "term": "Complex fraction",
+          "definition": "A fraction whose numerator or denominator (or both) contains fractions."
+        },
+        {
+          "term": "Equivalent fraction",
+          "definition": "The same value written over a different denominator by multiplying top and bottom by the same factor."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Adding with a common denominator",
+          "latex": "\\frac{a}{c}+\\frac{b}{c}=\\frac{a+b}{c}",
+          "conditions": "c \\neq 0"
+        },
+        {
+          "name": "Subtracting with a common denominator",
+          "latex": "\\frac{a}{c}-\\frac{b}{c}=\\frac{a-b}{c}",
+          "conditions": "c \\neq 0; subtract the entire numerator b"
+        },
+        {
+          "name": "Opposite binomials",
+          "latex": "a-x=-(x-a)",
+          "conditions": "use to match denominators like 4-y^2 and y^2-4"
+        },
+        {
+          "name": "Unlike denominators",
+          "latex": "\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}",
+          "conditions": "b,d \\neq 0; use the LCD instead of bd when they share factors"
+        }
+      ],
+      "misconceptions": [
+        "Adding denominators or adding straight across (a/b + c/d = (a+c)/(b+d))",
+        "Using the product of denominators instead of the LCD when they share a factor, leaving an unsimplified answer",
+        "Forgetting to distribute the minus sign: (x+4)-(x-3) mis-simplified as x+4-x-3",
+        "Only multiplying the numerator term and not the whole-number term when building the LCD (e.g. 5 over 1)",
+        "Cancelling terms in the final numerator over denominator instead of factors",
+        "Missing that (x-3) and (3-x) are opposites rather than unrelated denominators",
+        "Mis-expanding a constant times a difference of squares when combining (sign error)"
+      ],
+      "honorsExtensions": [
+        "Complex fractions (examples 7-9 in notes and bonus questions 31-34 on the Day 4 sheet)",
+        "Three-term and three-distinct-factor LCDs (slide you-try problems)"
+      ],
+      "resources": [
+        {
+          "name": "U6D2 Add and Subtract Rational Expressions.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=131Ri5a5gCmwiI6eL5Jn-2yVU9ksc2POh",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 2 add and sub rational expressions.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=16sL-HhrivZPCoGBOCpWxTR0jgqWHXA-W",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 2 Rational Operations Notes.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=13M7KdJM0C7bKJf_h6u0u5ld_07nrafdD",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 2 Adding and Subtracting Rational Expressions.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1JzYDyRuVxzPS2JOmq9KP8O0sF6bmN45d",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 2 Adding and Subtracting Rational Expressions with Answers.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1NlIvf3hjQJS7v8IUDJb8p0QVuSSkId1c",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Rational Operations Homework 1.docx",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=11XnxbCf3f4aZrn11-Y_0F0e2vtYbLV8b",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Rational Operations Homework 1 Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=13I_cvkRgyDKOLlik0a-pAQxX1YmrwOoI",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u6-d3-solve-rational",
+      "order": 3,
+      "day": "Day 3",
+      "title": "Solving Rational Expressions (Equations)",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-3-solving-rational-expressions",
+      "skills": [
+        "u6.solve-rational",
+        "u6.extraneous-rational",
+        "u6.rational-domain"
+      ],
+      "objectives": [
+        "Find excluded values by setting each denominator equal to zero.",
+        "Clear fractions by multiplying every term by the LCD (or cross-multiplying when each side is a single fraction).",
+        "Solve the resulting polynomial equation (linear or quadratic).",
+        "Check every answer against the excluded values and reject extraneous solutions."
+      ],
+      "topicsFromSource": [
+        "Check for excluded/restricted values: set denominator = 0",
+        "Excluded-value examples and you-try (factored, monomial and linear denominators)",
+        "Six-step process: factor denominators, find excluded values, get a common denominator, cancel all denominators, solve, check against restrictions",
+        "Worked equations: same denominators; different denominators with numbers; a three-fraction equation whose quadratic gives one valid and one extraneous root",
+        "Method 1 (LCD) vs Method 2 (cross multiply) side by side on three equations, one of which produces an extraneous root only in the cross-multiplied quadratic",
+        "Homework 2: ten rational equations with excluded values and check; hints give answers"
+      ],
+      "teacherConventions": [
+        "Always writes \"x ≠ ...\" beside the problem before solving",
+        "Draws a red arrow from the restriction to the final answer with a check mark or an X",
+        "Multiplies each term by LCD / itself, writes the cancelled form, then solves what remains",
+        "Cross-multiplication is only used on single-fraction = single-fraction equations (the notes never use it with several fractions on a side)",
+        "Extraneous solution shown with a red X next to the rejected root; in the side-by-side example, cross-multiplying creates the extra root x equal to the restricted value",
+        "Notes page headed \"Unit 5: Solving Rational Equations\" (old numbering); PPT notes \"support answers numerically and graphically\""
+      ],
+      "exampleTypes": [
+        "Find excluded values only (factored binomial products, a squared monomial, linear denominators, quadratics with irreducible numerators), small integers",
+        "Equation with a single common denominator that reduces to a linear equation (integer answer, may be negative)",
+        "Equation with two different monomial/binomial denominators plus a numeric denominator; integer answers",
+        "Equation with three fractions whose LCD is a factored quadratic; the resulting quadratic gives one valid and one extraneous root",
+        "Proportion-style equation solved by LCD or cross-multiplying (fractional answer)",
+        "Equation where cross-multiplying yields a quadratic with an extraneous root while the LCD method yields only the valid root",
+        "Equation with one side a polynomial over 1 and the other a constant over x; both quadratic roots valid",
+        "Homework 2: ten equations with integer answers, several negative"
+      ],
+      "vocabulary": [
+        {
+          "term": "Rational equation",
+          "definition": "An equation that contains one or more rational expressions."
+        },
+        {
+          "term": "Extraneous solution",
+          "definition": "A value that comes out of the algebra but makes an original denominator zero, so it is not a real solution."
+        },
+        {
+          "term": "Restricted (excluded) value",
+          "definition": "A value of x that makes a denominator zero."
+        },
+        {
+          "term": "Cross multiplication",
+          "definition": "For a/b=c/d, rewrite as ad=bc; valid when each side is a single fraction."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Cross multiplication",
+          "latex": "\\frac{a}{b}=\\frac{c}{d}\\ \\Longrightarrow\\ ad=bc",
+          "conditions": "b \\neq 0, d \\neq 0; check answers for extraneous roots"
+        },
+        {
+          "name": "Clear denominators",
+          "latex": "\\text{multiply every term by the LCD}",
+          "conditions": "LCD \\neq 0, so exclude its zeros"
+        },
+        {
+          "name": "Restriction",
+          "latex": "\\text{denominator}=0\\Rightarrow x\\ne\\text{those values}",
+          "conditions": "applied to every denominator in the original equation"
+        }
+      ],
+      "misconceptions": [
+        "Not checking solutions; keeping x=4 when 4 is an excluded value",
+        "Multiplying only some terms by the LCD",
+        "Cross-multiplying an equation that has more than one fraction on a side",
+        "Distributing incorrectly when multiplying (x+2)(x-5) or (-x+1)(x-5)",
+        "Dropping the denominators and treating the problem as an expression to simplify",
+        "Thinking a quadratic always gives two valid answers",
+        "Finding restrictions after cancelling a factor instead of from the original denominators"
+      ],
+      "honorsExtensions": [
+        "Quadratic outcome with an extraneous root (equations 4 and 6 in notes)",
+        "Homework equations with a factored quadratic denominator that shares a factor with another denominator"
+      ],
+      "resources": [
+        {
+          "name": "U6D3 Solving Rational Equations.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=132A7tATczMydxhhZYsFGTWHkpMoztutl",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 3 Solving Rational Expressions.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1tfovChaxPJZkPU3MPPum75100x78lkYY",
+          "inspected": true,
+          "method": "text",
+          "note": "Binary .ppt with crude ole-strings extraction; only slide titles and the LCD step list were recoverable"
+        },
+        {
+          "name": "Day 3 Solving Rational Function Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=13Q2hGhJ20X6g68ucDJK3IGhcZLDB3TQQ",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Solving Rational Functions Homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=13SehCrp1qnzarsRxPkkqJWWi_-6NJAl_",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Solving Rational Functions Homework 2 Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=13bNkPaBTT2Cc8yzx43-gYGxzSvhajJ_8",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u6-d4-practice",
+      "order": 4,
+      "day": "Day 4",
+      "title": "Rational Expression Practice",
+      "kind": "practice",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-4-rational-expression-practice",
+      "skills": [
+        "u6.simplify-rational",
+        "u6.multiply-divide-rational",
+        "u6.add-subtract-rational",
+        "u6.solve-rational",
+        "u6.rational-domain",
+        "u6.complex-fractions"
+      ],
+      "objectives": [
+        "Decide which operation a problem asks for and choose the matching method.",
+        "State restricted values for every problem.",
+        "Only solve for x when an equals sign is present.",
+        "Simplify complex fractions (bonus)."
+      ],
+      "topicsFromSource": [
+        "Mixed practice worksheet: 7 simplify, 6 multiply/divide, 9 add/subtract, 8 solve, 4 bonus complex fractions",
+        "Worksheet header: \"Pay attention to the operation. What are the restricted values? Only solve if you see an equal sign.\"",
+        "Hints page gives final answers only"
+      ],
+      "teacherConventions": [
+        "Emphasis on identifying operation before acting",
+        "Restricted values requested for every problem, not just equations",
+        "Answers given in factored form for rational outputs and as x = values for equations"
+      ],
+      "exampleTypes": [
+        "Simplify multi-variable monomials with exponents, and binomial/trinomial fractions",
+        "Multiply/divide trinomials over binomials, including a division that needs a trinomial factored",
+        "Add/subtract with same denominator, with unlike linear denominators, and with a numeric-multiple denominator",
+        "Solve equations: same denominators; numeric denominators; a quadratic leading to two valid roots; one fractional answer",
+        "Complex fractions with two-term numerator and denominator (bonus)"
+      ],
+      "vocabulary": [
+        {
+          "term": "Restricted values",
+          "definition": "Values that make any denominator zero; must be listed for the original problem."
+        },
+        {
+          "term": "Complex fraction",
+          "definition": "A fraction that has fractions in its numerator and/or denominator."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Complex fraction as division",
+          "latex": "\\frac{A/B}{C/D}=\\frac{A}{B}\\cdot\\frac{D}{C}",
+          "conditions": "B, C, D \\neq 0"
+        }
+      ],
+      "misconceptions": [
+        "Solving an expression (no equal sign) as if it were an equation",
+        "Applying add/subtract common-denominator steps to a multiplication problem",
+        "Listing restrictions from the simplified answer only",
+        "Dropping a negative sign when a subtraction is distributed"
+      ],
+      "honorsExtensions": [
+        "Bonus complex fractions (31-34)"
+      ],
+      "resources": [
+        {
+          "name": "Day 4 Rational Operation Practice Worksheet.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=13pwFUn_skFN4LbU7r7-O9db1Ic-NOE_m",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 4 Rational Operation Worksheet Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=13wkeM2e4mZHWHkdA1Niccb2LiJ4D-KlK",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u6-d5-work-problems",
+      "order": 5,
+      "day": "Day 5",
+      "title": "Rational Work Problems",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-5-rational-work-problems",
+      "skills": [
+        "u6.work-problems",
+        "u6.solve-rational"
+      ],
+      "objectives": [
+        "Set up rate/proportion equations from distance-rate-time word problems with wind or current.",
+        "Set up \"number and its reciprocal\" equations.",
+        "Model shared work by adding individual rates and setting the sum equal to 1 job.",
+        "Model average cost per person as (fixed + per-unit)/x.",
+        "Evaluate and solve a rational model (antibiotic concentration) and interpret solutions."
+      ],
+      "topicsFromSource": [
+        "Equal-time distance problems: d1/s1 = d2/s2 (two travellers, truck vs train, boat downstream/upstream, plane with/against wind)",
+        "Number-and-reciprocal problems (number minus/plus a multiple of its reciprocal equals a constant)",
+        "Average cost problem: (fixed fee + per-person charge x)/x = target average",
+        "Concentration model of the form C = kt/(t^2+m): evaluate at a given t; solve C = 4 giving two times (2.5 h and 10 h)",
+        "Work together: two people; two hoses with a drain; four students with different times per problem; two workers with times in minutes",
+        "Rational Functions Applications.pdf is linked as homework but the downloaded file is a 404 page"
+      ],
+      "teacherConventions": [
+        "Table of d = distance, S/r = speed, ratio form d_a/S_a = d_b/S_b",
+        "Speed of the current or wind added for downstream/with wind and subtracted for upstream/against wind",
+        "Work rates: each person contributes x/(time alone); sum = 1; multiply by the LCD (60, 120, 15)",
+        "Hose draining is subtracted; final answers given in decimals (1.9 hr, 17.14 hr) after exact fraction (15/8, 120/7)",
+        "Notes key file is named \"Day 8\" (old numbering) while the page is Day 5"
+      ],
+      "exampleTypes": [
+        "Same time, two vehicles, one speed 4 or 20 mph faster; speeds around 40-60 mph, distances 96-240 miles",
+        "Boat with current 6-8 mph, 47-450 miles; plane with 29 mph wind, 300-450 miles",
+        "Number plus/minus a multiple of its reciprocal equals a constant; quadratic gives two numbers or one double root",
+        "Average cost per child with a fixed room fee and per-child charge; whole-number answer",
+        "Evaluate a rational concentration formula at t=4 (about 4.88 mg/dl) and find when it equals 4 mg/dl",
+        "Two workers with rates 1/3 and 1/5 per hour",
+        "Three-part rate problem with a drain",
+        "Four workers, each solving one problem in 3-6 minutes; group time per problem, then time for ten problems",
+        "Two workers with 15 min and 60 min; combined time shorter than either"
+      ],
+      "vocabulary": [
+        {
+          "term": "Rate",
+          "definition": "How much work is done (or distance travelled) per unit of time."
+        },
+        {
+          "term": "Combined work rate",
+          "definition": "The sum of the individual rates of everyone working together."
+        },
+        {
+          "term": "Downstream / upstream",
+          "definition": "Moving with / against the current, so speed is boat speed plus / minus current."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Work together",
+          "latex": "\\frac{1}{t_1}+\\frac{1}{t_2}=\\frac{1}{t}",
+          "conditions": "one job done by workers with individual times t_1, t_2; draining terms are subtracted"
+        },
+        {
+          "name": "Equal-time travel",
+          "latex": "\\frac{d_1}{r_1}=\\frac{d_2}{r_2}",
+          "conditions": "both trips take the same time"
+        },
+        {
+          "name": "Distance-rate-time",
+          "latex": "t=\\frac{d}{r}",
+          "conditions": "constant rate"
+        },
+        {
+          "name": "Average cost per item",
+          "latex": "\\bar{C}=\\frac{F+vx}{x}",
+          "conditions": "F fixed cost, v cost per unit, x > 0"
+        },
+        {
+          "name": "Rational concentration model",
+          "latex": "C(t)=\\frac{kt}{t^2+m}",
+          "conditions": "t \\ge 0; solving C = c gives a quadratic with up to two valid times (the teacher uses a model of this form)"
+        }
+      ],
+      "misconceptions": [
+        "Adding times instead of rates",
+        "Treating the drain like another filler (adding instead of subtracting its rate)",
+        "Adding the wind/current to the upstream speed or subtracting for downstream",
+        "Answering with x when the question asks for another speed (Brad = x+4)",
+        "Forgetting units (hours vs minutes) when setting the sum equal to 1",
+        "Rounding too early, or choosing the t=2.5 vs t=10 root without interpreting it in context"
+      ],
+      "honorsExtensions": [
+        "Rational model C(t)=50t/(t^2+25) with a two-solution quadratic and interpretation",
+        "Four-person work problem with LCD 60"
+      ],
+      "resources": [
+        {
+          "name": "Day 8 Rational Work Problems Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=14O3Ih-Ws7RNqSAWWA9Dq2lBF36DeDDVe",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Rational Functions Applications.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1vdWli_swVsJ_xU85scea5E7ccgrD0rjm",
+          "inspected": false,
+          "reason": "downloaded file is a Google Drive 404 error page, not the worksheet"
+        }
+      ]
+    },
+    {
+      "id": "u6-d6-graphing-rational",
+      "order": 6,
+      "day": "Day 6-7",
+      "title": "Graphing Rational Functions (Investigations Part 1 and 2)",
+      "kind": "investigation",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-6-graphing-rational-functions",
+      "skills": [
+        "u6.rational-graph",
+        "u6.holes-va",
+        "u6.horizontal-asymptotes",
+        "u6.rational-intercepts",
+        "u6.slant-asymptote",
+        "u6.rational-domain"
+      ],
+      "objectives": [
+        "Identify zeros (x-intercepts) from numerator factors and decide whether the graph passes through or bounces.",
+        "Identify vertical asymptotes from denominator factors and decide whether the graph approaches in the same or opposite directions.",
+        "Find the y-intercept by substituting x=0.",
+        "Find holes from common factors and compute their y-coordinate.",
+        "Use degrees of numerator and denominator to find the horizontal asymptote or detect a slant/oblique one.",
+        "Combine features to sketch or match the graph."
+      ],
+      "topicsFromSource": [
+        "Part 1 (calculator investigation, Day 6): graph three starter functions (1 over a linear; linear over a product of two linears; a squared-binomial numerator over three linear denominators); zeros in numerator, VA in denominator; calculator shows ERROR at a VA; keep the function factored",
+        "Squared binomial effects: squared numerator factor bounces, squared denominator factor approaches the asymptote from the same direction; unsquared approaches from opposite directions",
+        "Part 2 (Day 7): review, end behavior has three possible answers (approach -infinity, +infinity, specific number), horizontal asymptote rules by degree",
+        "Comparison table: deg num < deg den: y=0; equal: y=ratio of leading coefficients; greater: \"not HA, instead slant/oblique asymptote\" (margin example given is a gap of 2, which is not slant)",
+        "Features template: zero(es), what happens (pass/bounce), y-intercept, vertical asymptotes, approaches (same/opposite), hole(s), horizontal asymptote",
+        "Holes: repeating factor in numerator and denominator; holes show as ERROR in the table; hole y-value found by plugging the x into the simplified function",
+        "Difference VA vs hole: VA is a barrier (infinite discontinuity), hole is a single missing point drawn as an open circle",
+        "Homework 3 (docx, Day 6-7): six function-feature tables and four description-to-graph matching problems (graphs are images, not viewed)"
+      ],
+      "teacherConventions": [
+        "Features organised as zero(es) / what happens / y-intercept / vertical asymptotes / approaches / hole(s) / horizontal asymptote",
+        "Intercepts written as ordered pairs",
+        "Teacher words the rule as \"not squared = pass / squared = bounce\" (the accurate rule is odd vs even multiplicity)",
+        "Hole written as an ordered pair; y-coordinate found by substituting the x-value into the function after cancelling",
+        "HA found by writing the ratio of leading terms (e.g. x^2/x^2 gives y = ratio of leading coefficients)",
+        "Vertical asymptotes written x = a; horizontal asymptote y = b",
+        "Teacher stresses keeping the function factored; notes headed \"Unit 5\" (old numbering)",
+        "Calculator table check: ERROR at a VA or a hole"
+      ],
+      "exampleTypes": [
+        "Linear numerator over a squared linear denominator: one pass zero, VA approached from the same side, HA y=0, fractional negative y-intercept",
+        "Mixed multiplicity with an x factor: two pass zeros and one bounce zero, two VAs with opposite-direction approach, y-intercept at the origin, degree gap shown as the slant example (see discrepancies)",
+        "Squared-binomial numerator over two linears: bounce zero, y-intercept a small negative integer, HA y=1",
+        "Hole examples: a constant-multiple numerator with one cancelled factor giving a hole with a fractional y; a second with a hole and a VA; a double hole with a squared VA and HA y=0",
+        "Homework 3 features: quadratics over products with common factors, degree comparison, sketches",
+        "Matching problems: description giving HA, intercepts, VAs and holes to one of four graphs",
+        "IXL N.1 practice videos (undefined values / holes) referenced for extra practice"
+      ],
+      "vocabulary": [
+        {
+          "term": "Vertical asymptote (VA)",
+          "definition": "A vertical line x=a the graph approaches but never crosses; occurs where a denominator factor stays zero after cancelling."
+        },
+        {
+          "term": "Hole",
+          "definition": "A single missing point (open circle) where a common factor of top and bottom cancels."
+        },
+        {
+          "term": "Horizontal asymptote (HA)",
+          "definition": "A horizontal line y=b that the graph approaches as x goes to ±∞."
+        },
+        {
+          "term": "Slant (oblique) asymptote",
+          "definition": "A slanted line the graph approaches when the numerator degree is exactly one more than the denominator degree."
+        },
+        {
+          "term": "End behavior",
+          "definition": "What y approaches as x goes to -∞ and +∞."
+        },
+        {
+          "term": "Pass / bounce",
+          "definition": "At a zero, the graph crosses the axis (odd multiplicity) or touches and turns around (even multiplicity)."
+        },
+        {
+          "term": "Point of discontinuity",
+          "definition": "A point where the function is not continuous, such as a hole."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Rational function in factored form",
+          "latex": "f(x)=\\frac{a\\,(x-z_1)(x-z_2)\\cdots}{(x-p_1)(x-p_2)\\cdots}",
+          "conditions": "common factors cancel to give holes; keep factored to read features"
+        },
+        {
+          "name": "Zeros",
+          "latex": "f(x)=0\\iff \\text{numerator}=0 \\text{ and denominator}\\neq0",
+          "conditions": "a numerator factor cancelled by the denominator gives a hole, not an x-intercept"
+        },
+        {
+          "name": "Vertical asymptote",
+          "latex": "x=p\\ \\text{where the factor }(x-p)\\text{ remains in the denominator after cancelling}",
+          "conditions": "graph approaches from opposite sides for odd multiplicity of (x-p), same side for even multiplicity"
+        },
+        {
+          "name": "y-intercept",
+          "latex": "f(0)",
+          "conditions": "0 in the domain; otherwise no y-intercept"
+        },
+        {
+          "name": "HA when deg N < deg D",
+          "latex": "y=0",
+          "conditions": "degree of numerator less than degree of denominator"
+        },
+        {
+          "name": "HA when deg N = deg D",
+          "latex": "y=\\frac{a_n}{b_n}",
+          "conditions": "deg N = deg D; a_n and b_n are the leading coefficients (reading degrees before or after cancelling a common factor gives the same ratio)"
+        },
+        {
+          "name": "Hole coordinates",
+          "latex": "\\left(c,\\ f_{\\text{simplified}}(c)\\right)",
+          "conditions": "x=c is a zero of a factor that appears in both numerator and denominator and is cancelled entirely (higher multiplicity in the denominator leaves a VA at c as well); evaluate the simplified function at c"
+        },
+        {
+          "name": "Slant asymptote",
+          "latex": "f(x)=\\frac{N(x)}{D(x)}=mx+b+\\frac{R(x)}{D(x)}\\ \\Rightarrow\\ y=mx+b",
+          "conditions": "only when deg N = deg D + 1 (found by long division; the teacher only identifies it); no HA in this case"
+        }
+      ],
+      "misconceptions": [
+        "Calling every denominator zero a vertical asymptote even when the factor cancels (hole)",
+        "Counting a cancelled numerator factor as an x-intercept",
+        "Forgetting to plug the hole x-value into the simplified function to get the y-coordinate",
+        "Using the HA rule on the unfactored mess and mixing up degree and leading coefficient",
+        "Thinking the graph can never cross a horizontal asymptote",
+        "Writing a slant asymptote whenever degree N > degree D, when it applies only for exactly one more",
+        "Reading approach direction for odd multiplicities higher than 1 (cubed factors) as \"same\"",
+        "Sign errors when substituting 0 into factors like (x-4) for the y-intercept, e.g. losing the negative from a denominator factor"
+      ],
+      "honorsExtensions": [
+        "Features tables with a hole AND a VA AND a squared factor in one function",
+        "Degree-greater-than case: slant/oblique asymptote (only identified, not found)",
+        "Matching descriptions to unlabeled graphs (Homework 3 #7-10)"
+      ],
+      "resources": [
+        {
+          "name": "U6D5 Undefined Values, VA, Holes, Intercepts (Part 1).mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=132GdSpvsLkiFx03kgLQgu2CD1Al_fEho",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "U6D5 (Part 2) Horizontal Asymptotes and Graphing Rational Expressions.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=137bEkTnvUEFY1lV-Kx3TH50SN9CflWR9",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "U6D6 Practice IXL N.1.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=13IQMHMgNkpNG72HiSscHYHfq8y026-dQ",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "U6D5 (Part 1) DeltaMath Holes Example.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=137amoVzLTn58Nbp0iuViYCQiDFdVNlfi",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 6 Graphing Rational Functions Investigation Part 1 Guided.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=14GO_ylbOWqDOMZV3IkJ4kKD8PoYT4V6G",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 6 Graphing Rational Functions Investigation Part 1 Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=148qPlsxTbZytdEsFCGwcIVQXIBiFjCK7",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 7 Graphing Rational Functions.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=19PYXExKABAJyYSUTO3liDildQ0RpnPW4",
+          "inspected": true,
+          "method": "text",
+          "note": "Binary .ppt with crude ole-strings extraction; only the title was recoverable"
+        },
+        {
+          "name": "Day 7 Graphing Rational Functions Investigation Part 2 Guided Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=14O0Mgtf7_X0vnq4iU0HE5TTbwi2Ox-yS",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 7 Graphing Rational FUnctions Investigation Part 2 Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=14LWDAB0Wii1H0U4smgkrV2oYmPEAYoWS",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 6-7 Graphing Rational Functions Homework 3.docx",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=14K9O_FO8OOFEw1UQSQ8-hUB8edTFfsoF",
+          "inspected": true,
+          "method": "text",
+          "note": "Embedded graphs for the matching questions are images and were not viewed"
+        }
+      ]
+    },
+    {
+      "id": "u6-d7-review",
+      "order": 7,
+      "day": "Day 7",
+      "title": "Unit 6 Review",
+      "kind": "review",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-6-rational-expressions/day-7-review",
+      "skills": [
+        "u6.simplify-rational",
+        "u6.add-subtract-rational",
+        "u6.multiply-divide-rational",
+        "u6.solve-rational",
+        "u6.extraneous-rational",
+        "u6.rational-graph",
+        "u6.holes-va",
+        "u6.horizontal-asymptotes",
+        "u6.slant-asymptote",
+        "u6.rational-intercepts",
+        "u1.inverse-algebraic"
+      ],
+      "objectives": [
+        "Review simplifying, adding/subtracting, multiplying/dividing, and reciprocals of rational expressions.",
+        "State the LCD of given expressions.",
+        "Solve rational equations with checks.",
+        "Find inverses of simple rational functions (review of Unit 1).",
+        "Describe all key features of rational functions, classify asymptote types, and match functions to graphs."
+      ],
+      "topicsFromSource": [
+        "Q1 simplify (3): sum/difference of cubes denominator, numeric common factor, monomial with two variables",
+        "Q2 add/subtract (do 4 of 6): same denominator, perfect-square denominators, unlike linear, GCF differences, trinomial LCDs",
+        "Q3 multiply/divide (do 4 of 6)",
+        "Q4 write the reciprocal of a rational",
+        "Q5 state the (least) common denominator (do 4 of 6)",
+        "Q6 solve rational equations (do 3 of 4)",
+        "Q7 find the inverse of Möbius-type functions y=(ax+b)/(cx+d)",
+        "Q8 features of three rational functions (zeros, what happens, y-intercept, VAs, approaches, holes, HA)",
+        "Q9 classify as horizontal / slant / oblique asymptote",
+        "Q10 match three functions to three graphs",
+        "Hints PDF lists final answers for Q1-Q8; key is fully worked handwriting (problem 6d partly covered by a paper in the scan)"
+      ],
+      "teacherConventions": [
+        "Same features template as Day 6-7",
+        "\"Complete 4/6\" / \"Complete 3/4\" choose-subsets format",
+        "\"If I provided you with hints (answers), then you MUST show your work\"",
+        "Inverse by swapping x and y, clearing the denominator, collecting y terms, factoring y, divide: y^-1 notation",
+        "Answers in factored form for simplified expressions"
+      ],
+      "exampleTypes": [
+        "Simplify: a numerator with a numeric common factor over a difference-of-cubes denominator; a linear/linear with a numeric common factor; a two-variable monomial fraction",
+        "Add/subtract with LCDs that are monomial times binomial, squared binomials, and trinomial products",
+        "Divide where common factors are monomial-times-binomial or a polynomial with a GCF",
+        "Solve four rational equations (integer or two valid answers), one with a denominator x^2-7x that factors to share a factor with another denominator",
+        "Inverse of three Mobius-type functions (one with numerator constant, two with linear numerators)",
+        "Features of three functions: a cubic over a cubic with three VAs and a pass and a bounce zero; a quadratic over a quadratic with a hole and one VA; a cubic over a cubic with a hole and a same-direction VA",
+        "Classify four functions with numerator degrees 2, 1, 0 and 3 over a linear denominator as horizontal / slant / oblique",
+        "Match three functions to three graphs; one has a cancelled factor so its graph shows only one VA"
+      ],
+      "vocabulary": [
+        {
+          "term": "Reciprocal",
+          "definition": "The fraction flipped; the reciprocal of a/b is b/a."
+        },
+        {
+          "term": "Inverse function",
+          "definition": "A function that undoes another; found by swapping x and y and solving for y."
+        },
+        {
+          "term": "Oblique asymptote",
+          "definition": "Another name for a slant asymptote."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Inverse of a Möbius-type function",
+          "latex": "y=\\frac{ax+b}{cx+d}\\ \\Rightarrow\\ f^{-1}(x)=\\frac{dx-b}{-cx+a}",
+          "conditions": "ad-bc \\neq 0 so f is one-to-one"
+        }
+      ],
+      "misconceptions": [
+        "Mixing up reciprocal and inverse",
+        "Forgetting to state the LCD in factored form",
+        "Dropping a hole when a function simplifies",
+        "Believing a hole changes the horizontal asymptote (cancelling a common factor lowers both degrees equally, so the HA rule gives the same answer)",
+        "Misclassifying a function whose numerator degree is two above the denominator as having a slant asymptote (the key itself does this once, see discrepancies)"
+      ],
+      "honorsExtensions": [
+        "Inverse of rational functions",
+        "Mixed-feature matching with holes"
+      ],
+      "resources": [
+        {
+          "name": "Unit 6 Review Packet.pdf",
+          "type": "review",
+          "url": "https://drive.google.com/open?id=14PIf6mRtY6J8iHagUcqWCwDsg9Dg3Yiy",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Unit 6 Review Packet Hints.pdf",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=14W0hS5rWz_vU3ldn6iiwxwAwJYYDcMnc",
+          "inspected": true,
+          "method": "text+visual"
+        },
+        {
+          "name": "Unit 6 Review Packet Key.pdf",
+          "type": "review-key",
+          "url": "https://drive.google.com/open?id=14Wu3DRArH04-jdLfyJNUUVmvOZRwtLoV",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "u6.simplify-rational",
+      "name": "Simplify rational expressions",
+      "description": "Factor top and bottom completely and cancel common factors.",
+      "lessonIds": [
+        "u6-d1-simplify-multiply-divide",
+        "u6-d4-practice",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "f.factoring-basics",
+        "f.fractions",
+        "u2.special-factoring",
+        "f.exponent-rules"
+      ],
+      "related": [
+        "u6.holes-va",
+        "u6.rational-domain"
+      ],
+      "keyFormulas": [
+        "\\frac{ac}{bc}=\\frac{a}{b}, c\\neq0"
+      ],
+      "commonErrors": [
+        "Cancelling terms instead of factors",
+        "Skipping GCF",
+        "Not stating excluded values"
+      ]
+    },
+    {
+      "id": "u6.rational-domain",
+      "name": "Domain restrictions of rational expressions",
+      "description": "Excluded values come from setting every original denominator equal to zero.",
+      "lessonIds": [
+        "u6-d1-simplify-multiply-divide",
+        "u6-d2-add-subtract",
+        "u6-d3-solve-rational",
+        "u6-d4-practice",
+        "u6-d6-graphing-rational"
+      ],
+      "prerequisites": [
+        "u1.domain-range",
+        "u1.quadratic-solve",
+        "f.solve-linear"
+      ],
+      "related": [
+        "u6.holes-va",
+        "u6.extraneous-rational"
+      ],
+      "keyFormulas": [
+        "\\text{denominator}=0\\Rightarrow x\\neq \\text{that value}"
+      ],
+      "commonErrors": [
+        "Finding restrictions from simplified form",
+        "Forgetting divisor numerator in division"
+      ]
+    },
+    {
+      "id": "u6.multiply-divide-rational",
+      "name": "Multiply and divide rational expressions",
+      "description": "Factor, flip the divisor, cancel across numerators and denominators.",
+      "lessonIds": [
+        "u6-d1-simplify-multiply-divide",
+        "u6-d4-practice",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.simplify-rational",
+        "f.fractions"
+      ],
+      "related": [
+        "u6.complex-fractions"
+      ],
+      "keyFormulas": [
+        "\\frac{a}{b}\\div\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}"
+      ],
+      "commonErrors": [
+        "Flipping the wrong fraction",
+        "Ignoring the divisor in restrictions"
+      ]
+    },
+    {
+      "id": "u6.add-subtract-rational",
+      "name": "Add and subtract rational expressions (LCD)",
+      "description": "Build the LCD from factored denominators, combine numerators, and simplify.",
+      "lessonIds": [
+        "u6-d2-add-subtract",
+        "u6-d4-practice",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.simplify-rational",
+        "f.distribute-combine",
+        "f.fractions"
+      ],
+      "related": [
+        "u6.solve-rational"
+      ],
+      "keyFormulas": [
+        "\\frac{a}{c}\\pm\\frac{b}{c}=\\frac{a\\pm b}{c}"
+      ],
+      "commonErrors": [
+        "Not distributing the minus sign",
+        "Adding denominators",
+        "Using non-least common denominator"
+      ]
+    },
+    {
+      "id": "u6.complex-fractions",
+      "name": "Complex fractions",
+      "description": "Simplify fractions with fractions inside by combining and dividing.",
+      "lessonIds": [
+        "u6-d2-add-subtract",
+        "u6-d4-practice"
+      ],
+      "prerequisites": [
+        "u6.add-subtract-rational",
+        "u6.multiply-divide-rational"
+      ],
+      "related": [],
+      "keyFormulas": [
+        "\\frac{A/B}{C/D}=\\frac{A}{B}\\cdot\\frac{D}{C}"
+      ],
+      "commonErrors": [
+        "Combining only part of the numerator",
+        "Not rewriting as division"
+      ]
+    },
+    {
+      "id": "u6.solve-rational",
+      "name": "Solve rational equations",
+      "description": "Multiply by the LCD (or cross multiply) and solve the resulting equation.",
+      "lessonIds": [
+        "u6-d3-solve-rational",
+        "u6-d4-practice",
+        "u6-d5-work-problems",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.add-subtract-rational",
+        "u1.quadratic-solve",
+        "f.solve-linear"
+      ],
+      "related": [
+        "u6.extraneous-rational",
+        "u3.solve-exp"
+      ],
+      "keyFormulas": [
+        "\\frac{a}{b}=\\frac{c}{d}\\Rightarrow ad=bc"
+      ],
+      "commonErrors": [
+        "Skipping the check",
+        "Cross-multiplying with several fractions"
+      ]
+    },
+    {
+      "id": "u6.extraneous-rational",
+      "name": "Extraneous solutions of rational equations",
+      "description": "Reject solutions that make an original denominator zero.",
+      "lessonIds": [
+        "u6-d3-solve-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.rational-domain",
+        "u6.solve-rational"
+      ],
+      "related": [
+        "u3.solve-log",
+        "u1.abs-equations"
+      ],
+      "keyFormulas": [
+        "\\text{reject } x \\text{ if a denominator}=0"
+      ],
+      "commonErrors": [
+        "Keeping excluded roots",
+        "Expecting two valid roots from a quadratic"
+      ]
+    },
+    {
+      "id": "u6.work-problems",
+      "name": "Rational application and work problems",
+      "description": "Model distance, work, cost and concentration situations with rational equations.",
+      "lessonIds": [
+        "u6-d5-work-problems"
+      ],
+      "prerequisites": [
+        "u6.solve-rational",
+        "f.fractions"
+      ],
+      "related": [
+        "u3.exp-applications"
+      ],
+      "keyFormulas": [
+        "\\frac1{t_1}+\\frac1{t_2}=\\frac1t",
+        "\\frac{d_1}{r_1}=\\frac{d_2}{r_2}"
+      ],
+      "commonErrors": [
+        "Adding times instead of rates",
+        "Wrong sign for wind/current"
+      ]
+    },
+    {
+      "id": "u6.holes-va",
+      "name": "Holes and vertical asymptotes",
+      "description": "Common cancelled factors give holes; remaining denominator zeros give vertical asymptotes.",
+      "lessonIds": [
+        "u6-d6-graphing-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.simplify-rational",
+        "u6.rational-domain",
+        "u2.zeros-multiplicity"
+      ],
+      "related": [
+        "u6.rational-graph",
+        "u2.end-behavior"
+      ],
+      "keyFormulas": [
+        "\\text{hole at } (c, f_{simp}(c))"
+      ],
+      "commonErrors": [
+        "Calling a hole a VA",
+        "Missing the hole y-value"
+      ]
+    },
+    {
+      "id": "u6.horizontal-asymptotes",
+      "name": "Horizontal asymptotes and end behavior",
+      "description": "Compare numerator and denominator degrees to find y=0, ratio of leading coefficients, or no HA.",
+      "lessonIds": [
+        "u6-d6-graphing-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u2.end-behavior",
+        "u2.poly-classify"
+      ],
+      "related": [
+        "u6.slant-asymptote"
+      ],
+      "keyFormulas": [
+        "\\deg N<\\deg D:\\ y=0",
+        "\\deg N=\\deg D:\\ y=a_n/b_n"
+      ],
+      "commonErrors": [
+        "Reversing the degree rule",
+        "Thinking graph never crosses an HA",
+        "Applying the HA rule when degree N exceeds degree D"
+      ]
+    },
+    {
+      "id": "u6.slant-asymptote",
+      "name": "Slant (oblique) asymptote identification",
+      "description": "Recognise when degree N exceeds degree D by exactly one (and only then) so a slant asymptote exists; the teacher identifies but does not derive it.",
+      "lessonIds": [
+        "u6-d6-graphing-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.horizontal-asymptotes",
+        "u2.long-division"
+      ],
+      "related": [
+        "u2.end-behavior"
+      ],
+      "keyFormulas": [
+        "\\deg N=\\deg D+1\\Rightarrow y=mx+b \\text{ from long division}"
+      ],
+      "commonErrors": [
+        "Claiming slant when degree gap is 2 or more"
+      ]
+    },
+    {
+      "id": "u6.rational-intercepts",
+      "name": "Intercepts of rational functions",
+      "description": "x-intercepts from numerator zeros (not cancelled); y-intercept is f(0).",
+      "lessonIds": [
+        "u6-d6-graphing-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u2.zeros-multiplicity",
+        "u1.function-notation"
+      ],
+      "related": [
+        "u6.rational-graph"
+      ],
+      "keyFormulas": [
+        "y=f(0)"
+      ],
+      "commonErrors": [
+        "Counting a hole as an intercept",
+        "Sign errors evaluating f(0)"
+      ]
+    },
+    {
+      "id": "u6.rational-graph",
+      "name": "Graph rational functions",
+      "description": "Combine zeros, VAs, holes, HA, intercepts and pass/bounce behavior to sketch or match graphs.",
+      "lessonIds": [
+        "u6-d6-graphing-rational",
+        "u6-d7-review"
+      ],
+      "prerequisites": [
+        "u6.holes-va",
+        "u6.horizontal-asymptotes",
+        "u6.rational-intercepts",
+        "u1.transformations"
+      ],
+      "related": [
+        "u2.poly-graph",
+        "u3.exp-graphs"
+      ],
+      "keyFormulas": [
+        "f(x)=\\frac{a(x-z_1)\\cdots}{(x-p_1)\\cdots}"
+      ],
+      "commonErrors": [
+        "Drawing the graph through a VA",
+        "Missing open circle for a hole"
+      ]
+    }
+  ],
+  "skillChanges": [
+    {
+      "change": "added u6.complex-fractions",
+      "justification": "Day 2 notes examples 7-9 and Day 4 bonus questions 31-34 teach complex fractions explicitly; not in the draft taxonomy."
+    },
+    {
+      "change": "added u6.slant-asymptote",
+      "justification": "Day 7 notes and review Q9 classify horizontal vs slant/oblique asymptotes; kept separate from u6.horizontal-asymptotes because the teacher only identifies, does not derive, them."
+    }
+  ],
+  "discrepancies": [
+    {
+      "location": "Day 2 Rational Operations Notes.pdf, page 3 (complex fraction example 9, final answer)",
+      "issue": "3x/(x^2-4)+5 is combined as (5x^2-3x-20)/((x-2)(x+2)); the middle term sign is wrong.",
+      "correction": "3x+5(x^2-4)=5x^2+3x-20, so the answer is (5x^2+3x-20)/((x-2)(8x+27)).",
+      "severity": "error"
+    },
+    {
+      "location": "Day 2 Rational Operations Notes.pdf, page 4 (example 10 final answer)",
+      "issue": "Final answer written (6x^2-12x+6)/(x(x+3)) for 2/x+4/(x+3)-6; the subtracted term -6x(x+3)=-6x^2-18x flips the leading sign.",
+      "correction": "2(x+3)+4x-6x(x+3)=-6x^2-12x+6, so (-6x^2-12x+6)/(x(x+3)) = -6(x^2+2x-1)/(x(x+3)).",
+      "severity": "error"
+    },
+    {
+      "location": "Day 2 Rational Operations Notes.pdf, page 1 (example 5)",
+      "issue": "Final answer written 2(2x+3) in x while the problem uses y (typo); factoring 4y+6 gives 2(2y+3).",
+      "correction": "(y+2)(y+5) denominator with numerator 2(2y+3).",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 7 Graphing Rational FUnctions Investigation Part 2 Notes key.pdf, page 1 (HA box and problem 2)",
+      "issue": "Box says degree N > degree D gives \"not HA, instead slant/oblique asymptote\", and problem 2 (degree 4 over degree 2) is answered \"None! Oblique!\". A slant asymptote exists only when deg N = deg D + 1; with a gap of 2 or more there is no HA and no slant asymptote, and the end behavior follows a polynomial (e.g. a parabola), not a line.",
+      "correction": "State: deg N = deg D + 1 gives a slant asymptote (divide to find it); deg N >= deg D + 2 has no horizontal or slant asymptote, end behavior is polynomial-like.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Unit 6 Review Packet Key.pdf, page 4 (Q9d)",
+      "issue": "(2x^3+3)/(x-1) is labeled \"oblique\". Degree gap is 2, so there is no oblique/slant asymptote. Also \"slant\" and \"oblique\" are synonyms, yet the question presents them as separate answer choices.",
+      "correction": "Answer: neither horizontal nor slant; end behavior like 2x^2 (curved, no linear asymptote). (2x^2+3)/(x-1) is the slant case.",
+      "severity": "error"
+    },
+    {
+      "location": "Unit 6 Review Packet Hints.pdf, page 4 (Q8b hole)",
+      "issue": "Hint lists the hole as (4,4); the key shows (4,-4).",
+      "correction": "-2(x+2)/(x-1) at x=4 is -12/3 = -4, so the hole is (4,-4).",
+      "severity": "error"
+    },
+    {
+      "location": "Day 8 Rational Work Problems Notes key.pdf (file named Day 8, page is Day 5), problem 10b",
+      "issue": "The problem text itself says one of the two answers \"won't make sense\", but both t=2.5 and t=10 solve C=4, and C>=4 for 2.5<=t<=10 (so 2.5 h is when the drug becomes effective and 10 h is when it stops). Neither is extraneous; the question \"when do you take it again\" selects t=10.",
+      "correction": "Both t=2.5 and t=10 are valid times with C=4; the \"take again\" answer is t=10 because the concentration falls below 4 afterwards.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 6 Graphing Rational Functions Investigation Part 1 Notes key.pdf page 1 and Day 7 Graphing Rational FUnctions Investigation Part 2 Notes key.pdf page 1 (review box)",
+      "issue": "Rules say a squared binomial gives a bounce / same-direction approach and an unsquared one passes / opposite directions. The correct rule depends on multiplicity: even multiplicity bounces/same direction, odd multiplicity crosses/opposite directions (a cubed factor still passes, flattening at the intercept). Also \"zeros are in the numerator\" is only true for numerator factors that do not cancel with the denominator.",
+      "correction": "Use \"even multiplicity\" and \"odd multiplicity\" and note that cancelled factors give holes rather than intercepts/asymptotes.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 1 Rational Operations Notes.pdf, pages 1-2 (simplify and multiply keys) and Unit 6 Day 1.pptx",
+      "issue": "Slides require \"State any restrictions on the domain\" as step 1, but the handwritten examples cancel factors (e.g. multiply example 4 cancels four binomial factors down to 1) without listing excluded values. The final \"1\" equals the original product only for x not equal to the zeros of the original denominators.",
+      "correction": "List excluded values from the original denominators (and from the divisor numerator in division) alongside the simplified answer.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Handwritten notes pages in Day 1, 2, 3, 6-7 (headers say \"Unit 5\")",
+      "issue": "Notes are headed \"Unit 5\" or \"Unit 5 Review Packet\" (old numbering) while the unit is Unit 6; file \"Day 8 Rational Work Problems Notes key\" belongs to Day 5.",
+      "correction": "Treat as Unit 6; Day 5 = work problems.",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 8 Rational Work Problems Notes key.pdf, problem 10b (factoring step)",
+      "issue": "Written 2(2t-25t+50)=0, dropping the square on the first t, after 4t^2-50t+100=0.",
+      "correction": "4t^2-50t+100=2(2t^2-25t+50)=2(2t-5)(t-10).",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 7 Graphing Rational FUnctions Investigation Part 2 Notes key.pdf, page 1 (margin example beside the degree N > degree D row)",
+      "issue": "The margin example for \"not HA, instead slant/oblique\" is x^3/x, a degree gap of 2, which has no slant asymptote.",
+      "correction": "A matching example would be x^2/x (gap of exactly 1).",
+      "severity": "error"
+    }
+  ],
+  "unitTest": {
+    "reviewResources": [
+      "Unit 6 Review Packet.pdf",
+      "Unit 6 Review Packet Hints.pdf",
+      "Unit 6 Review Packet Key.pdf"
+    ],
+    "topicsEmphasized": [
+      "Simplify, add/subtract, multiply/divide rational expressions",
+      "Reciprocals and LCDs",
+      "Solving rational equations with checks",
+      "Inverse of rational functions",
+      "Features of rational functions: zeros, pass/bounce, y-intercept, VA, approach direction, holes, HA",
+      "Horizontal vs slant/oblique asymptotes",
+      "Matching rational functions to graphs"
+    ],
+    "notes": "Review uses \"complete 4/6\" and \"3/4\" subset instructions. Test is Day 8 on the syllabus (test document not in the downloaded index). Hints give answers for Q1-Q8 (Q9 and Q10 have none)."
+  },
+  "coverageGaps": [
+    "Finding the equation of a slant asymptote by long division (the teacher only classifies slant/oblique)",
+    "End behavior of rational functions when degree of numerator is two or more above the denominator (no HA or slant asymptote)",
+    "Writing a rational function from its graph or from given features",
+    "Hole-versus-asymptote decisions when a factor only partially cancels (e.g. (x-1)^2/(x-1)^3)",
+    "Domain and range of a rational function written in interval notation (teacher uses \"x ≠\" and ordered pairs)",
+    "Sign analysis / test intervals to sketch behavior between asymptotes",
+    "Rational inequalities (not requested, not taught)"
+  ]
+}

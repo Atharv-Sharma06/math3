@@ -1,0 +1,175 @@
+import type { Unit } from "./types";
+
+const SITE = "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3";
+
+/** Units in the teacher's instructional order. */
+export const UNITS: Unit[] = [
+  {
+    id: "u1",
+    number: 1,
+    title: "Functions and Their Inverses",
+    shortTitle: "Functions & Inverses",
+    description:
+      "Review linear and quadratic equations, then build the language of functions: notation, domain and range, transformations, inverses, absolute value, piecewise functions and systems.",
+    sourceUrl: `${SITE}/unit-1-expressions-equations-and-inequalities`,
+    lessonIds: [
+      "u1-d1-linear-review",
+      "u1-d2-quadratic-review",
+      "u1-d3-functions-interval-notation",
+      "u1-d4-transformations",
+      "u1-d5-graphing-inverses",
+      "u1-d6-inverses-algebraic",
+      "u1-d7-abs-value-equations-graphs",
+      "u1-d8-abs-value-inequalities",
+      "u1-d9-piecewise-functions",
+      "u1-d10-systems-of-equations",
+      "u1-d11-review",
+    ],
+    exams: ["midterm", "final"],
+  },
+  {
+    id: "u2",
+    number: 2,
+    title: "Polynomials",
+    shortTitle: "Polynomials",
+    description:
+      "Operate on polynomials, read their features and graphs, write polynomials from zeros (including complex conjugates), divide them, and find every zero.",
+    sourceUrl: `${SITE}/unit-2-polynomials`,
+    lessonIds: [
+      "u2-d1-poly-operations",
+      "u2-d2-poly-features",
+      "u2-d3-graphing-polynomials",
+      "u2-d4-writing-polynomials",
+      "u2-quiz-review",
+      "u2-d5-building-polynomials",
+      "u2-d6-writing-practice",
+      "u2-d7-long-synthetic-division",
+      "u2-d8-finding-zeroes",
+      "u2-d9-review",
+    ],
+    exams: ["midterm", "final"],
+  },
+  {
+    id: "u3",
+    number: 3,
+    title: "Exponential and Logarithmic Functions",
+    shortTitle: "Exponentials & Logs",
+    description:
+      "Logarithms as the inverse of exponentials: converting forms, properties, solving equations, compound and continuous growth, applications and graphs.",
+    sourceUrl: `${SITE}/unit-2-functions-equations-and-graphs`,
+    lessonIds: [
+      "u3-d1-exp-log-inverses",
+      "u3-d2-solving-exp-log",
+      "u3-d3-like-bases",
+      "u3-d4-practice",
+      "u3-d5-compound-interest",
+      "u3-d6-applications",
+      "u3-d7-graphing-logs",
+      "u3-d8-test-review",
+    ],
+    exams: ["midterm", "final"],
+  },
+  {
+    id: "u4",
+    number: 4,
+    title: "Circles, Surface Area and Volume",
+    shortTitle: "Circles, SA & Volume",
+    description:
+      "Equations of circles (including completing the square), and surface area and volume of prisms, cylinders, pyramids, cones and spheres — with polynomial dimensions and cross sections.",
+    sourceUrl: `${SITE}/unit-4-circles-surface-area-and-volume`,
+    lessonIds: [
+      "u4-d1-circles",
+      "u4-d2-surface-area-spheres",
+      "u4-d3-prisms-cylinders",
+      "u4-d4-pyramids-cones",
+      "u4-d5-geometric-formulas-polynomials",
+      "u4-d6-cross-sections",
+      "u4-d7-review",
+    ],
+    exams: ["final"],
+  },
+  {
+    id: "u5",
+    number: 5,
+    title: "Circles and Triangles",
+    shortTitle: "Circles & Triangles",
+    description:
+      "Points of concurrency, angle and segment relationships in circles, arc length and sector area, quadrilaterals and parallelogram proofs, and density.",
+    sourceUrl: `${SITE}/unit-5-circles-and-triangles`,
+    lessonIds: [
+      "u5-d1-points-of-concurrency",
+      "u5-d2-angles-in-circles",
+      "u5-d3-angles-and-arcs",
+      "u5-d4-segments-in-circles",
+      "u5-d5-arc-length-sector-area",
+      "u5-d6-classifying-quadrilaterals",
+      "u5-d7-properties-of-parallelograms",
+      "u5-d8-parallelogram-proofs",
+      "u5-d9-density",
+      "u5-d10-review",
+    ],
+    exams: ["final"],
+  },
+  {
+    id: "u6",
+    number: 6,
+    title: "Rational Expressions",
+    shortTitle: "Rational Functions",
+    description:
+      "Simplify, multiply, divide, add and subtract rational expressions; solve rational equations (watching for extraneous solutions); work problems; and graph rational functions with holes and asymptotes.",
+    sourceUrl: `${SITE}/unit-6-rational-expressions`,
+    lessonIds: [
+      "u6-d1-simplify-multiply-divide",
+      "u6-d2-add-subtract",
+      "u6-d3-solve-rational",
+      "u6-d4-practice",
+      "u6-d5-work-problems",
+      "u6-d6-graphing-rational",
+      "u6-d7-review",
+    ],
+    exams: ["final"],
+  },
+  {
+    id: "u7",
+    number: 7,
+    title: "Unit Circle and Trigonometry",
+    shortTitle: "Unit Circle & Trig",
+    description:
+      "Radians, arc length and sector area, the unit circle and exact values, and sinusoidal graphs and models such as Ferris wheels.",
+    sourceUrl: `${SITE}/unit-7-unit-circle`,
+    lessonIds: [
+      "u7-d1-arc-measure-length-sector-area",
+      "u7-d2-unit-circle",
+      "u7-ferris-wheel",
+      "u7-d3-graphing-sine-cosine",
+      "u7-trig-applications",
+    ],
+    exams: ["final"],
+  },
+  {
+    id: "u8",
+    number: 8,
+    title: "Statistical Sampling",
+    shortTitle: "Statistics",
+    description:
+      "Collecting data well: samples and populations, sampling methods and bias, studies and experiments, margin of error, simulation, and reading statistics in the news.",
+    sourceUrl: `${SITE}/unit-8-statistical-sampling`,
+    lessonIds: [
+      "u8-d1-data-collection-sampling",
+      "u8-data-analysis",
+      "u8-d2-margin-of-error",
+      "u8-d3-simulations",
+      "u8-d4-reading-articles",
+      "u8-d5-review",
+    ],
+    exams: ["final"],
+  },
+];
+
+export const COURSE_SOURCES = {
+  site: SITE,
+  midtermReview: `${SITE}/midterm-review`,
+  finalReview: `${SITE}/final-exam-review`,
+  syllabus: `${SITE}/syllabus`,
+  project: `${SITE}/project-rubric-and-outline`,
+};

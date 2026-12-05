@@ -1,0 +1,880 @@
+NC Math 3 Honors: Full Study Guide
+Built to match the 8 units on Mr. Gloade's Math 3 site. Every unit has the same layout: what to know, steps, worked examples, practice with answers, and mistakes to avoid.
+How to use this guide
+1.  Open the unit on the Math 3 site and find the day you are on.
+2.  Read the matching part here first (it is short).
+3.  Cover the answer, do the practice problems, then check.
+4.  Redo every miss the next day. Misses are the whole point.
+5.  Before a test: write the formula sheet from memory, then do the unit review.
+Unit map
+Unit
+Topic
+Days on the site
+1
+Functions and their inverses
+11
+2
+Polynomials
+9 + quiz review
+3
+Exponential and logarithmic functions
+8
+4
+Circles, surface area and volume
+7
+5
+Circles and triangles
+10
+6
+Rational expressions
+7
+7
+Unit circle and trig
+about 4
+8
+Statistical sampling
+5
+Midterm covers Units 1 to 3 (the site has a Midterm Review after the project). Final covers everything.
+Unit 1: Functions and Their Inverses
+Site days: Linear review, Quadratic review, Functions and interval notation, Transformations, Graphing inverses, Finding inverses algebraically, Absolute value equations and graphs, Absolute value inequalities, Piecewise functions, Systems of equations, Review.
+Days 1-2: Linear and quadratic review
+• Slope: m = (y2 - y1)/(x2 - x1). Forms: y = mx + b and y - y1 = m(x - x1).
+• Quadratic: vertex form a(x - h)² + k has vertex (h, k). Standard form ax² + bx + c has vertex at x = -b/(2a).
+• Solve quadratics by factoring, the quadratic formula, or square roots.
+Example. Line through (1, 3) and (4, 12): m = 9/3 = 3, so y - 3 = 3(x - 1), which gives y = 3x.
+Example. x² - 6x + 5 = 0 factors to (x - 1)(x - 5) = 0, so x = 1 or 5. Vertex x = 3, y = 9 - 18 + 5 = -4, so (3, -4).
+Day 3: Functions and interval notation
+• A function gives exactly one output for each input. Vertical line test.
+• Domain = allowed x. Range = outputs y.
+• Interval notation: ( ) leaves the end out, [ ] includes it. Infinity always gets ( ).
+• Domain traps: no dividing by 0, no square root of a negative.
+Example. √(x - 2): need x - 2 ≥ 0, so domain [2, ∞). And 1/(x - 5): domain (-∞, 5) ∪ (5, ∞).
+Example. f(x) = x² - 3x, so f(4) = 16 - 12 = 4.
+Day 4: Transformations
+Change
+Effect
+f(x) + k
+up k
+f(x - h)
+right h (sign is opposite of what you see)
+-f(x)
+flip over the x-axis
+f(-x)
+flip over the y-axis
+a·f(x)
+vertical stretch by a
+f(bx)
+horizontal shrink by 1/b
+Example. g(x) = -2|x + 1| + 3: shift left 1, flip, stretch by 2, up 3. Vertex (-1, 3), opens down.
+Days 5-6: Inverse functions
+• Inverse undoes the function. Graph is a mirror over y = x. Points (a, b) become (b, a).
+• A function has an inverse function only if it passes the horizontal line test. Otherwise restrict the domain (x² becomes x ≥ 0).
+• Steps: replace f(x) with y, swap x and y, solve for y.
+• Check: f(f⁻¹(x)) = x.
+Example. f(x) = 3x - 6. Swap: x = 3y - 6, so y = (x + 6)/3.
+Example. f(x) = x³ + 1. Swap: x = y³ + 1, so y = ∛(x - 1).
+Days 7-8: Absolute value equations and inequalities
+• Isolate the absolute value first. Then split into two cases.
+• |A| = k (k > 0): A = k or A = -k. If k < 0, no solution.
+• |A| < k: -k < A < k (between, "and").
+• |A| > k: A < -k or A > k (outside, "or").
+Example. 2|x - 1| + 3 = 11 gives |x - 1| = 4, so x = 5 or x = -3.
+Example. |x - 2| ≤ 3 gives -3 ≤ x - 2 ≤ 3, so -1 ≤ x ≤ 5, or [-1, 5].
+Example. |2x + 1| > 5 gives 2x + 1 > 5 or 2x + 1 < -5, so x > 2 or x < -3.
+Day 9: Piecewise functions
+Pick the piece whose condition your x satisfies, then plug in. Open dot for < and >, filled dot for ≤ and ≥.
+Example. f(x) = x + 1 if x < 2, and x² if x ≥ 2. Then f(0) = 1, f(2) = 4, f(3) = 9.
+Day 10: Systems
+• Substitution: solve one variable, plug into the other equation.
+• Elimination: add or subtract equations to cancel a variable.
+• Line and parabola: set equal, solve the quadratic.
+Example. 2x + 3y = 12 and 4x - 3y = 6. Add: 6x = 18, x = 3, y = 2. Check: 6 + 6 = 12 and 12 - 6 = 6.
+Example. y = x² and y = x + 2. Then x² - x - 2 = 0, x = 2 or -1, points (2, 4) and (-1, 1).
+Practice (answers below)
+1.  Find the inverse of f(x) = 2x + 8.
+2.  Solve |3x - 4| = 11.
+3.  Solve |x + 1| < 4 and write in interval notation.
+4.  Domain of √(x + 3)?
+5.  g(x) = f(x - 2) + 5. What happens to the graph of f?
+Answers: 1) f⁻¹(x) = (x - 8)/2. 2) x = 5 or x = -7/3. 3) (-5, 3). 4) [-3, ∞). 5) right 2, up 5.
+Mistakes to avoid: moving f(x - h) the wrong way; not flipping the inequality sign when dividing by a negative; splitting an absolute value before isolating it; forgetting to check that a piecewise endpoint is open or closed.
+Unit 2: Polynomials
+Site days: Operations, Features, Graphing, Writing polynomials, Building polynomials, Long and synthetic division, Finding zeroes, Review.
+Day 1: Operations
+• Add or subtract: combine like terms. When subtracting, distribute the minus sign to every term.
+• Multiply: distribute every term in the first to every term in the second.
+Example. (x + 2)(x² - 3x + 4) = x³ - 3x² + 4x + 2x² - 6x + 8 = x³ - x² - 2x + 8.
+Example. (3x² + 2x - 1) - (x² - 5x + 4) = 2x² + 7x - 5.
+Days 2-3: Features and graphing
+• Degree = highest power. Max turning points = degree - 1.
+• End behavior comes from the degree and leading coefficient:
+Degree
+Leading coefficient
+Left end, right end
+even
+positive
+up, up
+even
+negative
+down, down
+odd
+positive
+down, up
+odd
+negative
+up, down
+• Zeros = x-intercepts. y-intercept = f(0).
+• Multiplicity: factor (x - a) with an odd power crosses the axis. An even power bounces (touches and turns).
+Example. f(x) = (x + 3)(x - 1)². Zeros: -3 (crosses), 1 (bounces). Degree 3, positive lead: down on the left, up on the right. y-intercept: 3(1) = 3.
+To graph: plot zeros, plot y-intercept, draw the ends, then connect with crosses and bounces.
+Days 4-6: Writing and building polynomials
+• From zeros r1, r2, r3: f(x) = a(x - r1)(x - r2)(x - r3). Use one more point to find a.
+• Complex zeros come in pairs: if 3 + 2i is a zero, so is 3 - 2i. Together they make (x - 3)² + 4 = x² - 6x + 13.
+• Irrational zeros come in pairs too: if 1 + √2 is a zero, so is 1 - √2.
+Example. Zeros -2, 1, 4 and passes through (0, 16). f(x) = a(x + 2)(x - 1)(x - 4). At x = 0: a(2)(-1)(-4) = 8a = 16, so a = 2.
+Day 7: Long and synthetic division
+Synthetic division (only when dividing by x - c):
+1.  Write c and the coefficients (put 0 for any missing power).
+2.  Bring down the first coefficient.
+3.  Multiply by c, add to the next coefficient. Repeat.
+4.  Last number = remainder. The others = quotient coefficients.
+Example. (x³ - 2x² - 5x + 6) ÷ (x - 3). Use c = 3 with 1, -2, -5, 6: bring down 1; 3 and -2 + 3 = 1; 3 and -5 + 3 = -2; -6 and 6 - 6 = 0. Quotient x² + x - 2, remainder 0. So the polynomial = (x - 3)(x + 2)(x - 1).
+Long division (any divisor): divide the leading terms, multiply back, subtract, bring down the next term, repeat.
+• Remainder Theorem: dividing f(x) by x - c leaves remainder f(c). Example: f(x) = x³ - 2x + 5, f(2) = 8 - 4 + 5 = 9.
+• Factor Theorem: if f(c) = 0 then x - c is a factor.
+Day 8: Finding zeros
+1.  Rational Root Theorem: possible rational zeros = ±(factors of the constant) ÷ (factors of the leading coefficient).
+2.  Test a candidate with synthetic division. A remainder of 0 means it is a zero.
+3.  Solve the smaller polynomial left over.
+Example. x³ + 2x² - 5x - 6. Candidates ±1, ±2, ±3, ±6. f(2) = 8 + 8 - 10 - 6 = 0, so 2 is a zero. Divide: quotient x² + 4x + 3 = (x + 1)(x + 3). Zeros: 2, -1, -3.
+Special factoring: a² - b² = (a - b)(a + b). a³ + b³ = (a + b)(a² - ab + b²). a³ - b³ = (a - b)(a² + ab + b²).
+Practice (answers below)
+1.  Multiply (x - 4)(x² + x - 2).
+2.  End behavior of f(x) = -2x⁴ + x?
+3.  Write a polynomial with zeros 1 and -3 (double), leading coefficient 1.
+4.  Is x + 1 a factor of x³ + 2x² - x - 2?
+5.  Divide x² - 5x + 6 by x - 2.
+Answers: 1) x³ - 3x² - 6x + 8. 2) even and negative, so down on both ends. 3) (x - 1)(x + 3)² = x³ + 5x² + 3x - 9. 4) Yes, f(-1) = -1 + 2 + 1 - 2 = 0. 5) x - 3, remainder 0.
+Mistakes to avoid: forgetting a 0 placeholder in synthetic division; reading (x + 1) as a zero at +1 (it is -1); dropping the "a" when writing from zeros; not distributing the minus sign.
+Unit 3: Exponential and Logarithmic Functions
+Site days: Exponential and log equations, Solving, Like bases, Practice, Compound interest, Applications, Graphing logs, Review.
+The big idea
+A logarithm is an exponent. log_b(x) = y means b^y = x. Read it as "what power of b gives x?"
+Examples. log₂ 32 = 5 because 2⁵ = 32. log₅(1/25) = -2 because 5⁻² = 1/25. log 1 = 0 for any base. ln means log base e, so ln e = 1.
+Log rules
+Rule
+Formula
+Product
+log(ab) = log a + log b
+Quotient
+log(a/b) = log a - log b
+Power
+log(aⁿ) = n·log a
+Change of base
+log_b x = log x / log b
+Inverse
+b^(log_b x) = x and log_b(bˣ) = x
+Expand: log(x²y/z) = 2 log x + log y - log z.
+Condense: 2 log 3 + log 4 = log 9 + log 4 = log 36.
+Solving exponential equations
+• Same base: set exponents equal. 5^(x+1) = 125 gives x + 1 = 3, so x = 2.
+• Rewrite to a common base: 4ˣ = 2^(x+3) becomes 2^(2x) = 2^(x+3), so 2x = x + 3, x = 3.
+• Different bases: take the log of both sides, bring the exponent down. 7ˣ = 20 gives x = log 20 / log 7 ≈ 1.54.
+Solving log equations
+1.  Combine into one log (use the rules).
+2.  Rewrite in exponent form.
+3.  Solve.
+4.  Check. The input of a log must be positive. Reject any answer that makes it zero or negative.
+Example. log₂ x + log₂(x - 2) = 3 gives x(x - 2) = 8, x² - 2x - 8 = 0, x = 4 or x = -2. Reject -2. Answer: x = 4.
+Example (like bases). log₃(x + 1) = log₃ 7 gives x + 1 = 7, so x = 6.
+Growth, decay, and interest
+• Growth/decay: y = a·bˣ. b > 1 grows. 0 < b < 1 decays.
+• Compound interest: A = P(1 + r/n)^(nt). P = start, r = rate as a decimal, n = times per year, t = years.
+• Continuous: A = Pe^(rt).
+• Half-life: A = A₀(1/2)^(t/h).
+Example. $1000 at 5% compounded quarterly for 3 years: 1000(1.0125)¹² ≈ $1160.75.
+Example. Same money compounded continuously: 1000e^0.15 ≈ $1161.83.
+Example (find the time). 2000 = 1000(1.05)^t gives t = ln 2 / ln 1.05 ≈ 14.2 years to double.
+Graphing logs
+• y = log_b x has a vertical asymptote at x = 0, passes through (1, 0) and (b, 1). It is the mirror of y = bˣ over y = x.
+• Transformations work as in Unit 1.
+Example. y = log₂(x - 3) + 1. Asymptote x = 3. Points: (4, 1) and (5, 2). Domain (3, ∞).
+Practice (answers below)
+1.  Evaluate log₄ 16.
+2.  Solve 2^(x-1) = 32.
+3.  Expand log(a³b).
+4.  Solve log₅ x + log₅(x + 4) = 1.
+5.  $500 at 4% compounded continuously for 10 years?
+Answers: 1) 2. 2) x = 6. 3) 3 log a + log b. 4) x(x + 4) = 5, x² + 4x - 5 = 0, x = 1 (reject -5). 5) 500e^0.4 ≈ $745.91.
+Mistakes to avoid: thinking log(a + b) = log a + log b (it does not); keeping an extraneous solution; typing 5 instead of 0.05 for a rate; mixing up log and ln on the calculator.
+Unit 4: Circles, Surface Area and Volume
+Site days: Circles, Surface area, Prisms and cylinders, Cones and pyramids, Geometric formulas with polynomials, Cross sections, Review.
+Day 1: Circles
+• Area = πr². Circumference = 2πr. Diameter = 2r.
+• Equation: (x - h)² + (y - k)² = r², center (h, k), radius r.
+• If the equation is messy, complete the square for x and for y.
+Example. x² + y² - 6x + 4y - 12 = 0. Group: (x² - 6x + 9) + (y² + 4y + 4) = 12 + 9 + 4 = 25. So (x - 3)² + (y + 2)² = 25, center (3, -2), radius 5.
+Days 2-4: Surface area and volume
+Shape
+Volume
+Surface area
+Prism
+Bh
+2B + Ph
+Cylinder
+πr²h
+2πr² + 2πrh
+Pyramid
+⅓Bh
+B + ½Pl
+Cone
+⅓πr²h
+πr² + πrl
+Sphere
+(4/3)πr³
+4πr²
+B = area of the base. P = perimeter of the base. h = height. l = slant height. Slant height from the Pythagorean theorem: for a cone, l² = r² + h².
+Example (prism). Box 4 by 5 by 6: V = 120. SA = 2(20 + 24 + 30) = 148.
+Example (cylinder). r = 3, h = 10: V = 90π ≈ 282.7. SA = 18π + 60π = 78π ≈ 245.0.
+Example (cone). r = 3, h = 4, so l = 5. V = ⅓π(9)(4) = 12π ≈ 37.7. SA = 9π + 15π = 24π ≈ 75.4.
+Example (pyramid). Square base side 6, height 4. V = ⅓(36)(4) = 48. The slant height uses half the base (3) and the height (4), so l = 5. SA = 36 + ½(24)(5) = 96.
+Example (sphere). r = 6: V = 288π, SA = 144π.
+Day 5: Geometric formulas with polynomials
+Put variable expressions in the sides, multiply, and combine like terms.
+Example. Box with sides x, x + 2, x + 3: V = x(x + 2)(x + 3) = x³ + 5x² + 6x.
+Example. Cylinder with r = x and h = x + 3: V = πx²(x + 3) = π(x³ + 3x²).
+Day 6: Cross sections
+Solid
+Slice
+Result
+Prism or cylinder
+parallel to base
+same shape as the base
+Cylinder
+straight down through the axis
+rectangle
+Cone
+parallel to base
+circle
+Cone
+straight down through the tip
+triangle
+Pyramid
+parallel to base
+smaller copy of the base
+Sphere
+any plane
+circle
+Practice (answers below)
+1.  Center and radius of (x + 1)² + (y - 4)² = 49?
+2.  Volume of a sphere with radius 3?
+3.  Cone with r = 5 and h = 12. Find the slant height and volume.
+4.  Box with sides x, x + 1, and 2. Write the volume as a polynomial.
+5.  What shape is a vertical slice through the center of a sphere?
+Answers: 1) (-1, 4), radius 7. 2) 36π ≈ 113.1. 3) l = 13, V = ⅓π(25)(12) = 100π ≈ 314.2. 4) 2x(x + 1) = 2x² + 2x. 5) a circle.
+Mistakes to avoid: using the height instead of the slant height in surface area; forgetting the ⅓ on cones and pyramids; using the diameter as the radius; signs in the circle center (x + 1 means h = -1).
+Unit 5: Circles and Triangles
+Site days: Points of concurrency, Angles in circles, Angles and arcs, Segments in circles, Arc length and sector area, Classifying quadrilaterals, Properties of parallelograms, Parallelogram proofs, Density, Review.
+Day 1: Points of concurrency
+Point
+Made by
+Fact
+Circumcenter
+perpendicular bisectors
+center of the circle through all 3 vertices
+Incenter
+angle bisectors
+center of the circle inside the triangle
+Centroid
+medians
+balance point, 2/3 of the way from vertex to midpoint
+Orthocenter
+altitudes
+outside the triangle if it is obtuse
+Days 2-3: Angles and arcs
+Situation
+Angle equals
+Central angle
+its arc
+Inscribed angle
+½ its arc
+Tangent and chord at the circle
+½ its arc
+Two chords crossing inside
+½ (arc + opposite arc)
+Two secants, or tangent and secant, from outside
+½ (big arc - small arc)
+• A quadrilateral inscribed in a circle has opposite angles that add to 180°.
+• An angle inscribed in a semicircle is 90°.
+• A tangent is perpendicular to the radius at the point of tangency.
+Example. Inscribed angle on an 80° arc = 40°.
+Example. Chords cross, arcs 70° and 50°: angle = ½(70 + 50) = 60°.
+Example. Secants from outside, arcs 100° and 40°: angle = ½(100 - 40) = 30°.
+Day 4: Segments in circles
+• Chords crossing: (part)(part) = (part)(part).
+• Secant-secant: (whole)(outside part) = (whole)(outside part).
+• Tangent-secant: tangent² = (whole secant)(outside part).
+Example (chords). 4 · 6 = 3 · x, so x = 8.
+Example (tangent-secant). Tangent 6, secant has outside part 4 and inner part x: 36 = 4(4 + x), so 4 + x = 9 and x = 5.
+Day 5: Arc length and sector area
+In degrees: arc length = (θ/360)(2πr). Sector area = (θ/360)(πr²).
+Example. r = 6, θ = 60°: arc length = (1/6)(12π) = 2π. Sector area = (1/6)(36π) = 6π.
+Days 6-8: Quadrilaterals and proofs
+• Quadrilateral angles add to 360°.
+• Parallelogram: opposite sides parallel and equal, opposite angles equal, consecutive angles add to 180°, diagonals bisect each other.
+• Rectangle: parallelogram with 4 right angles, equal diagonals.
+• Rhombus: parallelogram with 4 equal sides, perpendicular diagonals.
+• Square: both a rectangle and a rhombus.
+• Trapezoid: exactly one pair of parallel sides.
+Prove a parallelogram by showing any one of: both pairs of opposite sides parallel; both pairs of opposite sides equal; one pair both parallel and equal; diagonals bisect each other; both pairs of opposite angles equal.
+Coordinate check. A(0,0), B(4,1), C(5,4), D(1,3). Slope AB = 1/4 and slope DC = (4-3)/(5-1) = 1/4. Slope BC = 3 and slope AD = 3. Both pairs parallel, so ABCD is a parallelogram.
+Proof outline: (1) state the givens, (2) prove two triangles congruent (SSS, SAS, ASA, AAS) using the diagonal, (3) say "CPCTC" to get equal sides or angles, (4) conclude with the property you needed.
+Day 9: Density
+Density = mass ÷ volume (or population ÷ area). Find the volume or area first.
+Example. Gold is 19.3 g/cm³. A sphere with r = 2 cm has V = (4/3)π(8) ≈ 33.5 cm³, so mass ≈ 19.3 × 33.5 ≈ 647 g.
+Example. 12,000 people in 4 square miles = 3,000 people per square mile.
+Practice (answers below)
+1.  Inscribed angle on a 130° arc?
+2.  Chords cross: segments 5 and 4 on one chord, 2 and x on the other. Find x.
+3.  Sector with r = 10 and θ = 90°: area?
+4.  In a parallelogram one angle is 70°. Find the other three.
+5.  Which point of concurrency is the circle's center for a circle through all 3 vertices?
+Answers: 1) 65°. 2) 5·4 = 2x, x = 10. 3) (1/4)(100π) = 25π. 4) 110°, 70°, 110°. 5) circumcenter.
+Mistakes to avoid: forgetting to halve for inscribed angles, or halving a central angle; using the inside-angle formula for an outside angle; not labeling the whole secant (it includes the outside part).
+Unit 6: Rational Expressions
+Site days: Simplify, multiply, divide; Add and subtract; Solving; Practice; Work problems; Graphing rational functions; Review.
+Day 1: Simplify, multiply, divide
+1.  Factor everything (top and bottom).
+2.  Cancel matching factors (not matching terms).
+3.  State what x can't be (anything that made the original denominator 0).
+Example. (x² - 9)/(x² + x - 6) = (x - 3)(x + 3)/((x + 3)(x - 2)) = (x - 3)/(x - 2), with x ≠ -3, 2.
+Multiply. x/(x + 2) · (x² - 4)/x² = x(x - 2)(x + 2)/((x + 2)x²) = (x - 2)/x.
+Divide. Flip the second fraction (reciprocal), then multiply.
+Day 2: Add and subtract
+1.  Factor the denominators and find the LCD.
+2.  Rewrite each fraction with the LCD (multiply top and bottom by what is missing).
+3.  Combine the tops, simplify, factor, cancel.
+Example. 1/x + 2/(x + 1) = (x + 1)/(x(x + 1)) + 2x/(x(x + 1)) = (3x + 1)/(x(x + 1)).
+Subtracting. 2x/(x + 3) - (x - 1)/(x + 3) = (2x - x + 1)/(x + 3) = (x + 1)/(x + 3). Distribute that minus sign!
+Days 3-4: Solving rational equations
+1.  Multiply every term by the LCD to clear the fractions.
+2.  Solve.
+3.  Plug back in. Throw out anything that makes a denominator 0 (extraneous).
+Example. 2/(x - 1) = 3/x. Cross multiply: 2x = 3(x - 1), so x = 3. Check: 2/2 = 3/3. ✓
+Example (no solution). x/(x - 2) = 2/(x - 2). Multiply by (x - 2): x = 2. But x = 2 makes the denominator 0, so there is no solution.
+Day 5: Work problems
+Rate = 1/time. Add rates when working together. Subtract when one helps and one hurts.
+Example. A paints a room in 4 h, B in 12 h. 1/4 + 1/12 = 4/12 = 1/3, so 3 hours together.
+Example. A pipe fills a tank in 6 h, a drain empties it in 10 h. 1/6 - 1/10 = 2/30 = 1/15, so 15 hours to fill.
+Day 6: Graphing rational functions
+Feature
+How to find it
+Vertical asymptote
+denominator = 0, after canceling
+Hole
+a factor that canceled completely
+Horizontal asymptote
+degree top < bottom: y = 0. Equal degrees: y = ratio of leading coefficients. Top bigger: none (slant)
+x-intercept
+numerator = 0
+y-intercept
+plug in x = 0
+Example. f(x) = (x + 1)/(x - 2). Vertical asymptote x = 2. Horizontal asymptote y = 1. x-intercept -1. y-intercept -1/2.
+Example (hole). f(x) = (x² - 1)/(x - 1) = x + 1 for x ≠ 1. It is the line y = x + 1 with a hole at (1, 2).
+Practice (answers below)
+1.  Simplify (x² - 4)/(x² - x - 6).
+2.  Add 3/x + 5/(x - 2).
+3.  Solve 4/(x + 1) = 2/x.
+4.  Two machines finish a job in 6 h and 3 h alone. Time together?
+5.  Asymptotes of f(x) = 3x/(x - 5)?
+Answers: 1) (x - 2)(x + 2)/((x - 3)(x + 2)) = (x - 2)/(x - 3), x ≠ -2, 3. 2) (3(x - 2) + 5x)/(x(x - 2)) = (8x - 6)/(x(x - 2)). 3) 4x = 2(x + 1), so x = 1. 4) 1/6 + 1/3 = 1/2, so 2 hours. 5) vertical x = 5, horizontal y = 3.
+Mistakes to avoid: canceling terms instead of factors (you cannot cancel the x in (x + 2)/x); not distributing a minus sign; keeping extraneous answers; forgetting domain restrictions.
+Unit 7: Unit Circle and Trig
+Site days: Arc measure, length and sector area; Unit circle; Ferris wheel investigation; Graphing sine and cosine; Trig applications.
+Day 1: Radians, arc length, sector area
+• 180° = π radians. Degrees to radians: multiply by π/180. Radians to degrees: multiply by 180/π.
+• Arc length s = rθ. Sector area A = ½ r²θ. (θ must be in radians.)
+Example. 60° = π/3. And 5π/4 = 225°.
+Example. r = 4, θ = π/3: s = 4π/3, A = ½(16)(π/3) = 8π/3.
+Day 2: The unit circle
+The unit circle has radius 1. The point at angle θ is (cos θ, sin θ). So cos = x, sin = y, tan = y/x.
+Angle
+cos
+sin
+0
+1
+0
+π/6 (30°)
+√3/2
+1/2
+π/4 (45°)
+√2/2
+√2/2
+π/3 (60°)
+1/2
+√3/2
+π/2 (90°)
+0
+1
+π (180°)
+-1
+0
+3π/2 (270°)
+0
+-1
+Memory trick: sin of 30, 45, 60 is √1/2, √2/2, √3/2. Cos goes the opposite order.
+Other quadrants: find the reference angle (the acute angle to the x-axis), use the same numbers, then fix the sign. All Students Take Calculus: Quadrant I all positive, II sin, III tan, IV cos.
+Examples. sin(5π/6) = 1/2 (reference π/6, Quadrant II so sin is +). cos(2π/3) = -1/2. sin(7π/4) = -√2/2. tan(π/4) = 1.
+Identity: sin²θ + cos²θ = 1.
+Day 3: Graphing sine and cosine
+For y = a·sin(b(x - h)) + k (same for cos):
+Part
+Meaning
+a (absolute value)
+amplitude (distance from midline to peak)
+2π/b
+period (length of one cycle)
+h
+shift right
+k
+midline
+• sin starts at the midline going up. cos starts at its maximum.
+• Plot 5 points per cycle: start, quarter, half, three-quarter, end.
+Example. y = 3 sin(2x) + 1. Amplitude 3, period π, midline y = 1, max 4, min -2.
+Example. y = 2 cos(x/2). Period 2π ÷ (1/2) = 4π, max 2, min -2.
+Ferris wheel investigation
+Height = a·cos or sin(bt) + k. a = radius, k = height of the center, period = time for one turn, so b = 2π/period.
+Example. Radius 20 ft, center 25 ft high, one turn per 4 min, start at the bottom: h(t) = -20 cos(πt/2) + 25. Check t = 0: -20 + 25 = 5 ft (bottom). t = 2: 45 ft (top).
+Trig applications
+SOH-CAH-TOA: sin = opp/hyp, cos = adj/hyp, tan = opp/adj. Make sure the calculator is in the right mode.
+Example. 10 ft ladder at 70° to the ground: height = 10 sin 70° ≈ 9.4 ft.
+Practice (answers below)
+1.  Convert 150° to radians.
+2.  Find cos(4π/3).
+3.  Amplitude and period of y = -4 sin(3x)?
+4.  Arc length with r = 5 and θ = 2 radians?
+5.  If sin θ = 3/5 and θ is in Quadrant I, find cos θ.
+Answers: 1) 5π/6. 2) -1/2. 3) amplitude 4, period 2π/3 (the negative flips the graph). 4) 10. 5) cos² = 1 - 9/25 = 16/25, so 4/5.
+Mistakes to avoid: calculator in degree mode when working in radians (and the reverse); period = 2π/b, not b; dropping the sign in quadrants II to IV; using degrees in s = rθ.
+Unit 8: Statistical Sampling
+Site days: Data collection and sampling, Data analysis, Margin of error, Simulations, Reading statistical articles, Review.
+Sampling methods
+Method
+How it works
+Simple random
+everyone has an equal chance
+Stratified
+split into groups, random sample from each group
+Cluster
+randomly pick whole groups, survey everyone in them
+Systematic
+every kth person
+Convenience
+whoever is easy to reach (biased)
+Voluntary response
+people choose to respond (biased)
+• Population = everyone. Sample = the part you measure.
+• Parameter describes a population. Statistic describes a sample.
+• Bias = the method leans one way (undercoverage, leading questions, voluntary response).
+Study types
+Type
+What happens
+Can show cause?
+Survey
+ask questions
+no
+Observational
+watch, no treatment
+no
+Experiment
+assign a treatment, with a control group and random assignment
+yes
+Margin of error
+• Rough rule for a proportion: margin ≈ 1/√n. n = 400 gives 1/20 = 5%.
+• Bigger sample, smaller margin. Population size barely matters.
+• Interval = estimate ± margin. 60% ± 4% means likely 56% to 64%.
+• If two intervals overlap, the groups may not truly differ.
+Simulations
+1.  Decide what each random digit means (assign digits to outcomes).
+2.  Run one trial.
+3.  Repeat many times.
+4.  Probability ≈ successes ÷ trials.
+Example. Chance a family of 3 has all girls (50/50 each): let odd digits = girl. Generate triples of digits, count triples with all odd digits. Over many trials this approaches 1/8.
+Reading articles
+Ask: Who was sampled and how? How many? Who paid for it? Is the wording leading? Does the headline claim more than the data (especially cause)?
+Practice (answers below)
+1.  A school picks 10 students from each grade at random. Which method?
+2.  A poll of 2,500 people: rough margin of error?
+3.  Why can't an observational study prove cause?
+4.  A website poll gets 80% yes. Why is that weak?
+Answers: 1) stratified. 2) 1/50 = 2%. 3) other factors (confounders) may explain the result. 4) voluntary response bias, so it only reflects people who chose to respond.
+Mistakes to avoid: saying a bigger population needs a bigger sample; treating correlation as cause; calling a voluntary poll random.
+Skills You Need All Year
+These show up inside every unit. If they are shaky, fix them first.
+Exponent and radical rules
+Rule
+Example
+aᵐ·aⁿ = a^(m+n)
+x³·x⁴ = x⁷
+aᵐ/aⁿ = a^(m-n)
+x⁵/x² = x³
+(aᵐ)ⁿ = a^(mn)
+(x²)³ = x⁶
+a⁰ = 1
+7⁰ = 1
+a⁻ⁿ = 1/aⁿ
+2⁻³ = 1/8
+a^(m/n) = ⁿ√(aᵐ)
+8^(2/3) = 4
+Examples. 16^(-1/2) = 1/4. √50 = 5√2. Rationalize: 1/√3 = √3/3.
+Complex numbers
+• i = √(-1), so i² = -1. Form a + bi.
+• Add and subtract: combine real parts and imaginary parts. (2 + 3i) + (4 - i) = 6 + 2i.
+• Multiply: FOIL, then replace i² with -1. (3 + 2i)(1 - 4i) = 3 - 12i + 2i - 8i² = 3 - 10i + 8 = 11 - 10i.
+• Conjugate of a + bi is a - bi. Multiplying conjugates gives a real number: (a + bi)(a - bi) = a² + b².
+• Divide: multiply top and bottom by the conjugate of the bottom.
+• x² + 9 = 0 gives x = ±3i.
+Quadratic toolkit
+• Discriminant b² - 4ac: positive means 2 real solutions, zero means 1 real solution, negative means 2 complex solutions.
+• Completing the square: x² + 6x + 2 = 0 gives (x + 3)² = 7, so x = -3 ± √7.
+• Quadratic formula: x² - 2x + 5 = 0 has discriminant 4 - 20 = -16, so x = (2 ± 4i)/2 = 1 ± 2i.
+• Quadratic inequality: x² - x - 6 ≥ 0 factors to (x - 3)(x + 2) ≥ 0. Zeros -2 and 3; the parabola opens up, so x ≤ -2 or x ≥ 3.
+Factoring toolkit
+1.  GCF first.
+2.  Two terms: difference of squares a² - b², sum or difference of cubes.
+3.  Three terms: trinomial (find two numbers that multiply to ac and add to b).
+4.  Four terms: grouping. x³ + 2x² - 9x - 18 = x²(x + 2) - 9(x + 2) = (x + 2)(x - 3)(x + 3).
+Function operations and composition
+• (f + g)(x) = f(x) + g(x). (fg)(x) = f(x)·g(x). (f/g)(x) = f(x)/g(x), with g(x) ≠ 0.
+• (f∘g)(x) = f(g(x)): do g first, then f.
+Example. f(x) = 2x + 1 and g(x) = x². f(g(x)) = 2x² + 1. g(f(x)) = (2x + 1)² = 4x² + 4x + 1. (f∘g)(3) = 19. Note f(g(x)) usually does not equal g(f(x)).
+Inverse check by composition: if f(x) = 2x + 1 and g(x) = (x - 1)/2, then f(g(x)) = x and g(f(x)) = x, so they are inverses.
+Linear inequalities
+Solve like an equation, but flip the sign when you multiply or divide by a negative. 3 - 2x > 7 gives -2x > 4, so x < -2.
+Picking the right model from a table
+Pattern
+Model
+constant difference
+linear
+constant second difference
+quadratic
+constant ratio
+exponential
+Example. 2, 6, 18, 54: each term is 3 times the last, so y = 2·3ˣ (x starting at 0).
+Calculator tips
+• Check the mode: degree or radian.
+• To solve an equation, graph each side as Y1 and Y2 and use intersect. To find zeros, graph and use zero.
+• Logs with any base: log(x)/log(b).
+• Use parentheses on everything in a fraction: (a + b)/(c + d).
+• Use the table feature to check an answer fast.
+Word problem method
+1.  Underline what is asked.
+2.  Define the variable ("let x = ...") and write units.
+3.  Pick the formula or model.
+4.  Solve, then check that the answer makes sense (a negative length is wrong).
+5.  Answer in a sentence with units.
+Vocabulary Glossary
+Unit
+Term
+Meaning
+1
+Domain / range
+allowed inputs / resulting outputs
+1
+One-to-one
+each output comes from only one input (passes the horizontal line test)
+1
+Inverse function
+function that undoes another; swaps inputs and outputs
+1
+Piecewise function
+different rules on different parts of the domain
+1
+Extraneous solution
+an answer that fails when plugged back in
+2
+Degree
+highest exponent in a polynomial
+2
+Leading coefficient
+number in front of the highest power
+2
+Zero / root
+input that makes the function equal 0
+2
+Multiplicity
+number of times a factor repeats
+2
+Turning point
+where the graph changes from rising to falling or the reverse
+2
+Synthetic division
+shortcut for dividing by x - c
+3
+Logarithm
+the exponent you need to get a number
+3
+Natural log (ln)
+log base e
+3
+Asymptote
+line the graph approaches but never reaches
+3
+Compounding
+earning interest on earlier interest
+4
+Slant height
+length along the side of a cone or pyramid
+4
+Cross section
+shape you see when a plane slices a solid
+4
+Lateral area
+area of the sides, not the bases
+5
+Chord / secant / tangent
+segment inside / line through / line touching a circle
+5
+Central / inscribed angle
+vertex at the center / vertex on the circle
+5
+Sector
+pie slice of a circle
+5
+Median / altitude
+vertex to midpoint / vertex straight to opposite side
+5
+Congruent
+exactly the same size and shape
+6
+Rational expression
+polynomial divided by polynomial
+6
+LCD
+least common denominator
+6
+Hole
+point missing from a graph because a factor canceled
+7
+Radian
+angle measure where π = 180°
+7
+Amplitude / period
+half the height of the wave / length of one cycle
+7
+Midline
+horizontal line halfway between max and min
+7
+Reference angle
+acute angle between the terminal side and the x-axis
+8
+Population / sample
+everyone / the part you measure
+8
+Bias
+systematic lean in a sample or question
+8
+Margin of error
+how far the sample result may be from the truth
+8
+Control group
+group that does not get the treatment
+8
+Simulation
+using random numbers to model a situation
+20 Mixed Practice Problems
+Do these with no notes. Answers follow.
+1.  Solve 3x² - 12 = 0.
+2.  Find the inverse of f(x) = (x - 1)/2.
+3.  Solve |x - 5| ≥ 2.
+4.  Find the zeros of x³ - x.
+5.  What is the remainder when x³ + x + 1 is divided by x - 2?
+6.  Solve 3^(2x) = 27.
+7.  Solve log₂ x = 5.
+8.  Simplify ln(e⁴).
+9.  $2000 at 6% compounded monthly for 5 years?
+10.  Volume of a cylinder with r = 2 and h = 7?
+11.  Center and radius of x² + y² + 8x - 2y - 8 = 0?
+12.  An inscribed angle intercepts a 110° arc. Angle?
+13.  Simplify (x² - x - 12)/(x² - 16).
+14.  Solve 1/x + 1/2 = 3/4.
+15.  Find sin(π/3).
+16.  Convert 135° to radians.
+17.  Amplitude, period, midline of y = -2cos(πx) + 3?
+18.  A poll surveys only people at the mall. Which sampling method is this?
+19.  Rough margin of error for n = 100?
+20.  f(x) = x + 3 and g(x) = 2x. Find f(g(5)).
+Answers
+1.  x² = 4, so x = ±2.
+2.  f⁻¹(x) = 2x + 1.
+3.  x ≤ 3 or x ≥ 7.
+4.  x(x - 1)(x + 1), so 0, 1, -1.
+5.  f(2) = 8 + 2 + 1 = 11.
+6.  3^(2x) = 3³, so 2x = 3, x = 3/2.
+7.  x = 2⁵ = 32.
+8.  
+    4.  
+9.  2000(1.005)⁶⁰ ≈ $2697.70.
+10.  π(4)(7) = 28π ≈ 87.96.
+11.  (x + 4)² + (y - 1)² = 25, center (-4, 1), radius 5.
+12.  55°.
+13.  (x - 4)(x + 3)/((x - 4)(x + 4)) = (x + 3)/(x + 4), x ≠ ±4.
+14.  1/x = 1/4, so x = 4.
+15.  √3/2.
+16.  3π/4.
+17.  amplitude 2, period 2π/π = 2, midline y = 3.
+18.  convenience sample (biased).
+19.  1/√100 = 10%.
+20.  g(5) = 10, f(10) = 13.
+Rule Flashcards
+Cover the right column, say the answer, then check.
+Front
+Back
+f(x - 3)
+right 3
+-f(x)
+flip over the x-axis
+How to find an inverse
+swap x and y, solve for y
+Absolute value less than k
+-k < A < k (and)
+Absolute value greater than k
+A < -k or A > k (or)
+Even multiplicity
+bounces at the zero
+Odd multiplicity
+crosses at the zero
+Even degree, positive lead
+up on both ends
+Odd degree, positive lead
+down left, up right
+Synthetic division remainder 0
+the divisor is a factor
+log(ab)
+log a + log b
+log(a/b)
+log a - log b
+log(aⁿ)
+n log a
+log_b x = y
+b^y = x
+Log argument must be
+positive
+Compound interest
+A = P(1 + r/n)^(nt)
+Cone volume
+⅓πr²h
+Sphere surface area
+4πr²
+Cone slant height
+l = √(r² + h²)
+Circumcenter
+perpendicular bisectors
+Centroid
+medians
+Inscribed angle
+half its arc
+Angle inside, two chords
+half (arc + arc)
+Angle outside
+half (big arc - small arc)
+Chords crossing
+part × part = part × part
+Tangent-secant
+tangent² = whole × outside
+Parallelogram diagonals
+bisect each other
+Rhombus diagonals
+perpendicular
+Rational equation final step
+check for extraneous answers
+Horizontal asymptote, equal degrees
+ratio of leading coefficients
+Hole in a rational graph
+factor that canceled
+π radians
+180°
+Unit circle point
+(cos θ, sin θ)
+sin(π/6), sin(π/4), sin(π/3)
+1/2, √2/2, √3/2
+Period of sin(bx)
+2π/b
+Arc length (radians)
+s = rθ
+Stratified sample
+random sample from each group
+Only this study type shows cause
+experiment
+Rough margin of error
+1/√n
+Formula Sheet (write this from memory)
+Topic
+Formula
+Slope
+m = (y2 - y1)/(x2 - x1)
+Quadratic formula
+x = (-b ± √(b² - 4ac)) / 2a
+Vertex of ax² + bx + c
+x = -b/(2a)
+Inverse
+swap x and y, solve for y
+Remainder Theorem
+f(c) = remainder of f(x) ÷ (x - c)
+Rational Root Theorem
+±(factors of constant)/(factors of leading)
+Sum/difference of cubes
+a³ ± b³ = (a ± b)(a² ∓ ab + b²)
+Log definition
+log_b x = y ⇔ b^y = x
+Change of base
+log_b x = log x / log b
+Compound interest
+A = P(1 + r/n)^(nt)
+Continuous growth
+A = Pe^(rt)
+Circle equation
+(x - h)² + (y - k)² = r²
+Cylinder
+V = πr²h, SA = 2πr² + 2πrh
+Cone
+V = ⅓πr²h, SA = πr² + πrl
+Sphere
+V = (4/3)πr³, SA = 4πr²
+Inscribed angle
+½ its arc
+Chords crossing
+(a)(b) = (c)(d)
+Tangent-secant
+t² = (whole)(outside)
+Arc length / sector (degrees)
+(θ/360)(2πr), (θ/360)(πr²)
+Arc length / sector (radians)
+s = rθ, A = ½ r²θ
+Work together
+1/a + 1/b = 1/t
+Pythagorean identity
+sin²θ + cos²θ = 1
+Sine/cosine period
+2π/b
+Margin of error (rough)
+1/√n
+Test Strategy
+• Midterm = Units 1 to 3. Final = all eight. The site has a Midterm Review and Final Exam Review page: do them under a timer.
+• Week before: do 5 problems per unit from the site's Review days. Mark misses. Redo only the misses.
+• Two days before: write the formula sheet from memory, then check it.
+• During the test: do the easy ones first. For solve problems, plug the answer back in (catches extraneous solutions and sign errors). Show every step; partial credit is real.
+• Calculator: check degree vs radian mode before any trig problem.
+Last-minute checklist
+[ ] I can find an inverse and graph it
+[ ] I can solve an absolute value equation and inequality
+[ ] I can write a polynomial from its zeros
+[ ] I can do synthetic division
+[ ] I can use all 5 log rules and check for extraneous answers
+[ ] I can do compound interest both ways
+[ ] I know the volume and surface area formulas
+[ ] I know the circle angle and segment rules
+[ ] I can add, solve, and graph rational expressions
+[ ] I know the unit circle for 30, 45, 60, 90
+[ ] I can name the sampling methods and spot bias
+Sources: Mr. Gloade's Math 3 page for the unit and day order. Worked examples and practice are written for this guide; check against your class notes for his exact methods.

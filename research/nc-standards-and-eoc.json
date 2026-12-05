@@ -1,0 +1,781 @@
+{
+ "sources": [
+  {
+   "title": "NCDPI End-of-Course NC Math 1 and NC Math 3 Tests Test Specifications (April 2026)",
+   "url": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+   "accessed": "2026-11-29"
+  },
+  {
+   "title": "NCDPI NC Math 3 EOC Released Form (published Aug 2026)",
+   "url": "https://www.dpi.nc.gov/index%2Ephp/documents/accountability/testing/eoc/eoc-nc-math-3-released-form/open",
+   "accessed": "2026-11-29"
+  },
+  {
+   "title": "NCDPI sample NC Math 3 Individual Student Report",
+   "url": "https://www.dpi.nc.gov/eoc-nc-math-3-individual-student-report-sample/download",
+   "accessed": "2026-11-29"
+  },
+  {
+   "title": "Goblins third-party NC Math 3 standards listing (paraphrased; not official)",
+   "url": "https://goblins.com/standards/math/north-carolina/nc-m3/print",
+   "accessed": "2026-11-29"
+  },
+  {
+   "title": "Teacher-provided released exams (2017-18, review copy, 2018-19) - local, item style only",
+   "url": "local:drivetext/Math_3_Released_Exam_*",
+   "accessed": "2026-11-29"
+  }
+ ],
+ "eoc": {
+  "facts": [
+   {
+    "claim": "NC Math 3 EOC has 50 operational items + 10 embedded field-test items = 60 total; field-test items do not count toward score.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Specification document is dated April 2026 (NCDPI Office of Accountability and Testing, Test Development); first operational admin of Edition 5 tests was 2018-19; assesses NCSCOS Mathematics adopted June 2016.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "NC Math 3 test includes ONLY calculator-active items (50 of 50); NC Math 1 by contrast has 15 inactive + 35 active.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Students in NC Math 1 and NC Math 3 must be provided a graphing calculator; the online test has an online graphing calculator option. Spec points to the separate 'NC Testing Program Calculator Requirements Assessment Brief' for allowed models - that brief was NOT retrieved.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Item types: four-response-option multiple choice, gridded response/numeric entry, and technology-enhanced items; every item is worth 1 point.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Timing: NCDPI estimates ~3 hours (180 min) for most students; maximum allowed is 4 hours (240 min) except for documented accommodations (e.g., Scheduled Extended Time).",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Domain weights: Number & Quantity and Algebra 32-36%, Functions 32-36%, Geometry 20-24%, Statistics & Probability 8-12%.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "DOK distribution: DOK1 20-30%, DOK2 60-65%, DOK3 8-12%.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Test is online (NCTest) and required online; paper form only for students with disabilities needing paper mode. Graph paper, scratch paper and writing utensil must be provided on request. English only.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Test must be given in last 5 days (4x4/semester/summer) or last 10 days (yearlong) of instruction; EOC counts as at least 20% of final course grade (State Board policy TEST-003).",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Released NC Math 3 form (published August 2026 per cover) has 50 items: 33 MC, 13 gridded response, 2 multiselect, 1 drag-and-drop, 1 targeted drop; DOK 11 / 31 / 4 for DOK1/2/3 (my tally of the answer table; released form is one form and may not mirror full spec). Domain tally: Algebra 17, Functions 18, Geometry 11, Stats 4.",
+    "source": "https://www.dpi.nc.gov/index%2Ephp/documents/accountability/testing/eoc/eoc-nc-math-3-released-form/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Gridded-response rule on released form: only digits 0-9, '.', '-', '/' allowed; mixed numbers entered with a space after the whole number.",
+    "source": "https://www.dpi.nc.gov/index%2Ephp/documents/accountability/testing/eoc/eoc-nc-math-3-released-form/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Achievement levels reported: Not Proficient, Level 3, Level 4, Level 5 (Level 3 = on grade level; 4 and 5 = on track for career-and-college readiness). Scale score ranges on NCDPI sample ISR (2020-21 norms): Not Proficient <550; L3 550-555; L4 556-562; L5 563-575. This is a SAMPLE report PDF; current-year cut ranges not independently confirmed.",
+    "source": "https://www.dpi.nc.gov/eoc-nc-math-3-individual-student-report-sample/download",
+    "confidence": "likely"
+   },
+   {
+    "claim": "ALDs for Edition 5 EOC math adopted by State Board August 2019 (per spec); the ALD document itself was not retrievable (page 404'd).",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "The spec says some standards are not directly assessed (cannot be assessed by MC/gridded/TE in limited time, or covered by a more inclusive standard). Which ones is not listed in the spec.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Per-standard or per-cluster percentage weights: NOT published in the spec; only domain-level ranges.",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open",
+    "confidence": "verified"
+   },
+   {
+    "claim": "Standards list below: codes confirmed partly via released-form answer table (A-SSE.1a/2/3, A-APR.2/3/6/7a, A-CED.1/2, A-REI.2/11, F-IF.2/4/7, F-BF.1a/3/4c, F-LE.3/4, F-TF.1, G-C.2/5, G-CO.14, G-GPE.1, G-GMD.3, G-MG.1, S-IC.1/3/5); full code list and paraphrased descriptions come from a third-party page (not NCDPI) and are marked likely; the official DPI standards/unpacking PDF URLs returned 404 or couldn't be fetched.",
+    "source": "https://goblins.com/standards/math/north-carolina/nc-m3/print",
+    "confidence": "likely"
+   }
+  ],
+  "calculatorPolicy": "All 50 operational NC Math 3 items are calculator active (no calculator-inactive section). A graphing calculator must be provided; online version has a built-in online graphing calculator. Allowed physical models: UNVERIFIED (see NC Testing Program Calculator Requirements Assessment Brief, not retrieved).",
+  "itemTypes": [
+   "Multiple choice (4 options)",
+   "Gridded response / numeric entry (digits 0-9 . - / only)",
+   "Multiselect (technology-enhanced)",
+   "Drag and drop (technology-enhanced)",
+   "Targeted drop (technology-enhanced)"
+  ],
+  "timing": "~180 min typical; 240 min max (more with documented accommodations). Source: April 2026 spec.",
+  "weighting": [
+   {
+    "category": "Number and Quantity and Algebra",
+    "percent": "32-36%",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open"
+   },
+   {
+    "category": "Functions",
+    "percent": "32-36%",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open"
+   },
+   {
+    "category": "Geometry",
+    "percent": "20-24%",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open"
+   },
+   {
+    "category": "Statistics and Probability",
+    "percent": "8-12%",
+    "source": "https://www.dpi.nc.gov/documents/accountability/testing/eoc/eoc-nc-math-1-and-nc-math-3-test-specifications/open"
+   }
+  ]
+ },
+ "standards": [
+  {
+   "code": "NC.M3.A-APR.2",
+   "domain": "Algebra",
+   "description": "Apply the Remainder Theorem",
+   "unitIds": [
+    "u2"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-APR.3",
+   "domain": "Algebra",
+   "description": "Connect polynomial factors, solutions of polynomial equations, and zeros",
+   "unitIds": [
+    "u2"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-APR.6",
+   "domain": "Algebra",
+   "description": "Rewrite simple rational expressions in equivalent forms",
+   "unitIds": [
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-APR.7",
+   "domain": "Algebra",
+   "description": "Compare rational expression arithmetic to rational number arithmetic",
+   "unitIds": [
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-APR.7a",
+   "domain": "Algebra",
+   "description": "Add and subtract rational expressions with linear denominators",
+   "unitIds": [
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-APR.7b",
+   "domain": "Algebra",
+   "description": "Multiply and divide rational expressions",
+   "unitIds": [
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-CED.1",
+   "domain": "Algebra",
+   "description": "Create one-variable equations/inequalities (absolute value, polynomial, exponential, rational)",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-CED.2",
+   "domain": "Algebra",
+   "description": "Create and graph two-variable equations for these relationship types",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-CED.3",
+   "domain": "Algebra",
+   "description": "Create systems of equations or inequalities to model situations",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-REI.1",
+   "domain": "Algebra",
+   "description": "Justify solution methods and explain solving steps",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-REI.2",
+   "domain": "Algebra",
+   "description": "Solve and interpret rational equations from context, including extraneous solutions",
+   "unitIds": [
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-REI.11",
+   "domain": "Algebra",
+   "description": "Relate intersections of graphs to solutions of f(x)=g(x); approximate them",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-SSE.1",
+   "domain": "Algebra",
+   "description": "Interpret expressions in terms of their context",
+   "unitIds": [
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-SSE.1a",
+   "domain": "Algebra",
+   "description": "Identify and interpret parts of piecewise, absolute value, polynomial, exponential, rational expressions",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-SSE.1b",
+   "domain": "Algebra",
+   "description": "Interpret expressions by treating parts as single entities",
+   "unitIds": [
+    "u2",
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-SSE.2",
+   "domain": "Algebra",
+   "description": "Use expression structure to write equivalent expressions",
+   "unitIds": [
+    "u2",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.A-SSE.3c",
+   "domain": "Algebra",
+   "description": "Rewrite exponential expressions to reveal rates over different intervals",
+   "unitIds": [
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.1",
+   "domain": "Functions",
+   "description": "Write a function describing a relationship between two quantities",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.1a",
+   "domain": "Functions",
+   "description": "Build polynomial and exponential functions from graphs, descriptions, ordered pairs",
+   "unitIds": [
+    "u2",
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.1b",
+   "domain": "Functions",
+   "description": "Combine standard function types using arithmetic operations (and composition)",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.3",
+   "domain": "Functions",
+   "description": "Explain how transformations affect graphs and tables, incl. f(kx)",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.4",
+   "domain": "Functions",
+   "description": "Find an inverse function",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.4a",
+   "domain": "Functions",
+   "description": "Understand inverse relationships: exponential/logarithmic, quadratic/square root, linear",
+   "unitIds": [
+    "u1",
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.4b",
+   "domain": "Functions",
+   "description": "Determine whether an inverse function exists",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-BF.4c",
+   "domain": "Functions",
+   "description": "Represent and use inverses of linear, quadratic, exponential functions",
+   "unitIds": [
+    "u1",
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-IF.1",
+   "domain": "Functions",
+   "description": "Treat trigonometric ratios as functions of angle measure",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-IF.2",
+   "domain": "Functions",
+   "description": "Evaluate piecewise functions; interpret function notation in context",
+   "unitIds": [
+    "u1"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-IF.4",
+   "domain": "Functions",
+   "description": "Interpret key features of graphs, tables, descriptions incl. periodicity, discontinuities",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6",
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-IF.7",
+   "domain": "Functions",
+   "description": "Analyze key features of piecewise, absolute value, polynomial, exponential, rational, sine/cosine functions in multiple representations",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6",
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-IF.9",
+   "domain": "Functions",
+   "description": "Compare key features of two functions in different representations",
+   "unitIds": [
+    "u1",
+    "u2",
+    "u3",
+    "u6"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-LE.3",
+   "domain": "Functions",
+   "description": "Compare end behavior: exponential growth eventually exceeds polynomial growth",
+   "unitIds": [
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-LE.4",
+   "domain": "Functions",
+   "description": "Use logarithms to solve equations of form ab^(ct)=d",
+   "unitIds": [
+    "u3"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.1",
+   "domain": "Functions",
+   "description": "Understand radian measure (1a arc/radius ratio, 1b dimensionless, 1c domain of trig functions)",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.1a",
+   "domain": "Functions",
+   "description": "Radian measure as ratio of arc length to radius",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.1b",
+   "domain": "Functions",
+   "description": "Radian measure as a dimensionless real number",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.1c",
+   "domain": "Functions",
+   "description": "The domain of trigonometric functions",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.2",
+   "domain": "Functions",
+   "description": "Use tables, graphs, technology to represent sine and cosine",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.2a",
+   "domain": "Functions",
+   "description": "Sine as y-coordinate on the unit circle",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.2b",
+   "domain": "Functions",
+   "description": "Cosine as x-coordinate on the unit circle",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.F-TF.5",
+   "domain": "Functions",
+   "description": "Investigate parameters of y=a sin(bx)+h to model periodic phenomena",
+   "unitIds": [
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-C.2",
+   "domain": "Geometry",
+   "description": "Apply circle theorems",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-C.2a",
+   "domain": "Geometry",
+   "description": "Theorems on central, inscribed, circumscribed angles",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-C.2b",
+   "domain": "Geometry",
+   "description": "Theorems on radii, diameters, secants, tangents, chords",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-C.5",
+   "domain": "Geometry",
+   "description": "Arc length proportional to radius; radian measure; arc lengths and sector areas",
+   "unitIds": [
+    "u4",
+    "u7"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.10",
+   "domain": "Geometry",
+   "description": "Verify experimentally properties of triangle centers (centroid, incenter, circumcenter)",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.11",
+   "domain": "Geometry",
+   "description": "Prove parallelogram theorems",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.11a",
+   "domain": "Geometry",
+   "description": "Opposite sides of a parallelogram are congruent",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.11b",
+   "domain": "Geometry",
+   "description": "Opposite angles of a parallelogram are congruent",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.11c",
+   "domain": "Geometry",
+   "description": "Diagonals of a parallelogram bisect each other",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.11d",
+   "domain": "Geometry",
+   "description": "Congruent diagonals in a parallelogram make it a rectangle",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-CO.14",
+   "domain": "Geometry",
+   "description": "Apply properties of 2D figures to prove theorems and solve problems",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-GMD.3",
+   "domain": "Geometry",
+   "description": "Use volume formulas for prisms, cylinders, pyramids, cones, spheres",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-GMD.4",
+   "domain": "Geometry",
+   "description": "Identify cross-sections of solids and solids formed by rotation",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-GPE.1",
+   "domain": "Geometry",
+   "description": "Derive circle equations; complete the square to find center and radius",
+   "unitIds": [
+    "u5"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1",
+   "domain": "Geometry",
+   "description": "Apply geometric concepts in modeling",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1a",
+   "domain": "Geometry",
+   "description": "Use geometric and algebraic concepts to solve modeling problems",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1b",
+   "domain": "Geometry",
+   "description": "Use shapes and properties to model real objects",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1c",
+   "domain": "Geometry",
+   "description": "Use geometric formulas and algebraic functions to model relationships",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1d",
+   "domain": "Geometry",
+   "description": "Apply density concepts based on area and volume",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.G-MG.1e",
+   "domain": "Geometry",
+   "description": "Apply geometric concepts to design and optimization problems",
+   "unitIds": [
+    "u4"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.N-CN.9",
+   "domain": "Number and Quantity",
+   "description": "Use the Fundamental Theorem of Algebra to determine number and types of polynomial solutions",
+   "unitIds": [
+    "u2"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.S-IC.1",
+   "domain": "Statistics and Probability",
+   "description": "Understand inference about a population from a random sample",
+   "unitIds": [
+    "u8"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.S-IC.3",
+   "domain": "Statistics and Probability",
+   "description": "Distinguish sample surveys, experiments, observational studies; role of randomization",
+   "unitIds": [
+    "u8"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.S-IC.4",
+   "domain": "Statistics and Probability",
+   "description": "Use simulation to estimate population parameters and margins of error",
+   "unitIds": [
+    "u8"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.S-IC.5",
+   "domain": "Statistics and Probability",
+   "description": "Use simulation to decide if differences between samples are real",
+   "unitIds": [
+    "u8"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  },
+  {
+   "code": "NC.M3.S-IC.6",
+   "domain": "Statistics and Probability",
+   "description": "Evaluate data reports by source, study design, graphical display",
+   "unitIds": [
+    "u8"
+   ],
+   "descriptionSource": "paraphrase from third-party listing; unitIds are researcher judgment, not NCDPI"
+  }
+ ]
+}

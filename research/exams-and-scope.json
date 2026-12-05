@@ -1,0 +1,445 @@
+{
+  "midterm": {
+    "units": [
+      "u1",
+      "u2",
+      "u3"
+    ],
+    "evidence": [
+      "The Midterm Review page (nav position after Unit 3 Project Rubric pages) lists three review packets: Unit 1 Review Packet, Day 9 Unit 3 Review Packet (content: polynomials = current Unit 2), Unit 2 Review Packet (content: inverses, exponential and logarithmic equations, compound interest, growth/decay = current Unit 3).",
+      "Site labels each packet with old numbering (page captions 'unit 2 review' for the polynomial packet and 'unit 3 review' for the exp/log packet) so a builder must map by content not number.",
+      "Unit 1 packet topics: slope-intercept, quadratic forms and features, inverses, domain/range, transformations, absolute value equations/inequalities, systems by graphing, piecewise evaluate and graph.",
+      "Polynomial packet: polynomial operations and naming, end behavior, zeros and multiplicity, writing polynomials from roots, graphing with feature tables, complex conjugates, long and synthetic division, finding all zeros.",
+      "Exp/log packet: inverse tables and inverses of exp/log/other functions, solving exp/log equations, like bases, compound interest (discrete and continuous), growth and depreciation word problems.",
+      "The page does not state in words that the midterm covers Units 1-3; this is inferred from the packets listed. Midterm is 10 percent of the grade and has no retake (syllabus)."
+    ]
+  },
+  "final": {
+    "units": [
+      "u1",
+      "u2",
+      "u3",
+      "u4",
+      "u5",
+      "u6",
+      "u7"
+    ],
+    "evidence": [
+      "Final Exam Review page lists: Math 3 Final Review Packet (73 items, key is a scanned file), three released NC exams (Released Exam 1, Released Exam 2, 2018-19 EOC), and Unit 1-7 Mastery Checks (Fall 2017 district benchmark).",
+      "The final review packet has no Unit 8 (statistics/sampling) items and the mastery checks stop at Unit 7. The final is therefore evidenced to cover Units 1-7. Unit 8 is not ruled out: Released Exam 2 includes sequence and test-score-statistics items, and the 2018-19 exam has a sampling-style item (police chief survey).",
+      "Final packet item counts by unit are in topicDistribution; Unit 5 (circles, triangles, proofs, concurrency) is the largest block at about 23 of 73 items, Unit 1 about 18, Unit 6 10.",
+      "Mastery checks have old numbering: Mastery Check Unit 2 is exp/log, Unit 3 is polynomials (Thompson pro-test), Unit 4 is surface area/volume/cross sections, Unit 5 is circle equation/chords/parallelogram theorems, Unit 6 rational, Unit 7 sinusoids/unit circle. Unit 1 mixes function evaluation, transformations, absolute value, systems.",
+      "Released exams (multiple choice plus gridded) include polynomial remainder/complex zeros, rational work problem, piecewise functions, inverses, radians and arc length, circles, sphere surface area, geometric sequences, statistics; released exam text was skimmed by question stem only.",
+      "Final is 20 percent of the grade; no retake."
+    ],
+    "topicDistribution": [
+      {
+        "unitId": "u1",
+        "topic": "Write linear/quadratic functions from points, vertex or graph (items 1,3,9)",
+        "items": 3
+      },
+      {
+        "unitId": "u1",
+        "topic": "Write absolute value function from a table (5)",
+        "items": 1
+      },
+      {
+        "unitId": "u1",
+        "topic": "Write a piecewise function from a graph (6)",
+        "items": 1
+      },
+      {
+        "unitId": "u1",
+        "topic": "Graph piecewise function with domain/range (10)",
+        "items": 1
+      },
+      {
+        "unitId": "u1",
+        "topic": "Inverse functions with domain/range of both (15-18, mixed function families)",
+        "items": 4
+      },
+      {
+        "unitId": "u1",
+        "topic": "Evaluate a piecewise function at given inputs (33-35)",
+        "items": 3
+      },
+      {
+        "unitId": "u1",
+        "topic": "Solve absolute value equations and inequality (25,28,29)",
+        "items": 3
+      },
+      {
+        "unitId": "u1",
+        "topic": "Linear model: write, evaluate, interpret, solve (22)",
+        "items": 1
+      },
+      {
+        "unitId": "u1",
+        "topic": "Solve a linear-quadratic system (30)",
+        "items": 1
+      },
+      {
+        "unitId": "u2",
+        "topic": "Write cubic from roots/bounce plus a point (4); polynomial in intercept form from graph (7)",
+        "items": 2
+      },
+      {
+        "unitId": "u2",
+        "topic": "Open-box volume application: write function, realistic domain, calculator maximum (20)",
+        "items": 1
+      },
+      {
+        "unitId": "u2",
+        "topic": "Solve cubic (sum/difference of cubes style) and a quintic with a given complex zero (31,32)",
+        "items": 2
+      },
+      {
+        "unitId": "mixed",
+        "topic": "Graph with domain and range, function families unclear from extraction (11,12,13)",
+        "items": 3
+      },
+      {
+        "unitId": "u3",
+        "topic": "Solve exponential/logarithmic equations (26,27)",
+        "items": 2
+      },
+      {
+        "unitId": "u3",
+        "topic": "Inverses of exponential and logarithmic functions with domain/range (14,19)",
+        "items": 2
+      },
+      {
+        "unitId": "u3",
+        "topic": "Continuous half-life decay application (23); logarithmic Richter-scale application (24)",
+        "items": 2
+      },
+      {
+        "unitId": "u4",
+        "topic": "Circle equations: center-radius from diameter endpoints (2); general form from graph (8)",
+        "items": 2
+      },
+      {
+        "unitId": "u4",
+        "topic": "Square pyramid: base from volume, slant height, surface area (21)",
+        "items": 1
+      },
+      {
+        "unitId": "u5",
+        "topic": "Similar triangles and midsegments (46-49)",
+        "items": 4
+      },
+      {
+        "unitId": "u5",
+        "topic": "Two-column proofs (50,56,57)",
+        "items": 3
+      },
+      {
+        "unitId": "u5",
+        "topic": "Centroid segment ratio (51)",
+        "items": 1
+      },
+      {
+        "unitId": "u5",
+        "topic": "Identify point of concurrency and type of lines (52-55)",
+        "items": 4
+      },
+      {
+        "unitId": "u5",
+        "topic": "Angle/arc measures with chords, secants, tangents (58-64)",
+        "items": 7
+      },
+      {
+        "unitId": "u5",
+        "topic": "Arc length and sector area, given arc angle, radius or area (70-73); may overlap u7 radian usage",
+        "items": 4
+      },
+      {
+        "unitId": "u6",
+        "topic": "Multiply, divide, add, subtract rational expressions (36-39)",
+        "items": 4
+      },
+      {
+        "unitId": "u6",
+        "topic": "Solve rational equations with restrictions and extraneous check (40,41)",
+        "items": 2
+      },
+      {
+        "unitId": "u6",
+        "topic": "Rational function features: zeros, holes, asymptotes, intercepts (42,43)",
+        "items": 2
+      },
+      {
+        "unitId": "u6",
+        "topic": "Rational function domain/range and inverse (44,45)",
+        "items": 2
+      },
+      {
+        "unitId": "u7",
+        "topic": "Ferris wheel sinusoid: sketch, height at times, amplitude, midline, first time at a height (65)",
+        "items": 1
+      },
+      {
+        "unitId": "u7",
+        "topic": "Graph transformed sine/cosine (66,67)",
+        "items": 2
+      },
+      {
+        "unitId": "u7",
+        "topic": "Write sine/cosine equation from graph (68,69)",
+        "items": 2
+      }
+    ],
+    "topicDistributionNote": "Counts are by final review packet item number (73 items; multi-part items count once). Classification is by item wording because math notation and figures extract poorly; the scanned key was not readable. Unit totals: u1 18, u2 5, u3 6, u4 3, u5 23, u6 10, u7 5, mixed 3, u8 0."
+  },
+  "syllabus": {
+    "grading": [
+      {
+        "category": "Assignments",
+        "percent": 20
+      },
+      {
+        "category": "Quizzes",
+        "percent": 20
+      },
+      {
+        "category": "Midterm",
+        "percent": 10
+      },
+      {
+        "category": "Final Exam",
+        "percent": 20
+      },
+      {
+        "category": "Tests and Projects",
+        "percent": 30
+      }
+    ],
+    "policies": [
+      "Tests are given at the end of each unit; quizzes are given frequently, typically each Friday.",
+      "No second opportunities for quizzes.",
+      "Tests can be retaken within 10 days of the test, Monday afternoons after early release, except the final unit test of the course; the review assignment for that test must be completed first.",
+      "No retake for the midterm or final exam.",
+      "Assignments are graded daily and due by the earlier of the Deltamath or Canvas posted time; late work takes a deduction and is accepted until the Deltamath deadline, and the student must email the teacher about late work or the grade will not change.",
+      "Make-up work: student is responsible for missed assignments and must email to ask for credit.",
+      "Tutorials Tuesday and Thursday mornings 8:00-8:35; email the teacher beforehand.",
+      "Materials: calculator, notebook/binder, pencils, 3 whiteboard markers, paper, charged laptop.",
+      "Phones prohibited (HB 959); stored in classroom case.",
+      "Notes are completed during class; pacing guides and handouts are on the teacher site."
+    ]
+  },
+  "project": {
+    "name": "Math 3 Desmos Art Project",
+    "drivingQuestion": "What piecewise functions can model a picture?",
+    "task": "Recreate an existing piece of artwork (painting, cartoon, logo, etc.) in Desmos using functions studied in class. Original art allowed only if submitted in Amplify before starting. Nothing may be drawn freehand, copied from the internet, or use unstudied graphs (each gives a 0). Artwork must be approved first and centered spanning -15 to 15 on x or y axis or it is not scorable.",
+    "minimumEquations": 50,
+    "requiredFunctionTypes": [
+      "linear",
+      "quadratic",
+      "cubic",
+      "absolute value",
+      "square root",
+      "circles (or ellipses)",
+      "exponential",
+      "logarithmic and all their inverses"
+    ],
+    "requirement": "8 function types, each used appropriately (with domain/range restrictions) at least 3 times each; color required.",
+    "checkpoints": [
+      {
+        "item": "Picture idea uploaded to Amplify and approved",
+        "due": "Mon 2026-09-21",
+        "points": 10
+      },
+      {
+        "item": "First 10 equations",
+        "due": "Fri 2026-10-02",
+        "points": 10
+      },
+      {
+        "item": "First 30 equations",
+        "due": "Fri 2026-10-09",
+        "points": 30
+      },
+      {
+        "item": "Minimum 50 equations",
+        "due": "Fri 2026-10-23",
+        "points": 50
+      },
+      {
+        "item": "Final submission",
+        "due": "Fri 2026-11-06",
+        "points": 100
+      },
+      {
+        "item": "Exhibition presentation",
+        "due": "Mon 2026-11-16",
+        "points": 50
+      }
+    ],
+    "rubric": [
+      {
+        "category": "Equations and drawing (lines completed)",
+        "points": 20
+      },
+      {
+        "category": "Diversity of math (types of equations, 3 each)",
+        "points": 20
+      },
+      {
+        "category": "Timeliness (15 for 1 day late, 12 for 2, 8 for 3, 0 beyond)",
+        "points": 20
+      },
+      {
+        "category": "Overall quality",
+        "points": 10
+      },
+      {
+        "category": "Reflection",
+        "points": 20
+      },
+      {
+        "category": "Use of inequalities and shading/color (over 50 percent shaded for full marks)",
+        "points": 10
+      }
+    ],
+    "rubricTotal": 100,
+    "submission": "Work lives in Desmos and Amplify; nothing else to submit.",
+    "discrepancies": [
+      "Description lists criteria Appropriate Challenge, Congruence, Overall Appearance, Variety of Functions, but the rubric scores Equations, Diversity, Timeliness, Quality, Reflection, Inequalities/Shading; the reflection and shading/inequalities rubric items are not mentioned in the description.",
+      "Rubric Reflection and Inequalities/Shading rows have no stated task instructions; inequalities are not in the description's allowed function list.",
+      "Project page also shows a '2023-24 Desmos Project Exhibition Night' link while the docx has 2026 dates; the 2026 dates are from the project docx."
+    ]
+  },
+  "resources": [
+    {
+      "name": "Unit 1 Review Packet.pdf",
+      "url": "https://drive.google.com/open?id=10BeFX9cOBe03w3y6kgqCUSCjPFyV0ziW",
+      "inspected": true,
+      "method": "text"
+    },
+    {
+      "name": "Unit 1 Review Packet New Key.pdf",
+      "url": "https://drive.google.com/open?id=10ELDhhIHlr1fsR0460KMo1htifu3WtUC",
+      "inspected": false,
+      "method": null,
+      "reason": "scanned handwritten key; extracted text empty and page rendering unavailable (pdftoppm not installed), so not viewed"
+    },
+    {
+      "name": "Day 9 Unit 3 Review Packet.pdf",
+      "url": "https://drive.google.com/open?id=12B7vLntuREr1Juwzbp2cNkNBL6ZjYusU",
+      "inspected": true,
+      "method": "text"
+    },
+    {
+      "name": "Day 9 Review Packet Key.pdf",
+      "url": "https://drive.google.com/open?id=1s1K6oB-FEP-gB0TIxYu_rmUierPZ98ll",
+      "inspected": false,
+      "method": null,
+      "reason": "scanned handwritten key; extracted text empty and page rendering unavailable (pdftoppm not installed), so not viewed"
+    },
+    {
+      "name": "Unit 2 Review Packet.pdf",
+      "url": "https://drive.google.com/open?id=12rnW4T51-S_vlXWlnQQDodsWlcQe554_",
+      "inspected": true,
+      "method": "text"
+    },
+    {
+      "name": "U2 Review Packet Key.pdf",
+      "url": "https://drive.google.com/open?id=132NaH0UCspDWGJg61xUC2-nY9SR-WjPo",
+      "inspected": false,
+      "method": null,
+      "reason": "scanned handwritten key; extracted text empty and page rendering unavailable (pdftoppm not installed), so not viewed"
+    },
+    {
+      "name": "Math 3 Final Review Packet.pdf",
+      "url": "https://drive.google.com/open?id=15JFjlL68cDjiE1WjKTdhxKI9nKyDOxeT",
+      "inspected": true,
+      "method": "text (math notation and figures partly garbled in extraction; topic counts rely on item wording)"
+    },
+    {
+      "name": "Math 3 Final Review Packet Key.pdf",
+      "url": "https://drive.google.com/open?id=15RnCovtnzxo6OKUQxVLPKQ1b9t6IlrFO",
+      "inspected": false,
+      "method": null,
+      "reason": "scanned handwritten key; extracted text empty and page rendering unavailable (pdftoppm not installed), so not viewed"
+    },
+    {
+      "name": "Math 3 Released Exam 2018-19.pdf",
+      "url": "https://drive.google.com/open?id=1rM7kzGihkOE2s_Bmomh13qo92awZfSPQ",
+      "inspected": true,
+      "method": "text (skimmed question stems)"
+    },
+    {
+      "name": "Math 3 Released Exam 1.pdf",
+      "url": "https://drive.google.com/open?id=15TuPmjkBZYEeVpo-RF6qDWdoo1tn2PC-",
+      "inspected": true,
+      "method": "text (skimmed question stems)"
+    },
+    {
+      "name": "Math 3 Released Exam 2.pdf",
+      "url": "https://drive.google.com/open?id=15TvYhUi6IggPKLhVal2_oeIvMuaMWANg",
+      "inspected": true,
+      "method": "text (skimmed question stems)"
+    },
+    {
+      "name": "Unit 1 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=15gLuwlevYl4LIk_-F8Xt6tHHyCcswkhC",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 2 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=15jyyM8vN-IG9-GGegtYM_bH2KEl-FJii",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 3 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=167P0oeheuspsCW4-S6kfRAnEPbXuqYqz",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 4 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=16CX2Lms6TLzRO9afBMPW0VtjneXbN6V6",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 5 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=16Cx-3iptwMd8_zEs3IR7b-4387nfVFi2",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 6 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=16FvpcqQVOGKJ4vptYlTmZPcObE_XOHQY",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Unit 7 Mastery Check Fall 17.pdf",
+      "url": "https://drive.google.com/open?id=16LGH1E3lG3QJuPGjgbAhocfPeUfHMVOp",
+      "inspected": true,
+      "method": "text (equations/graphs missing from extraction)"
+    },
+    {
+      "name": "Math 3 Desmos Art Project.docx",
+      "url": "https://drive.google.com/open?id=13uLhAEEfNXSI9knI7Qv3Tv2zL1Gqlzzd",
+      "inspected": true,
+      "method": "text"
+    },
+    {
+      "name": "Desmos Art Project Rubric.docx",
+      "url": "https://drive.google.com/open?id=1HlWOeg9bAvGl00xIELDKpfzhrCPIsh2T",
+      "inspected": true,
+      "method": "text"
+    },
+    {
+      "name": "Welcome to our class.docx (Syllabus)",
+      "url": "https://drive.google.com/open?id=10BcrGaUQCW5WQaeGSdbmNbyppOWdudey",
+      "inspected": true,
+      "method": "text"
+    }
+  ],
+  "notes": "Scanned review/final keys (4 files: Unit 1, Day 9, U2 review keys and Final Review Packet Key) were NOT viewed: extracted text is empty and the Read tool could not render PDF pages here because pdftoppm is not installed. Final packet topic counts are therefore from item wording in extracted text, with math notation partly garbled, so items 11-13 are classified mixed and items 70-73 may be u5 or u7. Released exam and mastery-check text was skimmed for topic coverage, not worked. Naming mismatches: midterm packets are titled by old numbers (polynomial packet 'Unit 3 Review Packet', exp/log packet 'Unit 2 Review Packet'); mastery checks also use old numbering (Unit 2 = exp/log, Unit 3 = polynomials). The student's Study Guide was not found. Final packet contains no Unit 8 items and no Unit 7 unit-circle exact-value items beyond Ferris wheel/sinusoids/arc work."
+}

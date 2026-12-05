@@ -1,0 +1,1893 @@
+{
+  "unitId": "u1",
+  "number": 1,
+  "title": "Functions and Their Inverses",
+  "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities",
+  "summary": "Unit 1 is a fast review of linear and quadratic functions followed by core function ideas: function notation, domain/range, transformations, inverse functions, absolute value, piecewise functions and graphing systems. It sets up every later unit (polynomials, exponentials/logs as inverses, rational functions, sinusoid transformations).",
+  "notes": "Site URL slug is \"unit-1-expressions-equations-and-inequalities\" (old name) but the page title is \"Functions and their Inverses\". The unit overview page has no files. Day 2 has Part 1 and Part 2 (Canvas codes U1D2 Part 1/2) on one page; Day 9 is \"Part 1\" and Canvas lists a Part 2 (the two applications worksheets). Several keys are CamScanner handwritten scans, read visually. Day 6 has only blank notes (docx, examples are images) and homework; no key. Slides are old .ppt (not opened). No substitution or elimination lesson exists: Day 10 teaches graphing only. Linear Transformation WS (Mrs. Gebhart) and Piecewise Practice 2 (Karen McPherson) are outside worksheets linked by the teacher. Nearby u1 files named in a different unit file: \"Unit_1_Review_Packet_New_Key\" is indexed under exams, not u1. The \"Test Unit 1\" listed by the teacher has no downloadable file here other than u1testkey.pdf (labeled Test Key on the Day 11 page). Audit note: u1.systems-substitution and u1.systems-elimination were dropped from the skill list because no teacher lesson teaches them; they are supplemental gaps. Day 6 examples/answers are not verified from teacher sources; the Day 6 exampleTypes lean on the unit test key.",
+  "lessons": [
+    {
+      "id": "u1-d1-linear-review",
+      "order": 1,
+      "day": "Day 1",
+      "title": "Linear Review",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-1-linear-review",
+      "skills": [
+        "u1.linear-forms"
+      ],
+      "objectives": [
+        "Identify whether a table or equation represents a linear function (constant rate of change, degree 1).",
+        "Calculate slope from two points, a table or a graph, and find the y-intercept by plugging 0 into x.",
+        "Write a linear function in slope-intercept form from two points, a table, a graph or a word problem.",
+        "Convert between slope-intercept (y = mx + b) and standard form (Ax + By = C) and find both intercepts.",
+        "Find the intersection of two or three lines (by graphing or solving)."
+      ],
+      "topicsFromSource": [
+        "Definitions: slope as rate of change of dependent variable per 1 increase of independent variable; y-intercept as value when x = 0",
+        "Linear vs not linear from equations (degree) and tables (constant slope between every pair of rows)",
+        "Identify slope and y-intercept from equation and from table, then graph",
+        "Write y = mx + b from two points (find m, then solve for b), table, graph",
+        "Context problem: bracelets made vs time, evaluate B(35) and interpret in a sentence, solve B(t) = 100 for t",
+        "Homework: slope-intercept vs standard form names, intercepts, graphing standard form equations, converting forms, intersections of two and three lines"
+      ],
+      "teacherConventions": [
+        "Slope written m = (y2 - y1)/(x2 - x1)",
+        "y-intercept found by \"plug zero into x\"",
+        "Table check: compute change in y over change in x for every consecutive pair; uneven x-steps must still give the same ratio",
+        "Uses slope-intercept form y = mx + b and standard form Ax + By = C; standard form key sometimes keeps a negative leading A (e.g. -3x + 2y = -8) then also shows 3x - 2y = 8",
+        "Solves for b by substituting a point: y = 3x + b, 5 = 3(4) + b",
+        "Function notation B(t) used for contextual models; always write an interpretation sentence with units",
+        "Intercepts written as ordered pairs, e.g. (0, -4) and (8/3, 0)"
+      ],
+      "exampleTypes": [
+        "Classify h(x) = 3 - x/2 style equation vs x^2 - 4 as linear/not linear",
+        "Tables with uneven x steps (0,1,3,6,10,15) where output differences scale with input differences (linear) vs tables with constant output step but uneven input step (not linear)",
+        "Two points with slopes like 3, -1/2, -2/3 and intercepts within +-13",
+        "Word problem: start amount ~20s, rate 6 per 15 minutes -> slope 2/5, solve for t up to a few hundred",
+        "Graph / table to find slope and both intercepts (fractional x-intercepts like 8/3, 4/3, 3)",
+        "Convert x - 5y = 10 to slope-intercept; y = (1/3)x + 2 to standard form clearing fractions",
+        "Systems: intersection of two lines and three lines (triangle of intersection points, integer coordinates in [-3,3])"
+      ],
+      "vocabulary": [
+        {
+          "term": "slope",
+          "definition": "Rate of change of y for every 1-unit increase in x; rise over run."
+        },
+        {
+          "term": "y-intercept",
+          "definition": "The y value when x = 0, where the graph crosses the y-axis."
+        },
+        {
+          "term": "x-intercept",
+          "definition": "The x value when y = 0, where the graph crosses the x-axis."
+        },
+        {
+          "term": "linear function",
+          "definition": "A function with a constant rate of change; its graph is a straight line."
+        },
+        {
+          "term": "slope-intercept form",
+          "definition": "y = mx + b with slope m and y-intercept b."
+        },
+        {
+          "term": "standard form",
+          "definition": "Ax + By = C, usually with integer coefficients."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Slope",
+          "latex": "m=\\dfrac{y_2-y_1}{x_2-x_1}",
+          "conditions": "x1 != x2 (otherwise the line is vertical and slope is undefined)"
+        },
+        {
+          "name": "Slope-intercept form",
+          "latex": "y=mx+b",
+          "conditions": "non-vertical lines"
+        },
+        {
+          "name": "Standard form",
+          "latex": "Ax+By=C",
+          "conditions": "A and B not both 0"
+        }
+      ],
+      "misconceptions": [
+        "Calling a table linear because the y-values change by a constant amount while the x-values do not change by a constant amount",
+        "Reversing subtraction order in only the numerator or only the denominator of the slope formula",
+        "Forgetting to switch the sign of the slope when moving x to the other side while converting standard form to slope-intercept form (e.g. 3x - 2y = 9)",
+        "Reading the x-intercept as the y-intercept or reporting only a number instead of an ordered pair",
+        "Interpreting B(35)=36 without units or without saying what 35 and 36 mean"
+      ],
+      "honorsExtensions": [
+        "No separate Honors work listed for Day 1; same homework for both classes."
+      ],
+      "resources": [
+        {
+          "name": "U1D1 Linear Review.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1-Y4IPtONBiPWzGCSluYUD4bDmkul3fWW",
+          "inspected": false,
+          "reason": "old binary .ppt slide deck; only crude OLE text extraction available, not opened as slides"
+        },
+        {
+          "name": "Day 1-2 Linear and Quad Review Guided Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1-6Lq8o_Mi6g5xBeGQuiIYeojtqteudZz",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Linear and Quad Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1-XMY-W_LFYg9jaADLGF0LyghvDWeCMs2",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 1. Linear Review Homework 1.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1-BW4zsfHn9A7AKwGt7dOHl6ZGcOcSf69",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "u1d1keyhw.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3neERqTVZwV3FpcjRsN1VrM3V6akdPT3ZBRHVv",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d2-quadratic-review",
+      "order": 2,
+      "day": "Day 2",
+      "title": "Quadratic Review",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-2-quadratic-review",
+      "skills": [
+        "u1.quadratic-solve",
+        "u1.quadratic-features"
+      ],
+      "objectives": [
+        "Convert quadratics among standard, intercept (factored) and vertex form.",
+        "List x-intercepts, vertex, axis of symmetry, y-intercept, opening direction, max/min, domain and range from any form.",
+        "Write a quadratic from a graph or description using a point to find a.",
+        "Solve quadratics by factoring, completing the square, the quadratic formula and taking roots.",
+        "Use a quadratic model (rocket height) to find landing distance, maximum height and where the max occurs."
+      ],
+      "topicsFromSource": [
+        "Three forms: standard y = ax^2 + bx + c, intercept y = a(x - p)(x - q), vertex y = a(x - h)^2 + k",
+        "Complete the 3-form conversion chart (including a != 1 and fractional a)",
+        "Graph from vertex/intercept form with a feature table (x-intercepts, vertex, axis, y-intercept, opens, max/min, domain, range) using \"mirror points\"",
+        "Writing equations: intercept form from 2 intercepts + 1 point; vertex form from vertex + 1 point; from a graph",
+        "Four solving methods: factoring (with common factor), completing the square, quadratic formula, taking square roots",
+        "Rocket projectile h(d) = -5d^2 + 220d: landing point, max height, horizontal distance at max",
+        "Homework: conversions in all directions, graphing + feature table, writing from points; extra factoring practice (a = 1 and a > 1)"
+      ],
+      "teacherConventions": [
+        "Converting standard -> vertex by completing the square on the form y - c = a(x^2 + bx), adding the balancing term a(b/2)^2 to the left side",
+        "Intercept -> standard by FOIL/distributing, then a",
+        "Standard -> intercept by factoring (list factor pairs, e.g. 1.15, 3.5)",
+        "Vertex x-coordinate = midpoint of the intercepts",
+        "\"Mirror points\": plot a point and reflect it across the axis of symmetry",
+        "Domain/range in interval notation, e.g. (-inf, +inf) and (-inf, 1]",
+        "Solving by taking roots: isolate the squared term, then plus/minus square root",
+        "Quadratic formula boxed and circled in notes; simplifies radicals to lowest terms (-4 +- sqrt(6))/2",
+        "Answer of \"write an equation\" is left in the requested form only"
+      ],
+      "exampleTypes": [
+        "12 form conversions: a in {-2, 1, 2, 6, 1/3, 1/2}, integer roots in [-15, 15], vertices with fractional coordinates like (1/2, 49/2) and (7/4, -289/8)",
+        "Graph and feature table for y = -1/4(x+3)^2 + 1 and f(x) = -3x(x-2); homework also -2x(x+4) and x^2 + 3x - 4",
+        "Intercept form from x-intercepts and one other point (a like -9/7, 7/5)",
+        "Vertex form from vertex and y-intercept or second point (a like 1/2, -1/6)",
+        "Standard form from a graph with intercepts (-1,0),(3,0) and point (2,3)",
+        "Solve 7v^2 + 35v - 42 = 0 (factor out GCF), 0 = 2x^2 - 8x + 6 (complete square), 2x^2 + 8x = -5 (quad formula), -10 - 5n^2 = -330 (roots)",
+        "Projectile/rocket model with whole-number answers (44 ft, 2420 ft, 22 ft)"
+      ],
+      "vocabulary": [
+        {
+          "term": "vertex",
+          "definition": "The highest or lowest point of a parabola."
+        },
+        {
+          "term": "axis of symmetry",
+          "definition": "The vertical line through the vertex that splits the parabola into mirror halves."
+        },
+        {
+          "term": "standard form",
+          "definition": "y = ax^2 + bx + c."
+        },
+        {
+          "term": "intercept form",
+          "definition": "y = a(x - p)(x - q), showing the x-intercepts p and q."
+        },
+        {
+          "term": "vertex form",
+          "definition": "y = a(x - h)^2 + k, showing the vertex (h, k)."
+        },
+        {
+          "term": "completing the square",
+          "definition": "Rewriting x^2 + bx as (x + b/2)^2 minus (b/2)^2 to reach vertex form or solve."
+        },
+        {
+          "term": "quadratic formula",
+          "definition": "Formula giving the solutions of ax^2 + bx + c = 0."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Standard form",
+          "latex": "y=ax^2+bx+c",
+          "conditions": "a != 0"
+        },
+        {
+          "name": "Intercept form",
+          "latex": "y=a(x-p)(x-q)",
+          "conditions": "real x-intercepts p, q"
+        },
+        {
+          "name": "Vertex form",
+          "latex": "y=a(x-h)^2+k",
+          "conditions": "vertex (h,k)"
+        },
+        {
+          "name": "Quadratic formula",
+          "latex": "x=\\dfrac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+          "conditions": "ax^2+bx+c=0, a != 0"
+        },
+        {
+          "name": "Axis of symmetry",
+          "latex": "x=-\\dfrac{b}{2a}",
+          "conditions": "standard form"
+        }
+      ],
+      "misconceptions": [
+        "Writing (x + h) as the vertex x-coordinate: the vertex of a(x + 3)^2 + 1 is x = -3",
+        "Forgetting to multiply the added square term by a (and by 1/a bookkeeping) when completing the square with a != 1",
+        "Dropping the plus/minus when taking square roots",
+        "Using the y-intercept as the vertex",
+        "Skipping the GCF before factoring or applying the quadratic formula to an unsimplified equation",
+        "Giving range with the wrong inequality direction for a downward parabola"
+      ],
+      "honorsExtensions": [
+        "Honors homework assigns #1-9 plus Part 2 #10-13 (all of Part 2); regular Math 3 does #1-5, 7-9 and Part 2 #10-11.",
+        "Fractional vertex coordinates (completing the square with a = 2 giving -289/8)."
+      ],
+      "resources": [
+        {
+          "name": "U1D2 Quadratics Review.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1-ayEI5q6NNanZ6Yndphcv24PDUE6QXpi",
+          "inspected": false,
+          "reason": "old binary .ppt slide deck; only crude OLE text extraction available, not opened as slides"
+        },
+        {
+          "name": "Day 1-2 Linear and Quad Review Guided Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1-6Lq8o_Mi6g5xBeGQuiIYeojtqteudZz",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1-2 Linear and Quad Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1-XMY-W_LFYg9jaADLGF0LyghvDWeCMs2",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 2 Quadratic Homework 2.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=10B0byvI2lWCVrUYYab2eW832dA4HqEB4",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Factoring 1 (Day 2 Extraa Practice).pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=10cbrO1x8NRrIaBw8J5xqjgUh5-yNfYmY",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Factoring 2 (Day 2 Extra Practice).pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=10hhbADU9ce4iwzTfPJH76-f3BLJQGjty",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 2 Quadratic Homework 2 key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=109aQzsglA9rLvc7B43PKZVIMbw5FRowa",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 1 Day 2 Part 2 key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3ndHRwQnNMX0FsSHFXTmxDcG1zS2E0UWRRY2JB",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d3-functions-interval-notation",
+      "order": 3,
+      "day": "Day 3",
+      "title": "Functions and Interval Notation",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-3-functions-and-interval-notation",
+      "skills": [
+        "u1.function-notation",
+        "u1.function-test",
+        "u1.domain-range",
+        "u1.interval-notation"
+      ],
+      "objectives": [
+        "Decide whether a graph, table, set of ordered pairs or mapping diagram is a function.",
+        "Use the vertical line test and the \"each x has exactly one y\" test.",
+        "Read domain and range from a graph, including open/closed endpoints and breaks.",
+        "Write inequalities, set-builder notation and number-line graphs in interval notation, including unions."
+      ],
+      "topicsFromSource": [
+        "Definition of function: each x-value has one y-value; domain = x-values; range = y-values",
+        "Graph test: vertical line test (VLT)",
+        "Table / input-output diagram test: each x exactly one y",
+        "Function-or-not examples: ellipse, sideways parabola, square-root curve, tables with repeated x, ordered pairs, mapping with one input to two outputs",
+        "Interval notation review: x > 4 -> (4, inf); x <= -2 -> (-inf, -2]; number line with two rays -> union",
+        "Three-way table: set notation <-> interval notation <-> number line graph",
+        "Answer for each graph: function? domain and range in interval notation (lines, sine wave, trapezoid-like graph, horizontal line, sideways curves, open/closed endpoints, jump discontinuity, exponential with asymptote)",
+        "Homework: mapping diagrams, ordered pairs, point plots, vertical lines, and graphs with domain/range"
+      ],
+      "teacherConventions": [
+        "\"Yea or Nay\" framing for function or not",
+        "Explain reasoning by naming the repeated input (e.g. \"5 has two different y-values\")",
+        "Interval notation uses ( ) for open/infinite ends and [ ] for closed ends; infinity always with a parenthesis",
+        "Set notation written {x | -3 < x <= 8}",
+        "Union symbol joins disjoint intervals, e.g. (-inf,4] U (9,inf); the key's set-builder version of that row is written with \"and\" where \"or\" is correct (see discrepancies)",
+        "Open circle on graph = excluded endpoint = parenthesis",
+        "Range read from lowest to highest y reached; asymptote value excluded with a parenthesis"
+      ],
+      "exampleTypes": [
+        "6-8 graphs per page of yes/no with domain/range, endpoints in [-5, 5], some unbounded",
+        "Tables with 4 rows where x repeats or not",
+        "Mapping diagrams with 3-4 inputs",
+        "Ordered pair sets with repeated x or y",
+        "Point plots and vertical lines that fail VLT",
+        "Circle, sideways parabola, absolute-value-like, square-root pieces, two-piece domain graphs",
+        "Convert between set/interval/number-line for single intervals, unions and a single point"
+      ],
+      "vocabulary": [
+        {
+          "term": "function",
+          "definition": "A relationship where each input (x) has exactly one output (y)."
+        },
+        {
+          "term": "domain",
+          "definition": "The set of all x-values (inputs) of the function."
+        },
+        {
+          "term": "range",
+          "definition": "The set of all y-values (outputs) of the function."
+        },
+        {
+          "term": "vertical line test",
+          "definition": "If any vertical line hits the graph more than once, it is not a function."
+        },
+        {
+          "term": "interval notation",
+          "definition": "Writing a set of numbers as endpoints with parentheses (excluded) and brackets (included)."
+        },
+        {
+          "term": "set-builder notation",
+          "definition": "Writing a set as {x | condition on x}."
+        },
+        {
+          "term": "union",
+          "definition": "The combination of two sets, written with the symbol U."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Interval vs inequality",
+          "latex": "a<x\\le b\\ \\leftrightarrow\\ (a,b]",
+          "conditions": "parenthesis for < or >, bracket for <= or >="
+        },
+        {
+          "name": "Union of rays",
+          "latex": "(-\\infty,a]\\cup(b,\\infty)",
+          "conditions": "a < b"
+        }
+      ],
+      "misconceptions": [
+        "Thinking a repeated y-value breaks the function (only repeated x with different y does)",
+        "Believing a vertical line (x = c) is a function",
+        "Using a bracket with infinity",
+        "Writing the union of two intervals as one interval or forgetting the gap",
+        "Confusing open vs closed circle direction for domain/range",
+        "Writing a one-point set as [7] instead of {7}"
+      ],
+      "honorsExtensions": [
+        "Homework #1-10 is identical for Math 3 and Honors; honors page lists the same set."
+      ],
+      "resources": [
+        {
+          "name": "U1D3.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1cL1GxsH7C6enYnzQC2mn1bCt21mJE7qz",
+          "inspected": false,
+          "reason": "extracted text only 238 chars (mostly images); not read"
+        },
+        {
+          "name": "Day 3 Function or Not Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1-cEDQifdbGs9rfyKFJENH1hboawt2DLr",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 3 Function or Not Notes Key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1-b849hdV7hMmr2jpa2LMDjG3nguI5QDq",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Function or Not Homework 3.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1-lR46EjijemULxYNvnJZSR261rsTAX9k",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U1D3 homework key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1BXlphPOdh656_VpPQMBx10XFS6wfZYvZ",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d4-transformations",
+      "order": 4,
+      "day": "Day 4",
+      "title": "Transformations",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-4-transformations",
+      "skills": [
+        "u1.transformations"
+      ],
+      "objectives": [
+        "Name the parent function (linear, quadratic, square root, exponential) of an equation.",
+        "Describe translations, reflections and dilations from the equation and graph the result.",
+        "Write an equation from a verbal description or a graph.",
+        "Express transformations of f(x) as f(x)+k, f(x-h), a f(x), -f(x), f(-x) and compute the new rule."
+      ],
+      "topicsFromSource": [
+        "Parent functions: y = x, y = x^2, y = sqrt(x), y = b^x with graphs",
+        "Parent + transformation list for y = x + 4, y = -(x+3)^2 + 6, y = sqrt(x-2), y = 2x^2, y = sqrt(x+5) - 4, y = 3x",
+        "Write equation from description (linear with y-int and slope; sqrt left 7 down 3; quadratic vertical shrink 1/2 right 4 down 6)",
+        "Write equation from graph: flipped parabola, flipped sqrt, shifted sqrt, shifted parabola, exponential e^x - 7",
+        "Homework 4: parent + transformations, description/graph to equation, domain and range",
+        "Extra practice (Mrs. Gebhart worksheet, an outside source linked by the teacher): rule-in-terms-of-f(x) for translations/stretches/reflections, g(x) from f(x) for linear f, tables"
+      ],
+      "teacherConventions": [
+        "\"Transformations\" for translation list: reflect over x-axis, left 3, up 6",
+        "Says \"vertical dilation of 2/3\" (stretch/shrink/dilation used interchangeably) and \"horizontal stretch 2\" for (x/2)^2 in the homework key",
+        "Graphs parent function as dashed line and transformed function solid",
+        "Plots 3-5 key points of parent and moves them",
+        "Parent exponential written y = b^x; key uses e^x - 7 for graph writing",
+        "Extra practice uses g(x) = f(x - h) + k and \"compression\" for vertical shrink",
+        "Domain and range in interval notation for homework graphs"
+      ],
+      "exampleTypes": [
+        "Equation -> parent + list: sign inside parentheses -> horizontal shift opposite; outside -> vertical shift same sign",
+        "Linear function with y-int (0,-8) slope 3/4",
+        "Quadratic vertical shrink 1/2 / reflect over x-axis and up 3",
+        "Square-root left 6 up 8, reflect over y-axis (sqrt(-x)+2)",
+        "Graph -> equation for parabola vertex (-4,-6), sqrt starting (1,2) reflected, horizontal stretch of a parabola",
+        "Linear f(x)=3x-2: 2f(x)=6x-4, f(x)-7, f(x+2)=3x+4, -3f(x)=-9x+6",
+        "g(x) from \"translate 2 up and 2 right\": 4(x-2)-3+2 = 4x - 9"
+      ],
+      "vocabulary": [
+        {
+          "term": "parent function",
+          "definition": "The simplest form of a function family with no transformations."
+        },
+        {
+          "term": "translation",
+          "definition": "A slide of the graph horizontally or vertically."
+        },
+        {
+          "term": "reflection",
+          "definition": "A flip of the graph across the x-axis or y-axis."
+        },
+        {
+          "term": "vertical dilation (stretch/shrink)",
+          "definition": "Multiplying outputs by a: stretch if |a| > 1, shrink if 0 < |a| < 1."
+        },
+        {
+          "term": "horizontal stretch",
+          "definition": "Replacing x with x/c (c>1) widens the graph by a factor of c."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "General transformation",
+          "latex": "g(x)=a\\,f(b(x-h))+k",
+          "conditions": "h shifts right, k shifts up, a vertical dilation (negative = reflect over x-axis), b horizontal dilation by 1/b (negative = reflect over y-axis)"
+        },
+        {
+          "name": "Vertex form",
+          "latex": "y=a(x-h)^2+k",
+          "conditions": "quadratic parent"
+        },
+        {
+          "name": "Square root form",
+          "latex": "y=a\\sqrt{x-h}+k",
+          "conditions": "domain x >= h when a,b positive"
+        }
+      ],
+      "misconceptions": [
+        "Moving the graph right for f(x + 3)",
+        "Applying a horizontal shift to a vertical-looking description of y = x^2 + 4 (that is up 4)",
+        "Treating -f(x) and f(-x) as the same reflection",
+        "Reading 3x as a horizontal stretch instead of vertical stretch (for lines both are equivalent but the teacher uses vertical)",
+        "Forgetting to distribute the dilation factor when writing g(x) from f(x)"
+      ],
+      "honorsExtensions": [
+        "Honors and regular both do both sides of Homework 4; extra practice Part 2 is optional enrichment."
+      ],
+      "resources": [
+        {
+          "name": "Unit 1 Day 4 Transformations.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=10H5i_1PP8Bzs_b1RjILmqVKKIPrpvv9Y",
+          "inspected": false,
+          "reason": "old binary .ppt slide deck; only crude OLE text extraction available, not opened as slides"
+        },
+        {
+          "name": "Day 4 Transformations Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1-n2jjxaTcPERmK4Njl_gZK9OxMQ9w-VE",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 4 Transformations Notes Key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1-lxF6cjKiiEA0a_iU-Gv9-uzyRhUw0D_",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 4 Transformations Homework 4.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1-nD825BPhGAdE56-QrdXd7ToNB-1YJkr",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U1 D4 Transformations hw key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1Yq6sV7hqDpPkGvI-V5Nl80gYro7FQqrO",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Math 3 Unit 1 Day 4 Extra Practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1wrH360NR6zYqdCbtgTXWjtg50rC57LzB",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 1 Day 4 Extra Practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1M5g11SdWj3wAvjGDbhiuioua1kVOgljP",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "_Linear Transformation WS Ans.pdf",
+          "type": "practice-key",
+          "url": "https://drive.google.com/open?id=1Sk_Fmkx6dq7EQbQsB-qFeGswi5EckvBy",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d5-graphing-inverses",
+      "order": 5,
+      "day": "Day 5",
+      "title": "Graphing Inverse Functions",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-5-graphing-inverse-functions",
+      "skills": [
+        "u1.inverse-graph"
+      ],
+      "objectives": [
+        "Find an inverse of a table or set of ordered pairs by swapping coordinates.",
+        "Swap domain and range for the inverse.",
+        "Sketch the inverse by reflecting over y = x.",
+        "Use the horizontal line test to decide whether the inverse is a function (one-to-one)."
+      ],
+      "topicsFromSource": [
+        "Ordered pairs of f and inverse by interchanging coordinates; f^-1 notation",
+        "Complete the table for f^-1 from a table of f",
+        "\"What is the purpose of an inverse?\" and \"What happens to domain and range?\"",
+        "Horizontal line test: if the original passes HLT then the inverse exists and is a function (\"one-to-one\")",
+        "Point (a,b) on f <=> (b,a) on f^-1; graph of f^-1 is reflection in y = x",
+        "Sketch f(x) = 2x - 3 and its inverse",
+        "Sketch inverse of y = x^2 - 4, y = -x^3 (or similar), y = x + 4, y = 2x^2: domain, range, inverse, new domain, new range, is inverse a function",
+        "Homework key: x^2, sqrt(x), -x^2 + 1, 2x - 4 with domain/range of f and f^-1"
+      ],
+      "teacherConventions": [
+        "Set notation for finite sets of ordered pairs",
+        "\"New domain / new range\" labels for the inverse",
+        "Domain/range in interval notation for graphs",
+        "Reflect over dashed y = x; plots 4-5 points and swaps them",
+        "Blank \"Is the inverse a function?\" answered yes/no",
+        "Sketches only half branch (e.g. sqrt) when original restricted; parabola inverse shown as sideways parabola, not a function"
+      ],
+      "exampleTypes": [
+        "4-point ordered pair sets with coordinates in [-8, 10]",
+        "Table of 5 rows for f and complete inverse table",
+        "Linear f(x) = 2x - 3",
+        "Quadratics (y = x^2 - 4, 2x^2, -x^2+1) -> inverse not a function",
+        "Square root and linear with inverse a function",
+        "Homework: algebraic domain/range of y = x^2 - 2 and f(x) = x + 4 style, and graphs to sketch inverses"
+      ],
+      "vocabulary": [
+        {
+          "term": "inverse function",
+          "definition": "A function that undoes f by swapping inputs and outputs; written f^-1."
+        },
+        {
+          "term": "one-to-one",
+          "definition": "Each output comes from exactly one input; passes the horizontal line test."
+        },
+        {
+          "term": "horizontal line test",
+          "definition": "If every horizontal line hits the graph at most once, the function is one-to-one and has an inverse function."
+        },
+        {
+          "term": "reflection over y = x",
+          "definition": "The mirror image of a graph across the line y = x; gives the graph of the inverse."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Inverse points",
+          "latex": "(a,b)\\in f\\iff(b,a)\\in f^{-1}",
+          "conditions": "always for the inverse relation"
+        },
+        {
+          "name": "Domain/range swap",
+          "latex": "\\operatorname{dom}f^{-1}=\\operatorname{ran}f,\\ \\operatorname{ran}f^{-1}=\\operatorname{dom}f",
+          "conditions": "f one-to-one"
+        }
+      ],
+      "misconceptions": [
+        "Reading f^-1(x) as 1/f(x)",
+        "Forgetting to swap domain and range",
+        "Reflecting over the x- or y-axis instead of y = x",
+        "Saying the inverse of y = x^2 is y = sqrt(x) without noting the other branch",
+        "Thinking every function has an inverse function"
+      ],
+      "honorsExtensions": [
+        "Math 3 and Honors both do Day 5 homework #2-4 from the shared Day 5-6 homework sheet."
+      ],
+      "resources": [
+        {
+          "name": "U1 D5 Inverses Part 1 Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=17LLb8LGHSvh0XWcqOnxA7BW4qnoTsX2x",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U1D5 homework key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=10Xw4dXYfOUo4ZLF7KjagnNtXtLi-ggkX",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d6-inverses-algebraic",
+      "order": 6,
+      "day": "Day 6",
+      "title": "Finding Inverse Functions Algebraically",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-6-finding-inverse-functions-algebraically",
+      "skills": [
+        "u1.inverse-algebraic",
+        "u1.inverse-verify",
+        "u1.composition"
+      ],
+      "objectives": [
+        "Find an inverse by swapping x and y and solving for y.",
+        "Verify two functions are inverses by showing f(g(x)) = x and g(f(x)) = x.",
+        "State domain restrictions when the original is not one-to-one.",
+        "Find inverses of linear, rational, square-root, quadratic and cubic-root functions."
+      ],
+      "topicsFromSource": [
+        "Four steps: change f(x) to y; switch x and y; solve for y; change y to f^-1(x)",
+        "Find the inverse of several functions (examples are images in the notes)",
+        "Proving inverses: f(x) = 4x, show f(f^-1(x)) and f^-1(f(x)) both equal the identity x",
+        "Verify that f and g are inverse functions via composition (examples are images)",
+        "Homework (text read): original and inverse domain/range for given graphs, then inverses of five functions: a rational function, a linear function, a quadratic that needs completing the square, a square root with a stated domain restriction, and a squared binomial plus a constant"
+      ],
+      "teacherConventions": [
+        "\"Switch the x and y\" then solve for y",
+        "Composition checked both ways, each equal to identity function x",
+        "Notes key not provided for this lesson; examples and answers are in embedded images that were not available as text",
+        "Domain restriction written next to the function (e.g. \"where x >= -3\" after the rule)",
+        "Unit test key (not a Day 6 file) shows completing the square to invert a quadratic, ends with +- and labels the result \"not a function (does not exist)\" (see discrepancies)"
+      ],
+      "exampleTypes": [
+        "Notes (docx text only; the worked examples are images that were not readable, no key exists): find an inverse by the four-step procedure; show both compositions of f(x)=4x and its inverse equal x; verify a given pair of functions are inverses",
+        "Unit test key #6 (same skills, used as the only worked solutions available): linear with a fractional slope, a shifted square root (inverse needs x >= 8), a cube root with a coefficient, and a quadratic that needs completing the square and gives a +- result (not a function)",
+        "Homework types listed under topics (rational, linear, quadratic by completing the square, restricted square root, squared binomial)"
+      ],
+      "vocabulary": [
+        {
+          "term": "identity function",
+          "definition": "The function that returns its input: I(x) = x."
+        },
+        {
+          "term": "composition",
+          "definition": "Applying one function to the output of another: f(g(x))."
+        },
+        {
+          "term": "domain restriction",
+          "definition": "Limiting the inputs so the function becomes one-to-one and an inverse function exists."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Inverse test by composition",
+          "latex": "f(f^{-1}(x))=x\\ \\text{and}\\ f^{-1}(f(x))=x",
+          "conditions": "for all x in the appropriate domains"
+        },
+        {
+          "name": "Algebraic inverse procedure",
+          "latex": "y=f(x)\\to x=f(y)\\to y=f^{-1}(x)",
+          "conditions": "f one-to-one"
+        }
+      ],
+      "misconceptions": [
+        "Writing f^-1 = 1/f",
+        "Dividing only some terms when solving for y",
+        "Forgetting the +- when undoing a square, or not restricting the domain to make the inverse a function",
+        "Checking only one of the two compositions",
+        "Not restricting the domain of the inverse of a sqrt (range of f becomes domain of f^-1)"
+      ],
+      "honorsExtensions": [
+        "Honors homework is #1-3 (Math 3 is #2-3): includes part a, a rational-function inverse."
+      ],
+      "resources": [
+        {
+          "name": "U1 D6 Inverses Part 2 Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=10H7B_Jd_CF_CM1d1rZu017vYHo0t66UT",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 5-6 Inverses Homework 5.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1-vdrIaRNZvJx3wqhuENfh9rJifIw2dNQ",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u1-d7-abs-value-equations-graphs",
+      "order": 7,
+      "day": "Day 7",
+      "title": "Absolute Value Equations and Graphs",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-7-absolute-value-equations-and-graphs",
+      "skills": [
+        "u1.abs-graphs",
+        "u1.abs-equations"
+      ],
+      "objectives": [
+        "Graph f(x) = a|x - h| + k from vertex, direction and slope a.",
+        "Identify vertex, opening direction and narrower/wider/same compared to the parent.",
+        "Write an absolute value function from a graph or table and state domain and range.",
+        "Solve absolute value equations with two cases and check for extraneous solutions.",
+        "Interpret a context model B = -15|t - 5| + 120."
+      ],
+      "topicsFromSource": [
+        "Parent f(x) = |x| table x = -2..2 and graph",
+        "f(x) = a|x - h| + k: +h right, -h left, +k up, -k down; a>0 opens up (min), a<0 down (max); a is the slope",
+        "Vertex, opens, narrower/wider/same for -|x+1|, -|x|+5, (3/4)|p+3| - 6",
+        "Graph -|x+3| + 5 and 2|x+1| - 1",
+        "Write vertex and equation from two graphs",
+        "Equations: isolate absolute value; set equal to original and to negative; solve both; check",
+        "\"Can |x| = -3 happen?\" no",
+        "Seven solve-and-check equations: abs equal to a constant with a coefficient inside, constant added outside the abs, a coefficient outside the abs, abs equal to a variable expression (one candidate is extraneous), a fraction inside the abs, a constant minus an abs, and a coefficient outside plus an abs equal to a linear expression",
+        "Modeling: monthly boat sales modeled by a negative-a absolute value function; read the month and maximum from the vertex (key: May, 120)",
+        "Homework: stretch factors 5/2, 7, 4/3; reflected; write function and D/R from graph and table; extraneous-solution equations; no-solution"
+      ],
+      "teacherConventions": [
+        "Vertex form f(x) = a|x - h| + k with the note \"a is the slope\"",
+        "Wide = 0 < |a| < 1, narrow = |a| > 1 (notes write the condition loosely)",
+        "Solution steps: 1 isolate abs, 2 set one equal to original version, 3 set other equal to negative version, 4 solve, 5 check",
+        "Check with substitution; mark X for extraneous",
+        "Context: t = 1 is January; x-vertex = month of max, y-vertex = max value",
+        "Domain (-inf, inf) and range [k, inf) or (-inf, k] stated for graphs"
+      ],
+      "exampleTypes": [
+        "Equation to vertex, opens, comparison for a values -1, -3/4... 5/2, 7",
+        "Graph by plotting vertex then slope +- a",
+        "Write from graph with vertex like (2,3), (-1,2), (-3,-2), (0,-2) and slope +-1, +-2, +-4, -2",
+        "Equations with abs on one side and variable expression on the other (extraneous check)",
+        "Equations with coefficient on abs and constants, results integers or simple fractions (-13/2, 2/3, 4/3, -5/7)",
+        "No-solution when abs = negative",
+        "Table of values to abs function: f(-4)=9..f(1)=11 gives f = 2|x+2| + 5"
+      ],
+      "vocabulary": [
+        {
+          "term": "absolute value",
+          "definition": "The distance of a number from 0; always nonnegative."
+        },
+        {
+          "term": "vertex (abs. value)",
+          "definition": "The corner point (h, k) of the V-shaped graph."
+        },
+        {
+          "term": "extraneous solution",
+          "definition": "A value that arises from solving but does not satisfy the original equation."
+        },
+        {
+          "term": "dilation factor a",
+          "definition": "The slope of the branches; |a| > 1 narrower, |a| < 1 wider."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Absolute value function",
+          "latex": "f(x)=a|x-h|+k",
+          "conditions": "a != 0; vertex (h,k)"
+        },
+        {
+          "name": "Equation split",
+          "latex": "|A|=c\\Rightarrow A=c\\ \\text{or}\\ A=-c",
+          "conditions": "c >= 0; no solution if c < 0"
+        },
+        {
+          "name": "Equation with variable side",
+          "latex": "|A|=B\\Rightarrow A=B\\ \\text{or}\\ A=-B",
+          "conditions": "must check B >= 0 in the original"
+        }
+      ],
+      "misconceptions": [
+        "Not isolating the absolute value before splitting",
+        "Forgetting to flip the sign of the entire expression in the negative case",
+        "Not checking solutions when the right side has x (extraneous answers)",
+        "Moving the vertex the wrong direction for + inside",
+        "Assuming negative a means \"narrower\"",
+        "Thinking |x| = -3 has the solution x = 3 or -3"
+      ],
+      "honorsExtensions": [
+        "No separate honors assignments (homework #1-10 for both); #7-10 solving abs equations incl. variable on both sides is the hardest."
+      ],
+      "resources": [
+        {
+          "name": "Day 7 Abs Value Equations Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1J9lk6i6btVbX0vZXVMjgbBRtEPCcEXJX",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 7 Abs Value Equations Notes Key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=10UiaoULKoiGfOw2BUNo4pGCwWv_YpR6b",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 7 Abs Value Homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=10WbBiTC_SAnDWvEtj_dKSW12CthAo0YG",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U1D7homeworkkey.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3nUkVRemI4NFlpTHF5VXBiZkNKVzBEOEVLZndN",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d8-abs-value-inequalities",
+      "order": 8,
+      "day": "Day 8",
+      "title": "Absolute Value Inequalities",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-8-absolute-value-inequalities",
+      "skills": [
+        "u1.abs-inequalities"
+      ],
+      "objectives": [
+        "Solve absolute value inequalities by isolating, deciding the form (OR vs AND) and splitting.",
+        "Graph solutions on a number line.",
+        "Recognize no-solution and all-real-number cases.",
+        "Solve compound absolute inequalities like 5 < |x+1| < 7."
+      ],
+      "topicsFromSource": [
+        "Steps: isolate; determine if it can happen (if not, empty set); set up two inequalities (+ and -), solve; graph",
+        "\">= or >\" is \"GREATOR\" (OR; graphs go opposite directions); \"< or <=\" is \"LESS THAN-D\" (AND; overlap between the two values)",
+        "Examples |x-2| >= 5, |x+5| < 4",
+        "Equation vs inequality difference",
+        "Ten practice problems (key read): greater-than and less-than with integer endpoints; abs less than a negative number (empty); abs plus a constant giving an empty set; coefficient outside the abs with a negative sign giving all reals; compound \"number < abs <= number\" forms giving one interval or two",
+        "Homework (shared with Day 7 sheet): #11-14 solve equations/inequalities + number line, #15-20 classify solution types"
+      ],
+      "teacherConventions": [
+        "Mnemonic: GREATOR = \"or\" and LESS THAN-D = \"and\"",
+        "Flip inequality when dividing/multiplying by a negative, and for the negative-side inequality flip the sign: |A| > c -> A > c or A < -c",
+        "Graph colors/regions with open or closed circles",
+        "Answers: empty set symbol, R for all real numbers",
+        "Compound inequality written as two separate abs inequalities then combined on one number line",
+        "Homework requires labeling the entire number line"
+      ],
+      "exampleTypes": [
+        "Greater-than: x > 25 or x < 15 with integers",
+        "Less-than: -1 <= x <= 7",
+        "No solution: abs < negative",
+        "Always true: abs > negative or abs >= negative -> all real numbers",
+        "Coefficient outside abs requiring division by negative with sign flip",
+        "Compound 5 < |3x-1| <= 8 gives two intervals [-7/3,-4/3) U (2,3]",
+        "Classification of |x| = 4 (two solutions), |x| > 0 (OR), |x| <= 4 (AND), |x| = 0 (one solution), |x| < 0 (none), |x| >= 0 (all reals)"
+      ],
+      "vocabulary": [
+        {
+          "term": "compound inequality",
+          "definition": "Two inequalities joined by AND or OR."
+        },
+        {
+          "term": "conjunction (AND)",
+          "definition": "Solutions satisfy both inequalities; the graph is the overlap."
+        },
+        {
+          "term": "disjunction (OR)",
+          "definition": "Solutions satisfy at least one inequality; graph goes in opposite directions."
+        },
+        {
+          "term": "empty set",
+          "definition": "No numbers satisfy the statement; written with the symbol for empty set."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Less-than case",
+          "latex": "|A|<c\\iff -c<A<c",
+          "conditions": "c > 0; no solution if c <= 0"
+        },
+        {
+          "name": "Greater-than case",
+          "latex": "|A|>c\\iff A>c\\ \\text{or}\\ A<-c",
+          "conditions": "c >= 0; all reals if c < 0"
+        },
+        {
+          "name": "Greater-than-or-equal",
+          "latex": "|A|\\ge c\\iff A\\ge c\\ \\text{or}\\ A\\le -c",
+          "conditions": "c >= 0; all reals if c < 0 (for c = 0 it is also all reals)"
+        },
+        {
+          "name": "Less-than-or-equal case",
+          "latex": "|A|\\le c\\iff -c\\le A\\le c",
+          "conditions": "c >= 0; no solution if c < 0"
+        }
+      ],
+      "misconceptions": [
+        "Using AND for a greater-than inequality, giving an empty intersection",
+        "Not flipping the sign when dividing by a negative before splitting",
+        "Splitting before isolating the absolute value",
+        "Answering \"no solution\" when abs > negative (that is all reals)",
+        "Writing -c < A < c for a greater-than inequality",
+        "Using x > 5 or x < -11 as an interval (-11, 5) after union"
+      ],
+      "honorsExtensions": [
+        "Honors homework adds #14: -3|2x+3| + 10 > 1; regular is #12, 13, 17, 19, 20."
+      ],
+      "resources": [
+        {
+          "name": "Day 8 Abs Value Ineq. Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1OKSTVfpNf3o4h2uqZP_C-9RlI6FWCrHS",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 8 Abs Value Ineq. Notes Key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1TZkKO1VJt_cozon0pDpQYmqs4ARq_6_r",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 7 Abs Value Homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=10WbBiTC_SAnDWvEtj_dKSW12CthAo0YG",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U1D8homeworkkey.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3nMHZQX3RUVUtPWTN3RzlEY2ptaks2Xy05alNR",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d9-piecewise-functions",
+      "order": 9,
+      "day": "Day 9",
+      "title": "Piecewise Functions Part 1",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-9-piecewise-functions-part-1",
+      "skills": [
+        "u1.piecewise-eval",
+        "u1.piecewise-graph"
+      ],
+      "objectives": [
+        "Explain that a piecewise function is pieces of different functions cut and pasted together without overlapping domains.",
+        "Evaluate a piecewise function by choosing the piece whose domain contains the input.",
+        "Graph each piece on its own domain with correct open/closed endpoints.",
+        "State domain and range in interval notation, including gaps.",
+        "Model real situations (pay, shipping cost, hiking height) with piecewise functions."
+      ],
+      "topicsFromSource": [
+        "Definition of piecewise",
+        "Graph and state D/R: two-piece linear with a jump (x+3 and -2x+5 with a break at -2 inclusive/exclusive); line and line; three pieces with a gap (constant, line, parabola); abs-value middle piece; constant/line/quadratic combos; line + parabola",
+        "Evaluate piecewise functions including f(2), f(-2) at boundaries, undefined values (gap points)",
+        "Practice: graph + evaluate with \"a(x) = value\" lines (see discrepancies), step functions (3 constants), isolated point piece",
+        "Homework: evaluate three functions and graph four with D/R",
+        "Part 2 applications (Practice 2 and 3): Ironman triathlon distance vs time, shipping cost steps, time-and-a-half pay, hiking height, groomer price by weight, T-shirt cost tiers"
+      ],
+      "teacherConventions": [
+        "Graph each piece, then delete parts outside its domain (\"cut and paste\")",
+        "Closed circle for <= or >=, open circle for < or >",
+        "Evaluate: plug input into the piece whose domain includes it; mark undefined (empty set symbol or \"undefined\") when no piece applies",
+        "Domain and range written as unions in interval notation with a point written like [1] or [-2] (see discrepancies)",
+        "Table of values for quadratic pieces (x, f(x)) around vertex and endpoints",
+        "Practice sheet from Karen McPherson (UNC Math Leaders in Action) uses cut-and-glue, table method and continuity terms",
+        "Continuous = can draw without lifting pencil; discontinuous otherwise"
+      ],
+      "exampleTypes": [
+        "Two-piece linear: x+3 / -2x+5 range (-inf, 9) because the second piece covers beyond the first",
+        "Slope 2 / slope -3/4 with a break at x = 4, range (-inf, 8]",
+        "Three pieces with domain gaps (-5,-3) and x = 3: domain (-inf,-5] U [-3,3) U (3,inf)",
+        "Piece involving |x|, sqrt(-(x+1)) - 1 and (x-1)^2 + 2 on a middle interval",
+        "Evaluations at integers -7..8 including boundary and excluded values",
+        "Single-point piece b(x) = x + 4, x = 1",
+        "Application: overtime pay as a two-piece function (base rate up to 40 hours, time-and-a-half beyond)",
+        "Applications: step-function shipping costs, tiered per-item prices, hiking height at a steady pace"
+      ],
+      "vocabulary": [
+        {
+          "term": "piecewise function",
+          "definition": "A function defined by different rules on different parts of its domain."
+        },
+        {
+          "term": "continuous",
+          "definition": "A graph you can draw without lifting your pencil."
+        },
+        {
+          "term": "discontinuity (jump)",
+          "definition": "A break where the graph does not connect."
+        },
+        {
+          "term": "step function",
+          "definition": "A piecewise function made of constant pieces."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Piecewise definition",
+          "latex": "f(x)=\\begin{cases}f_1(x)&x\\in D_1\\\\ f_2(x)&x\\in D_2\\end{cases}",
+          "conditions": "domains D1, D2 must not overlap for f to be a function"
+        },
+        {
+          "name": "Overtime pay (illustrative form)",
+          "latex": "P(h)=\\begin{cases}rh&0\\le h\\le40\\\\ 40r+1.5r(h-40)&h>40\\end{cases}",
+          "conditions": "r = base hourly rate; time-and-a-half after 40 h"
+        }
+      ],
+      "misconceptions": [
+        "Using the wrong piece at a boundary (open vs closed)",
+        "Assuming domain is all real numbers even when there are gaps",
+        "Taking range from only one piece instead of combining all pieces",
+        "Forgetting that overlapping range values from different pieces still count once",
+        "Drawing every piece fully instead of limiting to its domain",
+        "Not recognizing pieces that cut and paste at the same x with different y"
+      ],
+      "honorsExtensions": [
+        "Homework #1-6 for both Math 3 and Honors; Part 2 applications are extra."
+      ],
+      "resources": [
+        {
+          "name": "Day 9 Piecewise Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1s9NtjbLHXasE6kbYw63TI7J4keZyxhk0",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 9 Piecewise Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=10dex1L493GqHtkys5cdRCRvdc-SbV3lZ",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 9 Piecewise Practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=10ftTgrZx2Eyf1lRAgBPl-2tS8D1LMjt4",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 9 Piecewise Practice Key.pdf",
+          "type": "practice-key",
+          "url": "https://drive.google.com/open?id=10ldqIoZCdz6MRtDcHpFxCwzhDwBJ30Kg",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 9 Piecewise Homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1bD8qMgj_O82-5_kHIsucZvbQhr1R__oU",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "u1d9homeworkkey.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3nQjhQdXNnN2REYnZOeEVqMldKT05mVWFvMk9B",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 9 Piecewise Practice 2.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1N0ps8sNfogiBKsku7AwzyI6p3iUE-q3W",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 9 Piecewise Practice 3.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=11tdwxt4RSDdKwy1kyfuLjpEQGt3xX7Mi",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u1-d10-systems-of-equations",
+      "order": 10,
+      "day": "Day 10",
+      "title": "Systems of Equations",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-10-systems-of-equations",
+      "skills": [
+        "u1.systems-graphing"
+      ],
+      "objectives": [
+        "Solve a system of two linear equations by graphing.",
+        "Rewrite equations in slope-intercept form to graph quickly.",
+        "Recognize parallel lines (no solution) and identify the intersection point.",
+        "Check a solution in both equations."
+      ],
+      "topicsFromSource": [
+        "Solve each system by graphing: both slope-intercept; both standard form converted to slope-intercept; parallel lines (no solution); fractional slopes",
+        "Homework (Kuta): 8 systems by graphing including mixed forms and fractions, one parallel pair"
+      ],
+      "teacherConventions": [
+        "Rewrite equation to slope-intercept to graph",
+        "Circle intersection point and write as ordered pair",
+        "No solution (empty set) when lines are parallel with the same slope and different y-intercept",
+        "Notes do not teach substitution or elimination; only graphing appears on the notes and homework",
+        "U1D10homework.pdf is a 4-page Kuta sheet: pages 1-2 are the blank 8-system worksheet and pages 3-4 are the answer pages, so the site label \"Homework and Key\" is one file"
+      ],
+      "exampleTypes": [
+        "Two slope-intercept lines with fractional slopes meeting at an integer point",
+        "Two standard-form equations that must be rewritten to slope-intercept first (including a coefficient of 6 on y)",
+        "Equations given in scrambled form (variables on both sides, a constant term moved around, or fractional coefficients) that need rearranging before graphing",
+        "Parallel lines (same slope, different intercept): no solution, written with the empty-set symbol",
+        "Solutions are lattice points, sometimes far from the origin (e.g. at x = 9 or 12)"
+      ],
+      "vocabulary": [
+        {
+          "term": "system of equations",
+          "definition": "Two or more equations with the same variables considered together."
+        },
+        {
+          "term": "solution of a system",
+          "definition": "An ordered pair that makes every equation true."
+        },
+        {
+          "term": "inconsistent system",
+          "definition": "Parallel lines with no intersection, so no solution."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Parallel lines",
+          "latex": "m_1=m_2,\\ b_1\\ne b_2\\Rightarrow\\text{no solution}",
+          "conditions": "two linear equations in slope-intercept form"
+        }
+      ],
+      "misconceptions": [
+        "Graphing standard form without converting and plotting wrong intercepts",
+        "Reading intersection coordinates from a poorly scaled graph",
+        "Forgetting to verify the solution algebraically",
+        "Stating \"none\" for coincident lines (infinitely many solutions)"
+      ],
+      "honorsExtensions": [
+        "No separate honors homework listed."
+      ],
+      "resources": [
+        {
+          "name": "Day 10 Systems of Equations Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=10sFhOMzhW0ujGYaZ9g4HiYuNjYcj-7x_",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 10 Systems of Equations Notes Key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=10pz5fXM82VlP7t8VB7Qj4jq3ft9T60rN",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "U1D10homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=111WXOSX_Gv3Syh4ctTaNvoeS_50vI2md",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u1-d11-review",
+      "order": 11,
+      "day": "Day 11",
+      "title": "Review Unit 1",
+      "kind": "review",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-1-expressions-equations-and-inequalities/day-11-review-unit-1",
+      "skills": [
+        "u1.linear-forms",
+        "u1.quadratic-features",
+        "u1.inverse-algebraic",
+        "u1.transformations",
+        "u1.abs-equations",
+        "u1.abs-inequalities",
+        "u1.piecewise-graph",
+        "u1.systems-graphing"
+      ],
+      "objectives": [
+        "Review all Unit 1 skills in one packet.",
+        "Pick which problems to complete (2/3, 3/4, 4/6, 3/4 options) and self-check with the test key.",
+        "Prepare for the Unit 1 Test."
+      ],
+      "topicsFromSource": [
+        "1 slope-intercept from point/slope and table",
+        "2 write quadratic: intercept, vertex and standard form from points/graph (complete 2/3)",
+        "3 convert to intercept form (2/3)",
+        "4 convert to vertex form (2/3)",
+        "5 quadratic features table",
+        "6 inverse of each equation and whether it is a function (3/4)",
+        "7 function or not with domain/range (table, points, graph)",
+        "8 parent function and transformations",
+        "9 write equations from description/graph (linear, quadratic dilation -3, abs, sqrt)",
+        "10 solve equations and inequalities with abs values (4/6)",
+        "11 systems by graphing",
+        "12 evaluate piecewise functions",
+        "13 graph piecewise functions and give domain/range (3/4)"
+      ],
+      "teacherConventions": [
+        "\"Complete 2/3\" style selections",
+        "Uses forms y = mx + b, a(x-p)(x-q), a(x-h)^2+k, ax^2+bx+c",
+        "Domain/range in interval notation and set notation for discrete data",
+        "Test key is student-sized scan with handwritten annotations"
+      ],
+      "exampleTypes": [
+        "Mixed review at the level of Days 1-10; inverse of linear, sqrt, cube-root and quadratic",
+        "Quadratic conversions with leading coefficients 1, -1, 4, 5",
+        "Abs equations: |2x-3| = 6x (extraneous), 4-|p-2| = -9, -9+6|-3b+1| = 33",
+        "Abs inequalities: |10a| - 10 >= 10, 2|m-6| >= -4 (all reals), 9|n+5| + 5 >= 32",
+        "Systems by graphing with fractional slopes (two systems)",
+        "Piecewise evaluate (2 functions) and graph (4 functions) with gaps"
+      ],
+      "vocabulary": [],
+      "formulas": [],
+      "misconceptions": [
+        "Skipping the domain restriction when asked whether an inverse is a function",
+        "Not checking extraneous solutions in abs equations",
+        "Combining ranges of pieces incorrectly"
+      ],
+      "honorsExtensions": [
+        "No separate honors packet listed."
+      ],
+      "resources": [
+        {
+          "name": "Unit 1 Review Packet.pdf",
+          "type": "review",
+          "url": "https://drive.google.com/open?id=10BeFX9cOBe03w3y6kgqCUSCjPFyV0ziW",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "u1testkey.pdf",
+          "type": "review-key",
+          "url": "https://drive.google.com/open?id=1TMGPd5goL-Sf5Q4ww5d3ROvH7WI2H_Bj",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "u1.linear-forms",
+      "name": "Linear forms and models",
+      "description": "Write and convert linear equations (slope-intercept, standard), find slope/intercepts and interpret linear models.",
+      "lessonIds": [
+        "u1-d1-linear-review",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "f.solve-linear",
+        "f.integer-signs",
+        "f.fractions"
+      ],
+      "related": [
+        "u1.systems-graphing",
+        "u3.exp-graphs"
+      ],
+      "keyFormulas": [
+        "y=mx+b",
+        "m=(y_2-y_1)/(x_2-x_1)",
+        "Ax+By=C"
+      ],
+      "commonErrors": [
+        "reversed subtraction in slope",
+        "sign error converting standard form"
+      ]
+    },
+    {
+      "id": "u1.quadratic-solve",
+      "name": "Solving quadratic equations",
+      "description": "Solve quadratics by factoring, completing the square, quadratic formula and taking roots.",
+      "lessonIds": [
+        "u1-d2-quadratic-review"
+      ],
+      "prerequisites": [
+        "f.factoring-basics",
+        "f.radicals",
+        "f.solve-linear"
+      ],
+      "related": [
+        "u2.find-all-zeros",
+        "u2.complex-solutions",
+        "u4.circle-complete-square"
+      ],
+      "keyFormulas": [
+        "x=(-b±sqrt(b^2-4ac))/(2a)"
+      ],
+      "commonErrors": [
+        "dropping ± when taking roots",
+        "forgetting GCF"
+      ]
+    },
+    {
+      "id": "u1.quadratic-features",
+      "name": "Quadratic forms and features",
+      "description": "Convert among standard/intercept/vertex forms and list vertex, axis, intercepts, domain and range.",
+      "lessonIds": [
+        "u1-d2-quadratic-review",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.quadratic-solve",
+        "f.distribute-combine",
+        "f.factoring-basics"
+      ],
+      "related": [
+        "u2.poly-graph",
+        "u1.transformations"
+      ],
+      "keyFormulas": [
+        "y=a(x-h)^2+k",
+        "y=a(x-p)(x-q)",
+        "x=-b/(2a)"
+      ],
+      "commonErrors": [
+        "wrong sign of h",
+        "forgetting to scale by a when completing the square"
+      ]
+    },
+    {
+      "id": "u1.function-notation",
+      "name": "Function notation",
+      "description": "Read, write and evaluate f(x) notation and interpret in context.",
+      "lessonIds": [
+        "u1-d1-linear-review",
+        "u1-d3-functions-interval-notation",
+        "u1-d9-piecewise-functions"
+      ],
+      "prerequisites": [
+        "f.integer-signs"
+      ],
+      "related": [
+        "u1.composition",
+        "u3.exp-applications"
+      ],
+      "keyFormulas": [
+        "f(x)"
+      ],
+      "commonErrors": [
+        "treating f(x) as f times x"
+      ]
+    },
+    {
+      "id": "u1.function-test",
+      "name": "Function tests",
+      "description": "Decide if a relation is a function using VLT, mappings, tables and ordered pairs.",
+      "lessonIds": [
+        "u1-d3-functions-interval-notation",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.function-notation"
+      ],
+      "related": [
+        "u1.inverse-graph"
+      ],
+      "keyFormulas": [
+        "Each x has exactly one y"
+      ],
+      "commonErrors": [
+        "saying a repeated y breaks a function"
+      ]
+    },
+    {
+      "id": "u1.domain-range",
+      "name": "Domain and range",
+      "description": "Find domain and range from graphs, equations and piecewise definitions.",
+      "lessonIds": [
+        "u1-d3-functions-interval-notation",
+        "u1-d4-transformations",
+        "u1-d9-piecewise-functions"
+      ],
+      "prerequisites": [
+        "u1.function-test",
+        "u1.interval-notation"
+      ],
+      "related": [
+        "u6.rational-domain",
+        "u3.exp-graphs"
+      ],
+      "keyFormulas": [
+        "dom f^-1 = ran f"
+      ],
+      "commonErrors": [
+        "ignoring open endpoints",
+        "combining ranges of pieces incorrectly"
+      ]
+    },
+    {
+      "id": "u1.interval-notation",
+      "name": "Interval and set notation",
+      "description": "Write inequalities and sets in interval, set-builder and number-line form.",
+      "lessonIds": [
+        "u1-d3-functions-interval-notation",
+        "u1-d8-abs-value-inequalities"
+      ],
+      "prerequisites": [
+        "f.integer-signs"
+      ],
+      "related": [
+        "u6.rational-domain"
+      ],
+      "keyFormulas": [
+        "(a,b],[a,b),(-inf,a]U(b,inf)"
+      ],
+      "commonErrors": [
+        "bracket with infinity",
+        "missing union gap"
+      ]
+    },
+    {
+      "id": "u1.transformations",
+      "name": "Function transformations",
+      "description": "Translate, reflect and dilate parent functions and write equations from descriptions or graphs.",
+      "lessonIds": [
+        "u1-d4-transformations",
+        "u1-d7-abs-value-equations-graphs",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.function-notation",
+        "f.integer-signs"
+      ],
+      "related": [
+        "u3.exp-graphs",
+        "u3.log-graphs",
+        "u7.sinusoid-features"
+      ],
+      "keyFormulas": [
+        "g(x)=a f(b(x-h))+k"
+      ],
+      "commonErrors": [
+        "moving the graph right for f(x+3)",
+        "confusing -f(x) with f(-x)"
+      ]
+    },
+    {
+      "id": "u1.inverse-graph",
+      "name": "Graphing inverses and one-to-one",
+      "description": "Use point swapping, reflection over y=x and the horizontal line test to graph inverses.",
+      "lessonIds": [
+        "u1-d5-graphing-inverses"
+      ],
+      "prerequisites": [
+        "u1.function-test",
+        "u1.domain-range"
+      ],
+      "related": [
+        "u3.exp-log-inverse"
+      ],
+      "keyFormulas": [
+        "(a,b)<->(b,a)"
+      ],
+      "commonErrors": [
+        "reflecting over an axis",
+        "claiming every inverse is a function"
+      ]
+    },
+    {
+      "id": "u1.inverse-algebraic",
+      "name": "Finding inverses algebraically",
+      "description": "Find f^-1(x) by swapping x and y and solving, including quadratic and radical functions.",
+      "lessonIds": [
+        "u1-d6-inverses-algebraic",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.inverse-graph",
+        "f.solve-linear",
+        "f.radicals"
+      ],
+      "related": [
+        "u3.exp-log-inverse",
+        "u3.solve-log"
+      ],
+      "keyFormulas": [
+        "y=f(x)->x=f(y)->y=f^-1(x)"
+      ],
+      "commonErrors": [
+        "f^-1 as 1/f",
+        "no domain restriction"
+      ]
+    },
+    {
+      "id": "u1.inverse-verify",
+      "name": "Verifying inverses by composition",
+      "description": "Show two functions are inverses by f(g(x))=g(f(x))=x.",
+      "lessonIds": [
+        "u1-d6-inverses-algebraic"
+      ],
+      "prerequisites": [
+        "u1.composition",
+        "u1.inverse-algebraic"
+      ],
+      "related": [
+        "u3.exp-log-inverse"
+      ],
+      "keyFormulas": [
+        "f(f^-1(x))=x"
+      ],
+      "commonErrors": [
+        "checking only one direction"
+      ]
+    },
+    {
+      "id": "u1.composition",
+      "name": "Function composition",
+      "description": "Compose functions by substituting one expression into another.",
+      "lessonIds": [
+        "u1-d6-inverses-algebraic"
+      ],
+      "prerequisites": [
+        "u1.function-notation",
+        "f.distribute-combine"
+      ],
+      "related": [
+        "u1.inverse-verify"
+      ],
+      "keyFormulas": [
+        "(f∘g)(x)=f(g(x))"
+      ],
+      "commonErrors": [
+        "mixing the order of composition"
+      ]
+    },
+    {
+      "id": "u1.abs-equations",
+      "name": "Absolute value equations",
+      "description": "Solve absolute value equations with two cases and check extraneous solutions.",
+      "lessonIds": [
+        "u1-d7-abs-value-equations-graphs",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "f.solve-linear",
+        "u1.interval-notation"
+      ],
+      "related": [
+        "u6.extraneous-rational"
+      ],
+      "keyFormulas": [
+        "|A|=c => A=c or A=-c"
+      ],
+      "commonErrors": [
+        "not isolating the absolute value",
+        "not checking extraneous solutions"
+      ]
+    },
+    {
+      "id": "u1.abs-graphs",
+      "name": "Absolute value graphs",
+      "description": "Graph and write a|x-h|+k, with vertex, opening and width.",
+      "lessonIds": [
+        "u1-d7-abs-value-equations-graphs",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.transformations"
+      ],
+      "related": [
+        "u1.piecewise-graph"
+      ],
+      "keyFormulas": [
+        "f(x)=a|x-h|+k"
+      ],
+      "commonErrors": [
+        "moving vertex the wrong way",
+        "negative a means narrower"
+      ]
+    },
+    {
+      "id": "u1.abs-inequalities",
+      "name": "Absolute value inequalities",
+      "description": "Solve absolute value inequalities as AND/OR compounds and graph.",
+      "lessonIds": [
+        "u1-d8-abs-value-inequalities",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.abs-equations",
+        "u1.interval-notation"
+      ],
+      "related": [
+        "u6.solve-rational"
+      ],
+      "keyFormulas": [
+        "|A|<c <=> -c<A<c"
+      ],
+      "commonErrors": [
+        "using AND for >",
+        "flip sign mistakes"
+      ]
+    },
+    {
+      "id": "u1.piecewise-eval",
+      "name": "Evaluating piecewise functions",
+      "description": "Choose the correct piece and evaluate; recognize undefined inputs.",
+      "lessonIds": [
+        "u1-d9-piecewise-functions",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.function-notation",
+        "u1.interval-notation"
+      ],
+      "related": [
+        "u6.holes-va"
+      ],
+      "keyFormulas": [
+        "f(x)=f_i(x) on D_i"
+      ],
+      "commonErrors": [
+        "using the wrong piece at boundaries"
+      ]
+    },
+    {
+      "id": "u1.piecewise-graph",
+      "name": "Graphing piecewise functions",
+      "description": "Graph each piece on its domain with open/closed endpoints and state domain and range.",
+      "lessonIds": [
+        "u1-d9-piecewise-functions",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.piecewise-eval",
+        "u1.transformations",
+        "u1.domain-range"
+      ],
+      "related": [
+        "u6.rational-graph"
+      ],
+      "keyFormulas": [],
+      "commonErrors": [
+        "not limiting pieces to domains",
+        "missing gaps in range"
+      ]
+    },
+    {
+      "id": "u1.systems-graphing",
+      "name": "Solving systems by graphing",
+      "description": "Solve a two-equation linear system by graphing and identify no-solution cases.",
+      "lessonIds": [
+        "u1-d10-systems-of-equations",
+        "u1-d11-review"
+      ],
+      "prerequisites": [
+        "u1.linear-forms"
+      ],
+      "related": [],
+      "keyFormulas": [
+        "m_1=m_2, b_1\\ne b_2 \\Rightarrow \\text{no solution}"
+      ],
+      "commonErrors": [
+        "graphing standard form without converting"
+      ]
+    }
+  ],
+  "skillChanges": [
+    {
+      "change": "added u1.systems-graphing",
+      "justification": "Teacher materials teach only solving linear systems by graphing (Day 10). The brief's u1.systems-substitution and u1.systems-elimination are not taught anywhere in Unit 1, so they are NOT included as skills here (a skill needs a teacher lesson); they appear in coverageGaps as supplemental material for the app to add. u1.systems-nonlinear is not taught and not used."
+    }
+  ],
+  "discrepancies": [
+    {
+      "location": "Day 1-2 Linear and Quad Notes key.pdf, p.1 (Q1d)",
+      "issue": "Explanation says \"the change in x doubles the change in g(x)\". The table has outputs changing by 2, 4, 6, 8, 10 while x changes by 1, 2, 3, 4, 5, so the change in g(x) is double the change in x.",
+      "correction": "The change in g(x) is twice the change in x (constant slope 2), so the function is linear.",
+      "severity": "error"
+    },
+    {
+      "location": "Day 3 Function or Not Notes Key.pdf, p.2 (table row {x|x=7}; Q4d)",
+      "issue": "A single-value set/range is written [7] and [-4]. Interval notation needs two endpoints; a single value is a set, not an interval.",
+      "correction": "Write {7} or [7, 7] and {-4}. Same notation appears in Day 9 keys: [-2], [1], [-4]U[3]U[5], [-3]U[3]U[7].",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 3 Function or Not Notes Key.pdf, p.2 (Q3 row 2)",
+      "issue": "Set notation shown as {x | x <= 4 and x > 9}, which is the empty set, while the interval and graph show (-inf,4] U (9, inf).",
+      "correction": "{x | x <= 4 or x > 9}.",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 7 Abs Value Equations Notes Key.pdf, p.1",
+      "issue": "Width rule written as \"-1 < a < 1 = wide; a < 1 or a > 1 = narrow\". As written a < 1 includes large negative values and a = 0 is included in wide.",
+      "correction": "Wider than |x| when 0 < |a| < 1; narrower when |a| > 1; a = 1 or -1 is the same width; a = 0 is not an absolute value function.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 8 Abs Value Ineq. Notes Key.pdf, p.1 (steps)",
+      "issue": "Step 2 says \"if it cannot happen then empty set\" but omits the case |expr| > (or >=) a negative number, which is always true (all real numbers). Problems 6 and 10 later give R, so it is covered only by example.",
+      "correction": "State both cases: |A| < negative (or <= negative) has no solution; |A| > (or >=) negative is all reals.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 8 Abs Value Ineq. Notes Key.pdf, p.1 (\"LESSTHAND\" box)",
+      "issue": "\"Less than inequalities graphs will overlap btw the 2 values; if not, then no solution\" is imprecise: the solution is the intersection of the two inequalities, and the case where the intersection is empty occurs when the absolute value is < a nonpositive number.",
+      "correction": "Say the solution is the intersection (AND); it is empty only when the right-hand side is negative (or zero for <).",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 9 Piecewise Practice Key.pdf, p.2 (#6)",
+      "issue": "Range given as (-inf,-2) U [2] U (4,inf). The third piece is x + 2 for x > 3, which takes values greater than 5. The same function in the Unit 1 test key (13a) correctly shows (5, inf).",
+      "correction": "Range = (-inf,-2) U {2} U (5, inf).",
+      "severity": "error"
+    },
+    {
+      "location": "Day 9 Piecewise Practice.pdf, p.1-2 (evaluation lines)",
+      "issue": "Prompts are written like \"a(x) = -3\", \"b(x) = -7\", but the key treats them as evaluate a(-3), b(-7). As written they would mean \"find x such that a(x) = -3\".",
+      "correction": "Write a(-3), a(0), a(6) etc. (inputs), or state \"x = -3\".",
+      "severity": "typo"
+    },
+    {
+      "location": "u1testkey.pdf, p.1 (#2c, standard form from graph with (-3,0), (1,0), (0,-2))",
+      "issue": "Key gives y = -(2/3)x^2 + (8/3)x - 2 (also written 0.666x^2 + 2.666x - 2 above it). The parabola opens upward, so a is positive, and the formula fails at x = -3 (gives -16).",
+      "correction": "y = (2/3)(x + 3)(x - 1) = (2/3)x^2 + (4/3)x - 2.",
+      "severity": "error"
+    },
+    {
+      "location": "u1testkey.pdf, p.2 (#6d, y = x^2 - 12x + 32)",
+      "issue": "Inverse y = +-sqrt(x+4) + 6 is labeled \"not a function (does not exist)\". The inverse relation exists; it just is not a function. Day 5 notes also say the inverse \"exists\" only if the original passes the horizontal line test.",
+      "correction": "Say \"the inverse is a relation but not a function\" (or restrict the domain, e.g. x >= 6, to get y = sqrt(x+4) + 6).",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "u1testkey.pdf, p.2 (#6b) and Day 5/6 notes",
+      "issue": "The inverse y = (x-8)^2 + 5 is only the inverse of sqrt(x-5)+8 when restricted to x >= 8; teacher lists the domain [8, inf) but the formula alone does not show the restriction.",
+      "correction": "Write f^-1(x) = (x-8)^2 + 5, x >= 8.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 5 notes (docx) / Day 5-6 homework",
+      "issue": "Notes define \"if the original function passes the horizontal line test then the inverse exists and is a function\" but the Day 5 homework key leaves \"Is the inverse a function?\" blank for y = x^2 and does not discuss restricting the domain to make it one-to-one.",
+      "correction": "State explicitly: x^2 fails HLT, so its inverse is not a function unless x is restricted (x >= 0 or x <= 0).",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Site unit page (Unit 1 index table)",
+      "issue": "Canvas code \"U2D4\" is listed for Day 4 Transformations and Day 3 is titled \"Functions and Set Notation\" while the page title is \"Functions and Interval Notation\".",
+      "correction": "Use U1D4 and \"Functions and Interval Notation\".",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 7 Abs Value Equations Notes Key.pdf, p.1 (\"a is the slope\")",
+      "issue": "The note says a is the slope of the absolute value function. The two branches have slopes a and -a, so a is the slope of the right-hand branch only (|a| is the steepness).",
+      "correction": "Say the branches have slopes +a and -a (the right branch has slope a).",
+      "severity": "missing-qualification"
+    }
+  ],
+  "unitTest": {
+    "reviewResources": [
+      "Unit 1 Review Packet.pdf",
+      "u1testkey.pdf"
+    ],
+    "topicsEmphasized": [
+      "slope-intercept from table/point-slope",
+      "writing quadratics in intercept, vertex and standard forms",
+      "converting quadratic forms",
+      "quadratic features table",
+      "inverse functions algebraically and whether the inverse is a function",
+      "function or not with domain/range",
+      "parent functions and transformations",
+      "writing equations from description/graph",
+      "absolute value equations and inequalities",
+      "systems by graphing",
+      "piecewise evaluate and graph with domain/range"
+    ],
+    "notes": "Packet has \"Complete N/M\" choices. Test key scan covers all 13 problems. Test itself is not provided. Review packet intersects with Honors: same packet."
+  },
+  "coverageGaps": [
+    "Function composition as its own topic (only appears as the f(f^-1(x)) = x check on Day 6; no composition of arbitrary functions, e.g. f(g(x)) with different functions or domain of composites)",
+    "Systems of equations by substitution and elimination (u1.systems-substitution, u1.systems-elimination; only graphing is taught) - supplemental in the app",
+    "Systems with infinitely many solutions (coincident lines) and nonlinear systems",
+    "Horizontal line test as a standalone lesson (mentioned within Day 5 inverse notes only)",
+    "Dilations in depth: horizontal dilations f(bx) and reflection over y-axis appear only briefly in homework/extra practice",
+    "Absolute value graphs as transformations of |x| with horizontal dilation (only a|x-h|+k)",
+    "Linear equation review beyond forms (inequalities, parallel/perpendicular lines) is not covered"
+  ]
+}

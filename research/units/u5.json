@@ -1,0 +1,1930 @@
+{
+  "unitId": "u5",
+  "number": 5,
+  "title": "Circles and Triangles",
+  "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles",
+  "summary": "Unit 5 starts with the four triangle centers (circumcenter, incenter, centroid, orthocenter), then spends three days on circle angle, arc and segment theorems, followed by arc length and sector area in degrees. It finishes with classifying quadrilaterals, parallelogram properties and proofs, and a density lesson, ending with a review day before Test 5. Strong command of angle/arc rules and algebra (linear and quadratic equations) carries through to Unit 7's unit circle and arc length in radians.",
+  "notes": "Unit 5 is titled 'Circles and Triangles' in site navigation (the unit overview page heading says 'Triangles, Circles and parallelograms'). Teacher's order for this unit is Day 1 Points of Concurrency, Day 2 Angles in Circles, Day 3 Angles and Arcs, Day 4 Segments in Circles, Day 5 Arc Length and Area of Sectors, Day 6 Classifying Quadrilaterals, Day 7 Properties of Parallelograms, Day 8 Parallelogram Proofs, Day 9 Density of Volume and Area, Day 10 Review; the Day 10 'Test 5' is the unit test. Naming mismatches a builder will meet: (1) handwritten keys and worksheets are headed 'Unit 6' (old numbering) for Days 2, 3, 4, 8; Day 7 key says 'Unit 5'; Day 1 notes key page is marked 'day 4'. (2) The unit overview page lists U5D7 'Quadrilaterals and their Properties', U5D8 'Parallelogram Area and Proofs', U5D9 'Review', which differ from the actual page titles (Day 9 is Density, Day 10 is Review). (3) Slides for Day 6 are named 'Day 5 Classifying Quadrilaterals Notes.ppt'. (4) The site sidebar on these pages also lists an unrelated 'Honors Precalculus' unit list (Unit 5 Right Triangle Trigonometry, etc.); ignore it. (5) On the Day 4 page the captions of the two key files are swapped ('Homework 3 Key.pdf' is captioned 'notes key', 'Notes key.pdf' is captioned 'extra notes', 'Homework 3 Hints.docx' is captioned 'homework key'); the file named 'Notes key' holds the worked lecture examples, 'Homework 3 Key' the homework solutions. (6) day7noteskey.pdf has extracted text labelled 'Unit 1 Day 2 Part 2 key' but the scan itself is the Day 7 parallelogram notes. Lesson videos (.mp4) were not downloaded or transcribed. Legacy .ppt decks were read only through crude string extraction (kind ole); several slides and all diagrams are unrecoverable, and Day 4/Day 9 .pptx slides are images (text extract is only slide numbers). Day 2 Practice.doc and Day 3 Practice.doc yielded no usable text. Most circle-lesson worked examples were read VISUALLY from handwritten keys (rendered to JPEG with a PDFKit script because pdftoppm is not installed). The Day 3 page mentions two lesson videos (not in the file index) and Day 3 homework is shared with Day 2 ('Day 2-3 Arc and Angle Homework 2'). All angle/arc problems use degrees; arc length and sector area in radians belong to Unit 7. Unit 4 covers circle equations and 3D solids; the Day 9 density lesson reuses volumes from Unit 4 but is not geometry of circles. The review packet (extra) goes beyond the lessons: triangle similarity/congruence proofs and CPCTC, which are NOT taught in a Unit 5 lesson, so the app should treat them as prerequisite review (skill u5.triangle-congruence-proofs). The student's 'NC Math 3 Honors Study Guide' attachment was not available and was not read.",
+  "lessons": [
+    {
+      "id": "u5-d1-points-of-concurrency",
+      "order": 1,
+      "day": "Day 1",
+      "title": "Points of Concurrency",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-1-points-of-concurrency",
+      "skills": [
+        "u5.concurrency-identify",
+        "u5.concurrency-properties"
+      ],
+      "objectives": [
+        "Name the four points of concurrency in a triangle (circumcenter, incenter, centroid, orthocenter) and the lines that create each.",
+        "Describe each point's special feature (equidistant from vertices, equidistant from sides, 2:1 split of medians, none) and where it lies in acute, right and obtuse triangles.",
+        "Use the centroid 2:1 ratio to find missing median segment lengths, often by setting up a linear equation.",
+        "Use the circumcenter's equal distance to vertices and the incenter's equal distance to sides to find lengths and angles.",
+        "Explain real-world purposes (balance point, equal-distance location, largest inscribed circle)."
+      ],
+      "topicsFromSource": [
+        "Concurrent lines (3+ lines meeting at one point) and point of concurrency",
+        "Circumcenter: perpendicular bisectors; equidistant from the 3 vertices; inside for acute, ON for right, outside for obtuse; purpose: the point in the middle of all 3 vertices",
+        "Incenter: angle bisectors; equidistant from the 3 sides; always inside; purpose: maximizes the circle that fits inside the triangle",
+        "Centroid: medians (vertex to midpoint of opposite side); average position of the 3 points; always inside; divides each median 2:1; balance point / center of gravity",
+        "Centroid examples with labeled pieces (x and 2x on each median), solving x + 2x = given length",
+        "Orthocenter: altitudes (through a vertex, making a right angle with the opposite side); no equidistance property; inside for acute, ON (right-angle vertex) for right, outside for obtuse",
+        "Altitude may be a side of the triangle or lie outside it (slides)",
+        "Homework and practice: identify the concurrency type from marked diagrams, word problems, centroid lengths, coordinate-grid circumcenter/orthocenter, constructions"
+      ],
+      "teacherConventions": [
+        "Notes are a 4-row table per center: Definition (special feature) / How is it created / Location (acute, right, obtuse) / Purpose.",
+        "Writes 'In-Center' hyphenated; says 'concurrent point' and 'concurrent lines'.",
+        "Centroid pieces labeled x (short piece, toward the midpoint) and 2x (long piece, toward the vertex), equation x+2x = whole median.",
+        "Orthocenter 'Definition' row is written as 'None' because it has no equidistance property.",
+        "Different colors for perpendicular bisectors vs angle bisectors; tick marks for congruent segments and square corners for right angles."
+      ],
+      "exampleTypes": [
+        "Identify the point of concurrency and the line type from a marked diagram (4 diagrams per set)",
+        "Centroid with given segment lengths (values 8-18): find DB, EA, CG, GE, GD etc. using the 2:1 ratio",
+        "Centroid with algebra: pieces x and 2x, solve 3x = 12 then label every piece",
+        "Circumcenter: equal-distance segments from tick marks; solve expressions like 2x-15 equal to another length",
+        "Incenter: equal distances to sides and angle halving (e.g. an angle written 6x-4 with half 2x+10)",
+        "Word problems: equal walking distance to three playground pieces (circumcenter); center of gravity of a triangular aircraft (centroid)",
+        "Coordinate grid: give coordinates of circumcenter and orthocenter of a triangle with small integer vertices (|coordinates| <= 6)",
+        "Chart: inside / on / outside for each center in acute, right, obtuse triangles"
+      ],
+      "vocabulary": [
+        {
+          "term": "Point of concurrency",
+          "definition": "The single point where three or more lines intersect."
+        },
+        {
+          "term": "Concurrent lines",
+          "definition": "Three or more lines that pass through the same point."
+        },
+        {
+          "term": "Perpendicular bisector",
+          "definition": "A line perpendicular to a segment at its midpoint; every point on it is equidistant from the segment's endpoints."
+        },
+        {
+          "term": "Angle bisector",
+          "definition": "A ray that splits an angle into two equal angles; every point on it is equidistant from the angle's sides."
+        },
+        {
+          "term": "Median",
+          "definition": "Segment from a vertex to the midpoint of the opposite side."
+        },
+        {
+          "term": "Altitude",
+          "definition": "Perpendicular segment from a vertex to the line containing the opposite side."
+        },
+        {
+          "term": "Circumcenter",
+          "definition": "Intersection of the three perpendicular bisectors; center of the circle through all three vertices."
+        },
+        {
+          "term": "Incenter",
+          "definition": "Intersection of the three angle bisectors; center of the circle tangent to all three sides."
+        },
+        {
+          "term": "Centroid",
+          "definition": "Intersection of the three medians; the balance point."
+        },
+        {
+          "term": "Orthocenter",
+          "definition": "Intersection of the three altitude lines."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Centroid 2:1 ratio",
+          "latex": "AG = \\tfrac{2}{3}\\,AD,\\qquad GD = \\tfrac{1}{3}\\,AD,\\qquad AG = 2\\,GD",
+          "conditions": "G is the centroid and AD is a median from vertex A to the midpoint D of the opposite side"
+        },
+        {
+          "name": "Circumcenter equal distances",
+          "latex": "OA = OB = OC",
+          "conditions": "O is the circumcenter; the common value is the circumradius"
+        },
+        {
+          "name": "Incenter equal distances",
+          "latex": "d(I,\\overline{AB}) = d(I,\\overline{BC}) = d(I,\\overline{CA}) = r",
+          "conditions": "distances measured perpendicular to each side; r is the inradius"
+        },
+        {
+          "name": "Centroid coordinates (supplemental, not written by teacher)",
+          "latex": "G=\\left(\\tfrac{x_1+x_2+x_3}{3},\\ \\tfrac{y_1+y_2+y_3}{3}\\right)",
+          "conditions": "follows from 'average position of the 3 points'"
+        }
+      ],
+      "misconceptions": [
+        "Mixing up which center goes with which line type.",
+        "Believing the circumcenter is always inside; it is outside for obtuse and on the midpoint of the hypotenuse for right triangles.",
+        "Applying 2:1 from the wrong end: the longer piece is next to the vertex.",
+        "Drawing every altitude inside the triangle; for obtuse triangles it must be drawn to the extended side.",
+        "Confusing median, altitude and perpendicular bisector (only the perpendicular bisector must hit the midpoint AND be perpendicular, but it need not pass through a vertex).",
+        "Assigning an equidistance property to the centroid or orthocenter."
+      ],
+      "honorsExtensions": [
+        "Coordinate-grid circumcenter/orthocenter (Day 1 HW2, from a Pearson Geometry 5-3 sheet) requires writing and intersecting two perpendicular bisector or altitude equations."
+      ],
+      "resources": [
+        {
+          "name": "Day 1 Points of Concurrency Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1mAp97DahNUWB7X43KRFDVjBt1u1twEVI",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 Points of Concurrency.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1f-1p6fSymhu_BXgIpLwVWSCrXnQV-sVX",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 Points of Concurrency Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1ltwAlxyafgLq3en_VrraIui6Zt5eYyLu",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 1 Points of Concurrency Homework.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1Ow4U1Uk-sFK3kMbqkQWyrPiTu3fF7-nc",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 HW2.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1CWEuT7ucLYCLhoGKetIu-I-0yJue-U-y",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 Practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1tYKdJagle2lWshzK5MMDv2kdcCJrF1H2",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 Practice2.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1FKXNBGXL1rJOitCDzSReEhUx8hoS3biC",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 1 Practice3.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1ZtR_KcU8kxkvLNoUdCeIOnVfMO8euI5E",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u5-d2-angles-in-circles",
+      "order": 2,
+      "day": "Day 2",
+      "title": "Angles in Circles",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-2-angles-in-circles",
+      "skills": [
+        "u5.central-inscribed-angles",
+        "u5.arcs-chords",
+        "u5.angles-in-circles",
+        "u5.tangent-properties"
+      ],
+      "objectives": [
+        "Define chord, tangent, secant, minor arc, major arc, semicircle, central angle, inscribed angle and circumscribed (tangent-tangent) angle.",
+        "Find an arc from a central angle (equal) and from an inscribed angle (double).",
+        "Find a circumscribed angle using one half of (major arc minus minor arc).",
+        "Combine central and inscribed angle facts in two-step problems with a marked center.",
+        "Solve for variables when arcs and angles are written as algebraic expressions."
+      ],
+      "topicsFromSource": [
+        "Chord = segment connecting 2 points on a circle (diameter is a chord); tangent touches once; secant passes through",
+        "Inscribed angle: vertex ON the circle, formed by two chords; measure = 1/2 intercepted arc",
+        "Minor vs major arc (notes key page 1 writes the inequalities backwards, see discrepancies); semicircle = 180",
+        "Circumscribed angle: formed by two tangent lines; measure = 1/2 (major arc - minor arc)",
+        "Central angle: vertex at the center, formed by two radii; measure = intercepted arc",
+        "Naming: angle names like angle ABC, DOG, HIJ vs arc names like KL, LMO, LNO, QRP (three letters for a major arc)",
+        "Eight worked examples: inscribed, circumscribed, central, inscribed+central combo, two inscribed angles sharing an unknown arc y, two inscribed angles on same arc, tangent-tangent with center",
+        "Slides add: inscribed angles with the same intercepted arc are equal (ppt)"
+      ],
+      "teacherConventions": [
+        "Writes m angle (inscribed) = (1/2) m arc, m angle (circumscribed) = (1/2)(m major arc - m minor arc), m angle (central) = m arc, always with the word-form formula first, then substituting numbers.",
+        "Color codes the minor arc (green) and major arc (blue) on diagrams.",
+        "Boxes final answers with degree symbols; when only a minor arc is given, computes the major arc as 360 minus it before using the circumscribed formula.",
+        "Uses 'Note: D = center' labels to signal a central angle is present.",
+        "Notes pages are headed 'Unit 6 - Angles in Circles' (old unit numbering).",
+        "Uses the non-standard term 'circumscribed angle' for the angle formed by two tangent lines (most texts say tangent-tangent angle)."
+      ],
+      "exampleTypes": [
+        "Inscribed angle from arc (arc 146, answer 73)",
+        "Circumscribed angle from minor arc (100 gives major 260, angle 80)",
+        "Central angle equals arc (53)",
+        "Center D with inscribed angle 75 giving arc 150 and central angle 150",
+        "Central angle 86 giving arc 86, inscribed angle 43",
+        "Two chords with an unknown arc y: inscribed angle 50 = 1/2(40 + y)",
+        "Same-arc inscribed angles (120 arc gives two 60 angles)",
+        "Circumscribed angle with a central angle 30 given (major arc 330, angle 150)",
+        "Homework: find arcs/angles including tangent-secant, chord-chord, and algebraic arcs (expressions like 360 - x and x); angle values 34-208"
+      ],
+      "vocabulary": [
+        {
+          "term": "Chord",
+          "definition": "A segment whose endpoints are both on the circle."
+        },
+        {
+          "term": "Secant",
+          "definition": "A line that passes through a circle at two points."
+        },
+        {
+          "term": "Tangent",
+          "definition": "A line that touches the circle at exactly one point (the point of tangency)."
+        },
+        {
+          "term": "Minor arc",
+          "definition": "The shorter arc between two points; measures less than 180 degrees."
+        },
+        {
+          "term": "Major arc",
+          "definition": "The longer arc between two points; measures more than 180 degrees; named with three letters."
+        },
+        {
+          "term": "Semicircle",
+          "definition": "An arc of exactly 180 degrees (cut off by a diameter)."
+        },
+        {
+          "term": "Central angle",
+          "definition": "Angle with its vertex at the center, formed by two radii."
+        },
+        {
+          "term": "Inscribed angle",
+          "definition": "Angle with its vertex on the circle, formed by two chords."
+        },
+        {
+          "term": "Circumscribed angle",
+          "definition": "Angle outside the circle formed by two tangent lines."
+        },
+        {
+          "term": "Intercepted arc",
+          "definition": "The arc that lies in the interior of the angle and whose endpoints are on the angle's sides."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Central angle",
+          "latex": "m\\angle(\\text{central}) = m\\widehat{\\text{arc}}",
+          "conditions": "vertex at the center"
+        },
+        {
+          "name": "Inscribed angle",
+          "latex": "m\\angle(\\text{inscribed}) = \\tfrac{1}{2}\\,m\\widehat{\\text{arc}}",
+          "conditions": "vertex on the circle; arc is the intercepted arc"
+        },
+        {
+          "name": "Circumscribed (tangent-tangent) angle",
+          "latex": "m\\angle = \\tfrac{1}{2}\\left(m\\widehat{\\text{major}} - m\\widehat{\\text{minor}}\\right)",
+          "conditions": "two tangents meeting outside the circle"
+        },
+        {
+          "name": "Major arc",
+          "latex": "m\\widehat{\\text{major}} = 360^\\circ - m\\widehat{\\text{minor}}",
+          "conditions": "arcs sharing the same endpoints"
+        },
+        {
+          "name": "Semicircle / inscribed in a semicircle",
+          "latex": "m\\widehat{\\text{semicircle}}=180^\\circ,\\quad \\text{inscribed angle on a diameter}=90^\\circ",
+          "conditions": "follows from the inscribed angle formula"
+        }
+      ],
+      "misconceptions": [
+        "Writing the inscribed angle equal to the arc instead of half the arc (or doubling a central angle).",
+        "Using the minor arc twice (or adding the arcs) in the circumscribed formula instead of major minus minor.",
+        "Believing 'minor arc is the one larger than 180' because of the notes-key inequality typo.",
+        "Using the wrong arc: the intercepted arc is the one inside the angle, not the arc on the far side.",
+        "Forgetting 360 minus when the diagram gives the minor arc but the formula needs the major arc.",
+        "Not noticing a marked center, so missing the central angle = arc shortcut."
+      ],
+      "honorsExtensions": [
+        "Combined problems that chain inscribed and central angle facts, and algebraic arcs where the unknown appears in two arcs."
+      ],
+      "resources": [
+        {
+          "name": "U5D2 Incribed Angles.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=1yE-bT3g3hS450Jhxr7qNsgdZhuITJxfH",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 2 Angles in Circles Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1nCZ9hMG0qITirCbELPTVzWkKVT5qysLc",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 2 Chords and Arcs.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1jiXCtuIEEEew1KIlnanqxL_I-aBDZ-9v",
+          "inspected": true,
+          "method": "text",
+          "note": "legacy .ppt crude text extraction (kind ole); diagrams and many slides not recoverable"
+        },
+        {
+          "name": "Day 2 Angles in Circles Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1FTTLNM4kcJeCTbUSIWi87E_2KmgTJf18",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 2-3 Arc and Angle Homework 2.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1jF0mXaAcrRqjXR1cYSqVLvLRcUCWC4cl",
+          "inspected": true,
+          "method": "text",
+          "note": "diagram-only; problems read through the visually inspected key"
+        },
+        {
+          "name": "Day 2-3 Angles and Arcs Homework 2 Key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1sz9qpZ9VlhdDHiyD65Q8_tyIaQT2GAQj",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 2 Practice.doc",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1OEHub9oMWKCgi1YmwPQ2B97V6-0C2y5W",
+          "inspected": false,
+          "reason": "legacy .doc; extracted text is only a title line (63 chars), problem content not recoverable"
+        }
+      ]
+    },
+    {
+      "id": "u5-d3-angles-and-arcs",
+      "order": 3,
+      "day": "Day 3",
+      "title": "Angles and Arcs (Angles of the 'Power Theorem')",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-3-angles-and-arcs",
+      "skills": [
+        "u5.angles-in-circles",
+        "u5.arcs-chords",
+        "u5.central-inscribed-angles",
+        "u5.tangent-properties"
+      ],
+      "objectives": [
+        "Find the angle formed by two chords intersecting inside a circle using one half the SUM of the intercepted arcs.",
+        "Find the angle formed by a tangent and a secant, two secants, or two tangents outside the circle using one half the DIFFERENCE (major minus minor).",
+        "Find the angle formed by a tangent and a chord at the point of tangency (1/2 of the intercepted arc).",
+        "Choose the correct theorem from the diagram and combine it with inscribed or central angle facts.",
+        "Solve for x when arcs or angles are linear expressions."
+      ],
+      "topicsFromSource": [
+        "Chord-chord theorem: vertex inside the circle, angle = 1/2 (arc + arc) where the two arcs are the arc inside the angle and the arc inside its vertical angle",
+        "Tangent-secant theorem and secant-secant theorem: vertex outside, angle = 1/2 (far arc - near arc), the teacher's 'major - minor' wording",
+        "Two tangents (circumscribed): also 1/2 (major - minor)",
+        "Tangent-chord angle = 1/2 intercepted arc (treated as an inscribed angle) and its supplementary arc via 360 - arc",
+        "Nine worked examples; several are two-step (find an arc first with an inscribed angle, then use the outside-angle formula)",
+        "Examples with parallel chords (parallel lines cut off equal arcs) and algebraic arcs such as (3x+3) and (10x-14); (4x-5) and 50 giving x = 27.5",
+        "Slides: inscribed polygon vs circumscribed polygon (inscribed = vertices on circle)"
+      ],
+      "teacherConventions": [
+        "Labels the three outside/inside cases as chord-chord, tangent-secant and secant-secant 'theorems' under the heading 'Angles of Power Theorem' (the same heading family later used for segment lengths).",
+        "Always names the case (e.g., '2 chords /', '2 secant /', 'tangent-secant thm /') then writes the formula with color-coded arcs (major in blue, minor in green).",
+        "For tangent-chord problems writes 'inscribed angle: m angle = 1/2 arc' and then 360 - arc to get the other arc.",
+        "Isolates the unknown arc first (e.g., 70 = 160 - n gives n = 90) before computing the asked angle.",
+        "Notes headed 'Unit 6 - Angles of Power Thm' (old numbering)."
+      ],
+      "exampleTypes": [
+        "Tangent-secant: given arcs 141 and 61, angle 40",
+        "Parallel chords and tangent-secant: arcs 180 and 70, angle 55",
+        "Tangent + inscribed angle 58: arc GB = 116, then circumscribed angle from 244 and 116 giving 64",
+        "Tangent-secant with angle 35 and arcs 160 and n: solve n = 90, then inscribed angle 45",
+        "Two chords: arcs 65 and 75 give 70",
+        "Two secants: arcs 150 and 70 give 40",
+        "Tangent-chord with an inscribed angle 50: arc 100, reflex arc 260",
+        "Two chords with expressions (3x+3) and (10x-14), angle 53: solve x = 9",
+        "Tangent-secant with (4x-5) and 50 giving x = 27.5",
+        "Homework values: unknown angles/arcs in 34-306 range, including a 'reflex' arc 306 (360 minus sum of other arcs)"
+      ],
+      "vocabulary": [
+        {
+          "term": "Intercepted arc",
+          "definition": "Arc between the two sides of the angle, inside the angle."
+        },
+        {
+          "term": "Vertical-angle arcs (chord-chord)",
+          "definition": "The two arcs cut off by the angle and its vertical angle; their sum is halved."
+        },
+        {
+          "term": "Inscribed polygon",
+          "definition": "A polygon whose vertices all lie on the circle."
+        },
+        {
+          "term": "Circumscribed polygon",
+          "definition": "A polygon whose sides are all tangent to the circle (the circle sits inside it)."
+        },
+        {
+          "term": "Tangent-chord angle",
+          "definition": "Angle formed by a tangent and a chord at the point of tangency; equals half the intercepted arc."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Two chords (angle inside the circle)",
+          "latex": "m\\angle = \\tfrac{1}{2}\\left(m\\widehat{AB} + m\\widehat{CD}\\right)",
+          "conditions": "chords intersect inside the circle; AB and CD are the arcs intercepted by the angle and its vertical angle"
+        },
+        {
+          "name": "Two secants / tangent-secant / two tangents (angle outside)",
+          "latex": "m\\angle = \\tfrac{1}{2}\\left(m\\widehat{\\text{far}} - m\\widehat{\\text{near}}\\right)",
+          "conditions": "vertex outside the circle; far and near are the two arcs intercepted by the angle's sides. For two tangents the far arc is the major arc and the near arc is the minor arc; for secants the far arc need not exceed 180 degrees"
+        },
+        {
+          "name": "Tangent-chord angle",
+          "latex": "m\\angle = \\tfrac{1}{2}\\,m\\widehat{\\text{intercepted}}",
+          "conditions": "vertex at the point of tangency"
+        }
+      ],
+      "misconceptions": [
+        "Subtracting for the inside (chord-chord) case or adding for the outside case.",
+        "Using the whole circle (360) as the 'major arc' instead of just the arc between the two points of contact.",
+        "For the angle outside, halving only one arc or forgetting to halve the difference.",
+        "Mixing up which arc pair belongs to the vertical angle in chord-chord problems.",
+        "Algebraic arcs: halving only one term, or forgetting parentheses when distributing 1/2.",
+        "Assuming lines that look tangent are tangent when the problem does not say so (the teacher states 'assume lines which appear tangent are tangent' when it is allowed)."
+      ],
+      "honorsExtensions": [
+        "Multi-step diagrams that require finding an intermediate arc via an inscribed angle before using an outside-angle formula."
+      ],
+      "resources": [
+        {
+          "name": "Day 3 Angles in a Cirlce Thm Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1s0sCAhIDoOuXRSfTs-w4huGcFyMxnFmD",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Angles and Arcs.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1tHe5LPZ1PtizAGgCyw5J8-NxXG5OloQe",
+          "inspected": true,
+          "method": "text",
+          "note": "legacy .ppt crude text extraction (kind ole); diagrams and many slides not recoverable; only the inscribed/circumscribed polygon sentences recoverable"
+        },
+        {
+          "name": "Day 3 Angles _ Power Thm Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1K5qs3wki8DUhjwbjNk4xdwuUQT4MhTmh",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 2-3 Arc and Angle Homework 2 Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=1IxALyO4D1oqxhywtevly_tPe1e5Fa5BN",
+          "inspected": true,
+          "method": "text",
+          "note": "answers extracted from the docx text box fragments"
+        },
+        {
+          "name": "Day 2-3 Angles and Arcs Homework 2 Key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1sz9qpZ9VlhdDHiyD65Q8_tyIaQT2GAQj",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 3 Practice.doc",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1RT5DGI8YyEFMhkwtAFAloSCdm0jVI6c6",
+          "inspected": false,
+          "reason": "legacy .doc; extraction (ole-strings) contains only document metadata, no problems"
+        }
+      ]
+    },
+    {
+      "id": "u5-d4-segments-in-circles",
+      "order": 4,
+      "day": "Day 4",
+      "title": "Segments in Circles",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-4-segments-in-circles",
+      "skills": [
+        "u5.segments-in-circles",
+        "u5.tangent-properties"
+      ],
+      "objectives": [
+        "State and apply the chord-chord product rule for two chords intersecting inside a circle.",
+        "State and apply the secant-secant rule: outside part times whole secant is equal for both secants.",
+        "State and apply the tangent-secant rule: tangent squared equals outside part times whole secant.",
+        "Set up and solve linear and quadratic equations from these rules and reject negative lengths.",
+        "Find a requested segment length after solving for x."
+      ],
+      "topicsFromSource": [
+        "Chord-chord: a*b = c*d (pieces of one chord multiplied equal pieces of the other)",
+        "Secant-secant: a(a+b) = c(c+d) where a, c are the outside parts and a+b, c+d the whole secants",
+        "Tangent-secant: a^2 = b(b+c) with a the tangent segment",
+        "Worked numeric examples (12*8=10x gives 9.6; 18(18+x)=16(16+24) gives 17.5 repeating; x^2 = 4(4+12) gives 8)",
+        "Quadratic cases solved by factoring (20^2 = y(y+30) gives (y+40)(y-10)); negative root rejected with 'can't have a negative length'",
+        "Cases where the same variable appears in several segments: x(x+x) = 9(9+23) gives 2x^2 = 288, x = 12",
+        "Mixed diagrams with two unknowns (tangent x and chord y) in the same circle",
+        "Homework: solve for x (6) and find a named segment length (4), including expressions like (x-3), (2x+5), (4x+2); caution to find the segment, not just x"
+      ],
+      "teacherConventions": [
+        "Labels 'inside of circle' vs 'outside of circle' for the two pieces in secant rules and writes 'length of whole segment' under (a+b).",
+        "Rewrites each rule in words first, then substitutes: e.g., '12*8 = 10*x'.",
+        "Writes plus/minus when taking square roots and then rejects the negative: 'can we have a neg length? no!'.",
+        "Notes carry 'Assume that lines which appear tangent are tangent.'",
+        "Final answers for harder problems are the segment asked (e.g., UW = 12 + 8*2 + 5 evaluated after solving x), not x itself.",
+        "Note page is headed 'Unit 6 - Segments with Circles' (old numbering); the site captions on this page are swapped (the file labeled 'Homework 3 Key' is captioned 'notes key', and 'Notes key' is captioned 'extra notes')."
+      ],
+      "exampleTypes": [
+        "Chord-chord with numeric pieces (12, 8, 10, x) and with (x, 5, 15, 9) giving x = 3",
+        "Secant-secant with numbers (18, x, 24, 16) and with x-terms (x(x+x) = 9(9+23))",
+        "Tangent-secant with tangent given (x^2 = 4(4+12)) and with secant unknown (20^2 = y(y+30))",
+        "Two-rule diagrams: tangent and chords in one picture (y = 12 vs 10; x = sqrt(95))",
+        "Homework 1-6: solve for x with values 16, 2, 9, 10, 4, 5 (linear after expanding)",
+        "Homework 7-10: expressions such as 2x+5 or x-3; answers 33, 15, 8, 18 (HG needs a quadratic: x^2+16x-260 = 0)"
+      ],
+      "vocabulary": [
+        {
+          "term": "Whole secant segment",
+          "definition": "The entire segment from the external point to the far intersection with the circle (outside part plus inside chord)."
+        },
+        {
+          "term": "External segment",
+          "definition": "The part of a secant that lies outside the circle."
+        },
+        {
+          "term": "Power of a point",
+          "definition": "The common product (outside part times whole secant, or product of chord pieces) shared by all lines through a point."
+        },
+        {
+          "term": "Tangent segment",
+          "definition": "The segment from the external point to the point of tangency."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Chord-chord",
+          "latex": "a\\cdot b = c\\cdot d",
+          "conditions": "two chords intersecting inside the circle, a,b and c,d are the pieces of each chord"
+        },
+        {
+          "name": "Secant-secant",
+          "latex": "a(a+b) = c(c+d)",
+          "conditions": "two secants from the same external point; a, c external parts; b, d the interior chords"
+        },
+        {
+          "name": "Tangent-secant",
+          "latex": "a^{2} = b(b+c)",
+          "conditions": "tangent segment a and secant from the same external point with external part b and chord c"
+        }
+      ],
+      "misconceptions": [
+        "Using only the interior chord part (b) instead of the whole secant (a+b) on each side.",
+        "Multiplying the wrong pairs in chord-chord (pieces must be multiplied within the same chord, then compared across chords).",
+        "Forgetting to reject a negative root after factoring or square-rooting.",
+        "Dropping parentheses when distributing 4(4 + x - 3).",
+        "Stopping after finding x when the question asks for a segment length that is an expression in x.",
+        "Applying the tangent-secant rule without verifying the line is tangent."
+      ],
+      "honorsExtensions": [
+        "Quadratic forms like (x-3)(x+13) = (x+3)^2 that cancel the x^2 term to a linear equation, and ones that stay quadratic (x^2+16x-260 = 0)."
+      ],
+      "resources": [
+        {
+          "name": "U5D4 Segments in Circles Period 3.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12I2XO6j2oCx4-iJcBjipOFQ3I4ofnjNE",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 4 Segments in Circles Guided Notes.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1Y5WChFGCWb7RmjWal9UbEuNqnTHs4tJ2",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 5 Day 4.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1CU5GVOZlmTWwX-sQ-gUZyC3Z5tGxLvAL",
+          "inspected": false,
+          "reason": "extracted text is only slide numbers; slides are images"
+        },
+        {
+          "name": "Day 4 Segments in Cirlces Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1jJniFIbUqtv1qVIs-Y5AMSGSEdZP9TSG",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 4 Segments in Cirlces Homework 3.docx",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1iTAHG5rISie6gDUV7eT0Wcif_j7TyPzD",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 4 Segments in Cirlces Homework 3 Hints.docx",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=1wKDDmmK2cvEBreHxKiasPmTCeRf0pkwX",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 4 Segments in Cirlces Homework 3 Key.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1tclPD4eNfdJ0-QtgeJR4LedLAWoWqTp6",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    },
+    {
+      "id": "u5-d5-arc-length-sector-area",
+      "order": 5,
+      "day": "Day 5",
+      "title": "Arc Length and Area of Sectors",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-5-arc-length-and-area-of-sectors",
+      "skills": [
+        "u5.arc-length",
+        "u5.sector-area"
+      ],
+      "objectives": [
+        "Find arc length as the fraction (central angle / 360) of the circumference.",
+        "Find sector area as the fraction (central angle / 360) of the circle's area.",
+        "Give exact answers in terms of pi (simplified fractions) and decimal answers rounded to the nearest tenth.",
+        "Choose the right unit (linear for arc length, square units for area).",
+        "Work backwards from a given arc or sector to find an angle or radius (extension)."
+      ],
+      "topicsFromSource": [
+        "Arc length: fraction of the circle times 2*pi*r",
+        "Sector area: fraction of the circle times pi*r^2",
+        "Angles measured in degrees only (radian versions appear in Unit 7)",
+        "Exact answers left in terms of pi, e.g. 15 m radius with 45 degrees gives 15pi/4 m, 17 m with 120 degrees (sector) gives 289pi/3 m^2; and decimals rounded to the nearest tenth",
+        "Practice 10 problems + homework 20 problems, split into 'exact' and 'rounded to the nearest tenth' sets",
+        "Test review includes arc length 11 km 225 degrees giving 55 pi/4 km and sector 13 km 210 degrees giving 1183 pi/12 km^2"
+      ],
+      "teacherConventions": [
+        "Problems are Kuta-style: a radius with units (m, ft, km, yd, in, mi) and a central angle in degrees (30, 45, 60, 90, 120, 135, 150, 210, 225, 240, 255, 270, 300, 315).",
+        "Alternates 'exact' answers (leave pi) and 'round to nearest tenth' sets.",
+        "Units on every answer: m, ft, in for length; m^2, in^2 etc. for area.",
+        "The page offers a lesson video only; the worked examples are in the (non-transcribed) video."
+      ],
+      "exampleTypes": [
+        "Arc length, exact: radius 8-15 with angles 45, 120, 135, 225, 270, 300",
+        "Arc length, rounded: radii 9-19, angles 120-315",
+        "Sector area, exact: radii 5-19, angles 30, 120, 150, 240, 315",
+        "Sector area, rounded: radii 4-17, angles 60, 75, 90, 135, 210, 255, 270",
+        "Review: exact length with a 225 degree angle and exact area with a 210 degree angle"
+      ],
+      "vocabulary": [
+        {
+          "term": "Arc length",
+          "definition": "The distance along the curve of an arc (a length, not a degree measure)."
+        },
+        {
+          "term": "Sector",
+          "definition": "The pie-shaped region bounded by two radii and an arc."
+        },
+        {
+          "term": "Central angle",
+          "definition": "The angle at the center that determines the arc and the sector."
+        },
+        {
+          "term": "Circumference",
+          "definition": "The distance around the whole circle, 2 pi r."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Arc length (degrees)",
+          "latex": "s=\\frac{\\theta}{360^\\circ}\\cdot 2\\pi r",
+          "conditions": "theta is the central angle in degrees; r the radius"
+        },
+        {
+          "name": "Sector area (degrees)",
+          "latex": "A=\\frac{\\theta}{360^\\circ}\\cdot \\pi r^{2}",
+          "conditions": "theta is the central angle in degrees"
+        },
+        {
+          "name": "Arc length (radians, Unit 7)",
+          "latex": "s=r\\theta",
+          "conditions": "theta in radians"
+        }
+      ],
+      "misconceptions": [
+        "Using the area formula for arc length (or the circumference for sector area).",
+        "Using diameter in place of radius.",
+        "Writing sector area in linear units, or arc length in square units.",
+        "Forgetting to simplify the fraction (e.g., 225/360 = 5/8).",
+        "Rounding too early before multiplying by pi.",
+        "Confusing arc length with arc measure (degrees)."
+      ],
+      "honorsExtensions": [
+        "Test review mixes exact-form answers with fractions such as 55 pi / 4 and 1183 pi / 12, which requires accurate fraction simplification."
+      ],
+      "resources": [
+        {
+          "name": "U5D5 Arc Length and Area of Sectors.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12N8VXQzRHPzWo1t97R2ZeIbaQvL0FZIb",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Practice Unit 5 Day 5 Arc Length and Area of Sector .pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1QNXUofmVeQG81inASNX8NYwfQDAGatMY",
+          "inspected": true,
+          "method": "text",
+          "note": "includes answer key page"
+        },
+        {
+          "name": "HW Unit 5 Day 5 Arc Length and Area of Sector .pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1CJ__s31OJiInYZCgfjkeeFTWq2i7Du0h",
+          "inspected": true,
+          "method": "text",
+          "note": "includes answer key page"
+        }
+      ]
+    },
+    {
+      "id": "u5-d6-classifying-quadrilaterals",
+      "order": 6,
+      "day": "Day 6",
+      "title": "Classifying Quadrilaterals",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-6-classifying-quadrilaterals",
+      "skills": [
+        "u5.classify-quadrilaterals"
+      ],
+      "objectives": [
+        "Define and distinguish parallelogram, rhombus, rectangle, square, kite, trapezoid and isosceles trapezoid.",
+        "Give the most precise name for a figure and list all possible names for it.",
+        "Classify a quadrilateral on a coordinate grid using slope and the distance formula.",
+        "Use properties (diagonals, angles, sides) to solve for variables in special quadrilaterals.",
+        "Use the relationship diagram to decide Always / Sometimes / Never statements."
+      ],
+      "topicsFromSource": [
+        "Definitions: parallelogram (2 pairs parallel sides), rhombus (parallelogram with 4 congruent sides), rectangle (parallelogram with 4 right angles), square (4 congruent sides and 4 right angles), kite (2 pairs adjacent sides congruent, no opposite sides congruent), trapezoid (exactly one pair of parallel sides), isosceles trapezoid (nonparallel legs congruent)",
+        "Relationship diagram: Quadrilateral -> Trapezoid/Kite/Parallelogram -> Rectangle/Rhombus -> Square",
+        "'Most precise name' vs 'as many names as possible'",
+        "Coordinate classification: slopes for parallel/perpendicular, distance formula for side length",
+        "Properties summary sheet: parallelogram, rectangle, square, rhombus, isosceles trapezoid, kite",
+        "Chart: diagonals congruent / perpendicular / bisect each other / bisect angles (Always, Sometimes, Never)",
+        "Algebra: solve for x, y in a rhombus, parallelogram, square then find side lengths"
+      ],
+      "teacherConventions": [
+        "Uses the exclusive definition of trapezoid (exactly one pair of parallel sides) in the slides and the test review key (a rectangle/rhombus is never listed as a trapezoid).",
+        "Describes classification as 'most precise name' (single best) versus 'all possible names' (list: quadrilateral, parallelogram, rhombus ...).",
+        "Uses the Always/Sometimes/Never chart for diagonals.",
+        "Kite definition requires no opposite sides congruent, so a rhombus is not a kite in the teacher's system.",
+        "The page lists the slides as 'Day 5 Classifying Quadrilaterals Notes.ppt' (old numbering) under the Day 6 page, and the page title is shown as 'Day 6 Classifying parallelograms'."
+      ],
+      "exampleTypes": [
+        "Name each figure by most precise name (rhombus, rectangle, kite, isosceles trapezoid, etc.)",
+        "List all possible names (quadrilateral, parallelogram, rectangle...)",
+        "Coordinate quadrilaterals with small integer vertices (including an axis-aligned rectangle): compute slopes and distances to decide",
+        "Solve for variables in a rhombus, parallelogram or square with algebraic side/angle expressions",
+        "Test review: name 8 figures (quadrilateral, kite, trapezoid, isosceles trapezoid, parallelogram, rhombus, rectangle, square) and list all names for three figures"
+      ],
+      "vocabulary": [
+        {
+          "term": "Parallelogram",
+          "definition": "Quadrilateral with both pairs of opposite sides parallel."
+        },
+        {
+          "term": "Rhombus",
+          "definition": "Parallelogram with four congruent sides."
+        },
+        {
+          "term": "Rectangle",
+          "definition": "Parallelogram with four right angles."
+        },
+        {
+          "term": "Square",
+          "definition": "Parallelogram with four congruent sides and four right angles (both a rectangle and a rhombus)."
+        },
+        {
+          "term": "Kite",
+          "definition": "Quadrilateral with two pairs of adjacent congruent sides and no opposite sides congruent."
+        },
+        {
+          "term": "Trapezoid",
+          "definition": "Quadrilateral with exactly one pair of parallel sides (teacher's definition)."
+        },
+        {
+          "term": "Isosceles trapezoid",
+          "definition": "Trapezoid whose non-parallel sides (legs) are congruent; base angles equal and diagonals congruent."
+        },
+        {
+          "term": "Median of a trapezoid",
+          "definition": "Segment joining midpoints of the legs; length = half the sum of the bases."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Slope (parallel / perpendicular test)",
+          "latex": "m=\\frac{y_2-y_1}{x_2-x_1};\\quad m_1=m_2\\Rightarrow\\parallel;\\quad m_1m_2=-1\\Rightarrow\\perp",
+          "conditions": "non-vertical lines; a vertical line is perpendicular to a horizontal line (slope formula not applicable)"
+        },
+        {
+          "name": "Distance formula",
+          "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}",
+          "conditions": "side lengths and diagonals on a coordinate grid"
+        },
+        {
+          "name": "Trapezoid median",
+          "latex": "m=\\tfrac{1}{2}(b_1+b_2)",
+          "conditions": "b1, b2 are the parallel bases"
+        },
+        {
+          "name": "Angle sum of a quadrilateral",
+          "latex": "\\sum \\text{angles}=360^\\circ",
+          "conditions": "any simple (non-self-intersecting) quadrilateral, convex or concave"
+        }
+      ],
+      "misconceptions": [
+        "Judging by appearance when marks or coordinates are given.",
+        "Thinking a square is not a rectangle or rhombus (inclusive hierarchy).",
+        "Calling any 4 equal sides a square (that is a rhombus).",
+        "Calling a quadrilateral with perpendicular diagonals a rhombus (a kite also has them).",
+        "Testing only one pair of opposite sides on the coordinate plane.",
+        "Giving only the most precise name when asked for all possible names, or vice versa."
+      ],
+      "honorsExtensions": [
+        "Coordinate classification of a quadrilateral using slopes and distances for all four sides plus diagonals."
+      ],
+      "resources": [
+        {
+          "name": "U5D6 Classifying Quadrilaterals.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12QDGzGdGsPwpIkQg4NhpeRidQqRGdCl3",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 5 Classifying Quadrilaterals Notes.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=19HNDtbQR2tJgX5TxZ0sfIowXZNrXT-Ow",
+          "inspected": true,
+          "method": "text",
+          "note": "legacy .ppt crude text extraction (kind ole); diagrams and many slides not recoverable"
+        },
+        {
+          "name": "Day 6 Summary_Sheet_2007.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1C0Jj6aKP9Hvdet2OWipQiLi5ZaTUxUkf",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 6 Classifying Quadrilaterals practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1SVcLrClhnMCaoTAZpne0SN9zUA2Qm6f5",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 6 Classifying Quadrilaterals.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1kY2M2X3z90BntshsVeRhc884iBvx4_T3",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u5-d7-properties-of-parallelograms",
+      "order": 7,
+      "day": "Day 7",
+      "title": "Properties of Parallelograms",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-7-properties-of-parallelograms",
+      "skills": [
+        "u5.parallelogram-properties"
+      ],
+      "objectives": [
+        "State and use: opposite sides congruent, opposite angles congruent, consecutive angles supplementary, diagonals bisect each other.",
+        "Set up and solve linear equations (and 2-variable systems) from parallelogram properties.",
+        "Find angle measures, side lengths and diagonal pieces in a labeled parallelogram.",
+        "Explain why consecutive angles are supplementary (same-side interior angles of parallel sides)."
+      ],
+      "topicsFromSource": [
+        "Opposite sides of a parallelogram are congruent (equate the two opposite-side expressions, solve, then evaluate the requested side)",
+        "Consecutive angles share a side and are supplementary (145 and 35 in the margin sketch)",
+        "Opposite angles are congruent (example: angle A = 105, other angle x+15 and 135-x, x = 60)",
+        "Diagonals bisect each other: set half-diagonals equal, giving a system such as x+1 = y and 3y-7 = 2x, solving to x = 4, y = 5",
+        "Second diagonals example set up as 2x+5 = 5y and 7y-16 = x (unfinished in the key)",
+        "Slides also include properties with variable expressions and a system of equations example"
+      ],
+      "teacherConventions": [
+        "Handwritten key prints 'Unit 5 day 7' and shows the work as linear equation chains with the variable isolated.",
+        "Marks parallel sides with arrowheads and congruent segments/angles with tick marks and arcs.",
+        "Solves 2-variable diagonal problems by substitution (substitutes x+1 for y).",
+        "Keeps all examples as 'find x then find the measure', e.g., substituting x back into the expressions."
+      ],
+      "exampleTypes": [
+        "Opposite sides given as linear expressions in x, side lengths roughly 20-40",
+        "Opposite or consecutive angles with expressions (x+15, 135-x), supplementary pair 75/105",
+        "Diagonal halves as linear expressions with two variables, requires a small linear system",
+        "Practice 1-24: find x in parallelograms, side lengths from given expressions, numbered angles from marked figures (angles in 40-115), diagonal lengths IE, TR (e.g., TR = 14, ME = 31)"
+      ],
+      "vocabulary": [
+        {
+          "term": "Consecutive angles",
+          "definition": "Two angles of a polygon that share a side."
+        },
+        {
+          "term": "Opposite angles",
+          "definition": "Angles in a quadrilateral that do not share a side."
+        },
+        {
+          "term": "Diagonal",
+          "definition": "Segment connecting two non-adjacent vertices."
+        },
+        {
+          "term": "Bisect",
+          "definition": "Cut into two equal parts."
+        },
+        {
+          "term": "Same-side interior angles",
+          "definition": "Angles between two parallel lines on the same side of a transversal; they are supplementary."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Opposite sides",
+          "latex": "AB = CD,\\quad BC = AD",
+          "conditions": "ABCD is a parallelogram"
+        },
+        {
+          "name": "Opposite angles",
+          "latex": "\\angle A \\cong \\angle C,\\quad \\angle B \\cong \\angle D",
+          "conditions": "parallelogram"
+        },
+        {
+          "name": "Consecutive angles",
+          "latex": "m\\angle A + m\\angle B = 180^\\circ",
+          "conditions": "parallelogram; any two consecutive angles"
+        },
+        {
+          "name": "Diagonals bisect each other",
+          "latex": "AE = EC,\\quad BE = ED",
+          "conditions": "E is the intersection of the diagonals of a parallelogram"
+        }
+      ],
+      "misconceptions": [
+        "Assuming the diagonals of any parallelogram are congruent or perpendicular (only for rectangles/rhombi).",
+        "Setting consecutive angles equal instead of supplementary.",
+        "Equating the two parts of the same diagonal to the other diagonal (should equal pieces on the same diagonal).",
+        "Equating adjacent sides instead of opposite sides.",
+        "Solving for x but reporting x instead of the requested side or angle.",
+        "Subtracting from 360 when only 180 is needed for consecutive angles."
+      ],
+      "honorsExtensions": [
+        "Two-variable systems from diagonal halves."
+      ],
+      "resources": [
+        {
+          "name": "U5D7 Properties of Parallelograms.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12UVNs9g6d0Y3rrzKwZudcS0DYgqiXB-H",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 7 Properties of Parallelograms.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1vimxvspFqwmOkioMrTM2WUu1wi3WuzTL",
+          "inspected": true,
+          "method": "text",
+          "note": "legacy .ppt crude text extraction (kind ole); diagrams and many slides not recoverable"
+        },
+        {
+          "name": "day7noteskey.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=0B6etV1K6yH3nZjJYRDMyWW45OHlTU1RCWUYzaGY2Z2RtdC1z",
+          "inspected": true,
+          "method": "visual",
+          "note": "the extracted text file for this Drive id is titled 'Unit 1 Day 2 Part 2 key' but the scanned pages are the Day 7 parallelogram notes; second page is a one-line unfinished example"
+        },
+        {
+          "name": "Day 7 Properties of Parallelograms Practice.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1l2iAvDViS-aTOz2erW8gzrN9SMS5i0CN",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 7 Properties of Parallelograms with answers.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1L-aXPOnJnyBeuaMGp9Tniyn-tvGVH706",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 7 Properties of Parallelograms.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1AQYrIRtm9ruFH136rL3C2LxqSdkc74op",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u5-d8-parallelogram-proofs",
+      "order": 8,
+      "day": "Day 8",
+      "title": "Parallelogram Proofs",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-8-parallelogram-proofs",
+      "skills": [
+        "u5.parallelogram-proofs",
+        "u5.triangle-congruence-proofs"
+      ],
+      "objectives": [
+        "Write two-column proofs that opposite sides are congruent, diagonals bisect each other, and opposite angles are congruent in a parallelogram.",
+        "Use triangle congruence (ASA, AAS) and CPCTC with alternate interior angles, vertical angles and the reflexive property.",
+        "State and apply the five ways to prove a quadrilateral is a parallelogram.",
+        "Solve for x and y so a figure must be a parallelogram and decide whether given information is sufficient."
+      ],
+      "topicsFromSource": [
+        "Definition of a parallelogram: both pairs of opposite sides parallel",
+        "Proof 1: opposite sides congruent (draw diagonal BD, alternate interior angles, reflexive side, ASA, CPCTC)",
+        "Proof 2: diagonals bisect each other (alternate interior angles, vertical angles, AB = CD from proof 1, AAS, CPCTC)",
+        "Proof 3: opposite angles congruent (same-side interior angles supplementary, substitution/subtraction)",
+        "Converse conditions (slides): diagonals bisect each other; one pair of sides both congruent and parallel; both pairs of opposite sides congruent; both pairs of opposite angles congruent; all consecutive angles supplementary",
+        "Sufficiency questions ('yes/no, explain') and algebra to find x, y that force a parallelogram",
+        "Worksheet: proofs with Given/Prove and statement-reason tables (Given: LMNO parallelogram, LM || NO; Prove LM = NO and LO = MN)"
+      ],
+      "teacherConventions": [
+        "Two-column Statement / Reason tables with the Given first, definition of parallelogram second.",
+        "Standard reasons: 'alt. int. angles', 'vertical angles', 'reflexive', 'ASA', 'AAS', 'CPCTC', 'same-side int. angles thm', 'substitution/subtraction property'.",
+        "Marks stars next to the Prove statements.",
+        "Cites property of parallelogram / previous proof as the reason when reusing opposite sides congruent (acceptable shortcut).",
+        "Homework key for the textbook-style 6-3 sheet gives short explanations such as 'Yes, diagonals bisect' or 'No' with reasons like 'same set perpendicular and parallel'.",
+        "Headers in the notes key read 'Unit 6' (old numbering)."
+      ],
+      "exampleTypes": [
+        "Prove opposite sides congruent (Given ABCD parallelogram) with a diagonal as the shared side",
+        "Prove diagonals bisect each other (AAS, CPCTC)",
+        "Prove opposite angles congruent via supplementary consecutive angles",
+        "Worksheet proofs: LMNO (opposite sides) and MATH (diagonals through X)",
+        "Is SMTP a parallelogram given pairs of congruent sides, angles, or diagonals (yes/no)",
+        "Solve for x and y from linear side or angle expressions (including a supplementary-angle equation, then substituting back for the second variable)",
+        "Decide yes/no for 8 marked quadrilaterals with brief reasons"
+      ],
+      "vocabulary": [
+        {
+          "term": "CPCTC",
+          "definition": "Corresponding parts of congruent triangles are congruent; used after proving triangles congruent."
+        },
+        {
+          "term": "Alternate interior angles",
+          "definition": "Equal angles on opposite sides of a transversal between two parallel lines."
+        },
+        {
+          "term": "Reflexive property",
+          "definition": "A segment or angle is congruent to itself (shared side)."
+        },
+        {
+          "term": "Two-column proof",
+          "definition": "A list of statements with a justification (reason) for each."
+        },
+        {
+          "term": "Converse",
+          "definition": "The reversed theorem: from properties like bisecting diagonals conclude the figure is a parallelogram."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "ASA / AAS triangle congruence",
+          "latex": "\\triangle ABD \\cong \\triangle CDB",
+          "conditions": "two pairs of angles and an included (ASA) or non-included (AAS) side"
+        },
+        {
+          "name": "Parallelogram tests",
+          "latex": "\\overline{AC}\\text{ and }\\overline{BD}\\text{ bisect each other}\\ \\Rightarrow\\ ABCD\\text{ is a parallelogram}",
+          "conditions": "one of five sufficient conditions"
+        },
+        {
+          "name": "One pair both congruent and parallel",
+          "latex": "\\overline{AB}\\parallel\\overline{CD}\\ \\text{and}\\ \\overline{AB}\\cong\\overline{CD}\\ \\Rightarrow\\ ABCD\\ \\text{is a parallelogram}",
+          "conditions": "the SAME pair of sides must be both parallel and congruent"
+        }
+      ],
+      "misconceptions": [
+        "Using the conclusion (e.g., AB = CD) as a reason for the congruent triangles (circular reasoning).",
+        "Only one pair of opposite sides congruent is NOT sufficient; one pair of congruent sides plus a different pair parallel is not enough.",
+        "Citing SSA/ASS to prove triangle congruence.",
+        "Forgetting the reflexive property for the shared diagonal.",
+        "Mixing alternate interior angles with corresponding angles.",
+        "Claiming opposite angles congruent is sufficient without both pairs."
+      ],
+      "honorsExtensions": [
+        "Writing the full three theorem proofs from scratch, including the diagonal-bisect proof that reuses an earlier theorem."
+      ],
+      "resources": [
+        {
+          "name": "U5D8 Proving Parallelograms.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12eNVyN7LW0n_j2O5MCZP65kuX3g9j4mi",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 8 Proving Parallelograms.ppt",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=18aukz9pebu6QOWQNZLXARH5PHMnctYBb",
+          "inspected": true,
+          "method": "text",
+          "note": "legacy .ppt crude text extraction (kind ole); diagrams and many slides not recoverable"
+        },
+        {
+          "name": "Day 8 Parallelogram Proofs Guided Notes.pdf",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1Mw23gwrhfb-UGYepvM6HdRPojfvHSda4",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 8 Parallelogram Proofs Notes key.pdf",
+          "type": "notes-key",
+          "url": "https://drive.google.com/open?id=1jDNWUSXIn-TaNaDivn0uC3AXOKhTENzA",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 8 Proving Parallelograms.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1pBzfVy6gexHoL2Svx8zBb9d30cb2s-Ny",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "U5D8 Blank homework key 1.pdf",
+          "type": "homework-key",
+          "url": "https://drive.google.com/open?id=1-Ba6Tue1c8ZP2xKny10QrZ3DOeB6CMlN",
+          "inspected": true,
+          "method": "visual"
+        },
+        {
+          "name": "Day 8 Parallelogram WS.pdf",
+          "type": "homework",
+          "url": "https://drive.google.com/open?id=1BI0wh2YQjJsELMfKGZf0CAn3BpFWPjnA",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u5-d9-density",
+      "order": 9,
+      "day": "Day 9",
+      "title": "Density of Volume and Area",
+      "kind": "lesson",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-9-density-of-volume-and-area",
+      "skills": [
+        "u5.density"
+      ],
+      "objectives": [
+        "Compute density as mass divided by volume (and population density as population divided by area).",
+        "Rearrange D = M/V to solve for mass or volume.",
+        "Compute volume of a rectangular solid or from water displacement (final minus initial level) before finding density.",
+        "Compare densities to rank substances or predict floating or sinking in water (1 g/mL).",
+        "Always report units (g/cm^3, g/mL, people per square km)."
+      ],
+      "topicsFromSource": [
+        "Density = mass / volume; units g/cm^3 and g/mL (1 cm^3 = 1 mL)",
+        "Population density = population / area (e.g., about 29 people per square km from 270,000,000 people and 9,166,605 square km)",
+        "Leveled practice (Levels 1-10) from direct M/V, to volume from dimensions, to water displacement (graduated cylinder), ranking substances, filling tables, floating/sinking vs water density 1 g/mL, mass from density and volume, and conceptual reasoning",
+        "Second worksheet: known/unknown format, solving M = DV and V = M/D, gas vs liquid vs solid by density, volume of a 100 cm x 50 cm x 30 cm tank, displacement 40.0 mL to 63.4 mL"
+      ],
+      "teacherConventions": [
+        "Practice uses a 'Known / Unknown / Equation / plug and chug' layout (second worksheet).",
+        "The first worksheet explicitly asks to 'include the units' and 'show all of your work'.",
+        "Water density 1 g/mL (1.00 g/cm^3) is the reference for float/sink decisions.",
+        "Day 9 is the only lesson outside pure geometry; it connects unit 4 volumes to a rate (mass per volume, people per area).",
+        "Practice docx and PDF are borrowed science-style worksheets (Chemistry in Context 2008-9 header)."
+      ],
+      "exampleTypes": [
+        "Direct density from mass and volume (4 g / 2 cm^3, values 3-48 g and 2-10 cm^3)",
+        "Volume from dimensions then density (5 x 2 x 5 cm, 48 g; 2x3x2 cm, 24 g; 5 cm cube, 200 g)",
+        "Water displacement: level rises 20 mL to 35 mL with a 45 g rock",
+        "Rank five substances from different representations (g/cm^3, g and cm^3, g and mL, dimensions and mass)",
+        "Predict float or sink given density relative to 1 g/mL",
+        "Solve for mass or volume: M = D*V and V = M/D (e.g., 512 g from 8 g/cm^3 and 64 cm^3; 325 g metal at 9.0 g/cm^3)",
+        "Population density: people per square kilometer"
+      ],
+      "vocabulary": [
+        {
+          "term": "Density",
+          "definition": "How much mass (or how many items) is packed into a given volume (or area)."
+        },
+        {
+          "term": "Mass",
+          "definition": "The amount of matter in an object, measured in grams."
+        },
+        {
+          "term": "Volume",
+          "definition": "The space an object takes up, measured in cm^3 or mL."
+        },
+        {
+          "term": "Population density",
+          "definition": "Number of people per unit of land area."
+        },
+        {
+          "term": "Displacement",
+          "definition": "Volume of an irregular solid found from the rise in water level."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Density",
+          "latex": "D=\\frac{M}{V}",
+          "conditions": "M mass, V volume; consistent units (g and cm^3 or mL)"
+        },
+        {
+          "name": "Mass and volume from density",
+          "latex": "M = D\\,V,\\qquad V=\\frac{M}{D}",
+          "conditions": "rearrangements of D = M/V"
+        },
+        {
+          "name": "Population density",
+          "latex": "\\text{population density}=\\frac{\\text{population}}{\\text{area}}",
+          "conditions": "area in square units (e.g., km^2)"
+        },
+        {
+          "name": "Rectangular solid volume",
+          "latex": "V=\\ell\\, w\\, h",
+          "conditions": "for density from dimensions"
+        },
+        {
+          "name": "Displacement volume",
+          "latex": "V = V_{\\text{final}} - V_{\\text{initial}}",
+          "conditions": "1 mL = 1 cm^3"
+        }
+      ],
+      "misconceptions": [
+        "Dividing volume by mass (inverting the formula).",
+        "Forgetting units or mixing g/cm^3 with g/mL answers for the same quantity.",
+        "Using the final water level as the object's volume instead of the change.",
+        "Thinking a heavier object always sinks (it is the density relative to water).",
+        "Not computing volume from dimensions before dividing.",
+        "Population density with the wrong unit of area."
+      ],
+      "honorsExtensions": [
+        "Level 10 reasoning questions (explain why diet soda floats and regular sinks) require comparing densities qualitatively."
+      ],
+      "resources": [
+        {
+          "name": "U5D9 Density.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=12s9yS6Lr4M-VrWsOjfBP5nqcAw6sdoy5",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Day 9 Density.pptx",
+          "type": "slides",
+          "url": "https://drive.google.com/open?id=1QwPgpzGE2DayXqEqgZJArC_4T6_UA75A",
+          "inspected": false,
+          "reason": "extracted text is only slide numbers and titles; slides are images"
+        },
+        {
+          "name": "Day 9 Density Practice.docx",
+          "type": "notes",
+          "url": "https://drive.google.com/open?id=1gkXc-nqECtXez1E_kDZ9IA9L-tXSKLG_",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Day 9 Density Practice.pdf",
+          "type": "practice",
+          "url": "https://drive.google.com/open?id=1naY6BaBzaWF4VucD4gibgTU4w2avF9JR",
+          "inspected": true,
+          "method": "text"
+        }
+      ]
+    },
+    {
+      "id": "u5-d10-review",
+      "order": 10,
+      "day": "Day 10",
+      "title": "Unit 5 Review",
+      "kind": "review",
+      "sourceUrl": "https://sites.google.com/a/voyageracademy.net/gloade/home/common-core-math-3/unit-5-circles-and-triangles/day-10-review",
+      "skills": [
+        "u5.concurrency-identify",
+        "u5.concurrency-properties",
+        "u5.central-inscribed-angles",
+        "u5.arcs-chords",
+        "u5.angles-in-circles",
+        "u5.tangent-properties",
+        "u5.segments-in-circles",
+        "u5.arc-length",
+        "u5.sector-area",
+        "u5.classify-quadrilaterals",
+        "u5.parallelogram-properties",
+        "u5.parallelogram-proofs",
+        "u5.density",
+        "u5.triangle-congruence-proofs"
+      ],
+      "objectives": [
+        "Practice every circle angle/arc rule and decide which rule applies from the diagram.",
+        "Practice chord-chord, secant-secant and tangent-secant segment equations, rejecting negative lengths.",
+        "Compute arc length and sector area, including exact answers in terms of pi.",
+        "Classify quadrilaterals and solve parallelogram problems with expressions.",
+        "Identify points of concurrency and use the centroid 2:1 ratio.",
+        "Write triangle congruence/similarity and CPCTC proofs (review packet)."
+      ],
+      "topicsFromSource": [
+        "Test 5 Review (Kuta, 49 problems): central/inscribed arcs with expressions (1-4, 9-10), exact arc length and sector area (5-8), angles from chords, tangents and secants (11-24), segment lengths (25-30), naming quadrilaterals (31-41), parallelogram algebra (42-48), centroid with medians (49)",
+        "Test 5 Review with answers (same sheet with answer pages); students told to do odd problems; video covers odd problems",
+        "Unit 5 Review Packet (extra): 1 angle/arc (do 7 of 9), 2 segment equations (do 4 of 6), 3 point of concurrency and lines, 4 centroid lengths, 5 similar triangles, 6 matching reasons (alt. int., corresponding, vertical, reflexive, midpoint, angle bisector), 7 name the congruence theorem, 8 triangle similarity/congruence proofs, 9 CPCTC fill-ins, 10 CPCTC proofs",
+        "Hints file gives final answers only; Key file is a handwritten scan of full solutions"
+      ],
+      "teacherConventions": [
+        "Review packet marks quantities to complete ('Complete 7/9', 'Complete 4/6', 'Complete 5/6').",
+        "Names the theorem used beside each solution (inscribed, circumscribed, chord-chord thm, t-s thm, secant-secant).",
+        "Packet includes 'YOU NEED TO DRAW THE ANGLES & SEGMENTS TO SOLVE!!' for the reasons-matching question.",
+        "Unit test 'Test 5' follows the structure of the Kuta review sheet."
+      ],
+      "exampleTypes": [
+        "Arc/angle problems across all circle cases with values 30-306",
+        "Algebraic arcs: e.g. 5x + 10 = 1/2(250 - 110) giving x = 12",
+        "Segment problems: 6^2 = x(x+5), 8x(8x+6x) = 7(7+9), 6x(12x) = 8*9, secant-secant with x-8 and x-5 expressions",
+        "Centroid: RS = 4, VW = 6, TV = 9 giving RV = 6, SU = 2, RU = 6, RW = 12, TS = 6",
+        "Arc length/sector area: 11 km, 225 degrees; 8 m, 60 degrees; 13 km, 210 degrees; 15 cm, 90 degrees",
+        "Triangle congruence naming (SAS, SSS, ASA, AAS, not enough info, not congruent) and similarity (AA, SAS~)"
+      ],
+      "vocabulary": [
+        {
+          "term": "CPCTC",
+          "definition": "Corresponding parts of congruent triangles are congruent."
+        },
+        {
+          "term": "Triangle similarity (AA, SAS~)",
+          "definition": "Triangles with equal angles or proportional sides with an included equal angle."
+        },
+        {
+          "term": "Proportional segments",
+          "definition": "Corresponding sides of similar triangles have equal ratios."
+        }
+      ],
+      "formulas": [
+        {
+          "name": "Similar triangles",
+          "latex": "\\frac{a}{a'}=\\frac{b}{b'}=\\frac{c}{c'}",
+          "conditions": "triangles are similar; corresponding sides"
+        },
+        {
+          "name": "All unit formulas",
+          "latex": "\\text{see lessons 1-9}",
+          "conditions": "review"
+        }
+      ],
+      "misconceptions": [
+        "Choosing the wrong angle theorem because the vertex location (inside, on, outside) was not identified first.",
+        "Solving only the first root of a quadratic length equation and not rejecting the negative root.",
+        "Treating similarity proportions in the wrong order.",
+        "Reusing CPCTC before proving triangles congruent."
+      ],
+      "honorsExtensions": [
+        "The extra packet adds triangle similarity and CPCTC proofs, material that is not a numbered Unit 5 lesson."
+      ],
+      "resources": [
+        {
+          "name": "U5D10 Review.mp4",
+          "type": "video",
+          "url": "https://drive.google.com/open?id=1-C54nHU_bbSukJ-6wmCR_aR28A_MpyO9",
+          "inspected": false,
+          "reason": "video not transcribed"
+        },
+        {
+          "name": "Test 5 Review.pdf",
+          "type": "review",
+          "url": "https://drive.google.com/open?id=1F5f3JyycyeMtCkOF7WzPVrAc_xu1Lsam",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Test 5 Review with answers.pdf",
+          "type": "review-key",
+          "url": "https://drive.google.com/open?id=11r8R5nLA-pQ215squRnI_9NOaGQBg2pL",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 5 Review Packet.pdf",
+          "type": "review",
+          "url": "https://drive.google.com/open?id=1oGPi22420CGesp1OjLLPZ4gGwXBzc1W2",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 5 Review Packet Hints.pdf",
+          "type": "hints",
+          "url": "https://drive.google.com/open?id=1f801qToBJjegqP8MB1IoB4X9z8uzKst3",
+          "inspected": true,
+          "method": "text"
+        },
+        {
+          "name": "Unit 5 Review Packet Key.pdf",
+          "type": "review-key",
+          "url": "https://drive.google.com/open?id=1GzOeZsQvB84CvZ-l14yBgObyPFYNMLl_",
+          "inspected": true,
+          "method": "visual"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "u5.concurrency-identify",
+      "name": "Identify points of concurrency",
+      "description": "Name the circumcenter, incenter, centroid or orthocenter from the type of lines that form it and recognize where it sits in acute, right and obtuse triangles.",
+      "lessonIds": [
+        "u5-d1-points-of-concurrency",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.fractions"
+      ],
+      "related": [
+        "u5.concurrency-properties"
+      ],
+      "keyFormulas": [
+        "circumcenter: perpendicular bisectors",
+        "incenter: angle bisectors",
+        "centroid: medians",
+        "orthocenter: altitudes"
+      ],
+      "commonErrors": [
+        "swapping circumcenter and incenter",
+        "thinking the circumcenter is always inside"
+      ]
+    },
+    {
+      "id": "u5.concurrency-properties",
+      "name": "Properties of triangle centers",
+      "description": "Use equidistance (circumcenter to vertices, incenter to sides) and the centroid 2:1 ratio to compute lengths and angles.",
+      "lessonIds": [
+        "u5-d1-points-of-concurrency",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.solve-linear",
+        "u5.concurrency-identify"
+      ],
+      "related": [
+        "u5.segments-in-circles"
+      ],
+      "keyFormulas": [
+        "AG = 2/3 AD",
+        "OA = OB = OC"
+      ],
+      "commonErrors": [
+        "2:1 applied backwards",
+        "using 1/2 instead of 2/3 of the median"
+      ]
+    },
+    {
+      "id": "u5.central-inscribed-angles",
+      "name": "Central and inscribed angles",
+      "description": "Relate a central angle to its arc and an inscribed angle to half its arc, including combined multi-step diagrams.",
+      "lessonIds": [
+        "u5-d2-angles-in-circles",
+        "u5-d3-angles-and-arcs",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.solve-linear",
+        "f.fractions"
+      ],
+      "related": [
+        "u7.deg-rad",
+        "u5.arc-length"
+      ],
+      "keyFormulas": [
+        "central = arc",
+        "inscribed = 1/2 arc"
+      ],
+      "commonErrors": [
+        "inscribed equals arc",
+        "not noticing a marked center"
+      ]
+    },
+    {
+      "id": "u5.arcs-chords",
+      "name": "Arcs, chords and arc measure",
+      "description": "Classify arcs (minor, major, semicircle), compute major arc as 360 minus minor, and use arcs that sum around the circle.",
+      "lessonIds": [
+        "u5-d2-angles-in-circles",
+        "u5-d3-angles-and-arcs",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.integer-signs"
+      ],
+      "related": [
+        "u5.central-inscribed-angles"
+      ],
+      "keyFormulas": [
+        "major = 360 - minor"
+      ],
+      "commonErrors": [
+        "minor/major mix-up",
+        "forgetting the arcs sum to 360"
+      ]
+    },
+    {
+      "id": "u5.angles-in-circles",
+      "name": "Angles formed by chords, secants and tangents",
+      "description": "Find angles with vertex inside (1/2 sum of arcs) or outside (1/2 difference of arcs) the circle and tangent-chord angles.",
+      "lessonIds": [
+        "u5-d2-angles-in-circles",
+        "u5-d3-angles-and-arcs",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "u5.central-inscribed-angles",
+        "f.distribute-combine"
+      ],
+      "related": [
+        "u5.segments-in-circles"
+      ],
+      "keyFormulas": [
+        "inside: 1/2(arc+arc)",
+        "outside: 1/2(far arc - near arc)"
+      ],
+      "commonErrors": [
+        "adding instead of subtracting for outside",
+        "halving one arc only"
+      ]
+    },
+    {
+      "id": "u5.tangent-properties",
+      "name": "Tangents to circles",
+      "description": "Use tangent lines in angle and segment relationships (tangent-chord angle, tangent-secant, tangent-tangent). The teacher's materials do not explicitly state radius perpendicular to tangent or equal tangent segments.",
+      "lessonIds": [
+        "u5-d2-angles-in-circles",
+        "u5-d3-angles-and-arcs",
+        "u5-d4-segments-in-circles",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "u5.angles-in-circles",
+        "f.pythagorean"
+      ],
+      "related": [
+        "u5.segments-in-circles"
+      ],
+      "keyFormulas": [
+        "tangent-chord angle = 1/2 arc",
+        "tangent^2 = outside * whole"
+      ],
+      "commonErrors": [
+        "assuming a line is tangent without being told"
+      ]
+    },
+    {
+      "id": "u5.segments-in-circles",
+      "name": "Segment lengths in circles",
+      "description": "Apply chord-chord, secant-secant and tangent-secant product relationships, solving linear and quadratic equations.",
+      "lessonIds": [
+        "u5-d4-segments-in-circles",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.distribute-combine",
+        "f.factoring-basics",
+        "u1.quadratic-solve"
+      ],
+      "related": [
+        "u5.angles-in-circles",
+        "u4.circle-measures"
+      ],
+      "keyFormulas": [
+        "ab = cd",
+        "a(a+b) = c(c+d)",
+        "a^2 = b(b+c)"
+      ],
+      "commonErrors": [
+        "using only the inside chord instead of the whole secant",
+        "not rejecting negative lengths"
+      ]
+    },
+    {
+      "id": "u5.arc-length",
+      "name": "Arc length",
+      "description": "Find arc length as a fraction of circumference for a central angle in degrees, exact or rounded.",
+      "lessonIds": [
+        "u5-d5-arc-length-sector-area",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.fractions",
+        "u4.circle-measures"
+      ],
+      "related": [
+        "u7.arc-length-radians"
+      ],
+      "keyFormulas": [
+        "s = (theta/360)*2*pi*r"
+      ],
+      "commonErrors": [
+        "using diameter",
+        "confusing length with degree measure"
+      ]
+    },
+    {
+      "id": "u5.sector-area",
+      "name": "Sector area",
+      "description": "Find sector area as a fraction of circle area for a central angle in degrees.",
+      "lessonIds": [
+        "u5-d5-arc-length-sector-area",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.fractions",
+        "u4.circle-measures"
+      ],
+      "related": [
+        "u7.sector-area-radians"
+      ],
+      "keyFormulas": [
+        "A = (theta/360)*pi*r^2"
+      ],
+      "commonErrors": [
+        "linear units on area",
+        "using circumference formula"
+      ]
+    },
+    {
+      "id": "u5.classify-quadrilaterals",
+      "name": "Classify quadrilaterals",
+      "description": "Name quadrilaterals precisely using definitions, properties and coordinate slopes and distances.",
+      "lessonIds": [
+        "u5-d6-classifying-quadrilaterals",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "u1.linear-forms",
+        "f.radicals"
+      ],
+      "related": [
+        "u5.parallelogram-properties"
+      ],
+      "keyFormulas": [
+        "slope and distance formulas"
+      ],
+      "commonErrors": [
+        "square not a rectangle",
+        "relying on appearance"
+      ]
+    },
+    {
+      "id": "u5.parallelogram-properties",
+      "name": "Parallelogram properties",
+      "description": "Use opposite sides/angles congruent, consecutive angles supplementary, diagonals bisecting to solve for lengths and angles.",
+      "lessonIds": [
+        "u5-d7-properties-of-parallelograms",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "f.solve-linear",
+        "u1.systems-substitution"
+      ],
+      "related": [
+        "u5.classify-quadrilaterals"
+      ],
+      "keyFormulas": [
+        "A + B = 180",
+        "AE = EC"
+      ],
+      "commonErrors": [
+        "equal consecutive angles",
+        "diagonal pieces mismatch"
+      ]
+    },
+    {
+      "id": "u5.parallelogram-proofs",
+      "name": "Parallelogram proofs",
+      "description": "Write triangle-congruence proofs of parallelogram theorems and use converse tests to show a quadrilateral is a parallelogram.",
+      "lessonIds": [
+        "u5-d8-parallelogram-proofs",
+        "u5-d10-review"
+      ],
+      "prerequisites": [
+        "u5.parallelogram-properties",
+        "u5.triangle-congruence-proofs"
+      ],
+      "related": [
+        "u5.classify-quadrilaterals"
+      ],
+      "keyFormulas": [
+        "ASA/AAS then CPCTC"
+      ],
+      "commonErrors": [
+        "circular reasoning",
+        "one pair of sides congruent is not enough"
+      ]
+    },
+    {
+      "id": "u5.density",
+      "name": "Density of volume and area",
+      "description": "Compute and rearrange density (mass/volume; population/area) and use it to compare substances.",
+      "lessonIds": [
+        "u5-d9-density"
+      ],
+      "prerequisites": [
+        "u4.prism-cylinder",
+        "f.fractions"
+      ],
+      "related": [
+        "u4.composite-solids"
+      ],
+      "keyFormulas": [
+        "D = M/V"
+      ],
+      "commonErrors": [
+        "dividing volume by mass",
+        "missing units"
+      ]
+    },
+    {
+      "id": "u5.triangle-congruence-proofs",
+      "name": "Triangle congruence, similarity and CPCTC proofs",
+      "description": "Name congruence theorems (SSS, SAS, ASA, AAS), similarity (AA, SAS~), and write two-column proofs ending with CPCTC.",
+      "lessonIds": [
+        "u5-d10-review",
+        "u5-d8-parallelogram-proofs"
+      ],
+      "prerequisites": [
+        "f.solve-linear"
+      ],
+      "related": [
+        "u5.parallelogram-proofs"
+      ],
+      "keyFormulas": [
+        "SSS, SAS, ASA, AAS",
+        "CPCTC"
+      ],
+      "commonErrors": [
+        "SSA as a theorem",
+        "using CPCTC before proving congruence"
+      ]
+    }
+  ],
+  "skillChanges": [
+    {
+      "change": "added u5.triangle-congruence-proofs",
+      "justification": "The Unit 5 Review Packet (problems 5-10) and Day 8 proofs depend on triangle congruence/similarity naming and CPCTC proofs that are reviewed (not taught as a numbered lesson) in this unit."
+    },
+    {
+      "change": "u5.tangent-properties retained but flagged as partially covered",
+      "justification": "The teacher uses tangent lines in angle and segment rules (Days 2-4) but never states radius-perpendicular-to-tangent or congruent tangent segments from an external point."
+    },
+    {
+      "change": "u5.arcs-chords scoped to arc classification and arc-sum arithmetic",
+      "justification": "The Day 2 slides define chord and arc, but there is no theorem on congruent chords/equidistant chords or perpendicular bisector of a chord in the materials read."
+    }
+  ],
+  "discrepancies": [
+    {
+      "location": "Day 2 Angles in Circles Notes key.pdf, page 1",
+      "issue": "Notes key writes 'minor arc (>180)' and 'major arc (<180)', the inequalities are reversed.",
+      "correction": "Minor arc is less than 180 degrees; major arc is greater than 180 degrees; a semicircle is exactly 180 degrees (as the Day 2 slides state).",
+      "severity": "error"
+    },
+    {
+      "location": "Day 3 Angles and Arcs.ppt (crude text extraction), inscribed/circumscribed slide",
+      "issue": "Sentence reads 'If a circle is drawn around a polygon, it is circumscribed about the circle', swapping the roles of the polygon and the circle.",
+      "correction": "The circle is circumscribed about the polygon (polygon inscribed in the circle); equivalently the polygon is circumscribed about a circle drawn inside it.",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 2 Chords and Arcs.ppt (crude text extraction), central vs inscribed slide",
+      "issue": "Text says the angle formed by joining 'the endpoints of a circle' to the center is a central angle.",
+      "correction": "Should read 'the endpoints of an arc'.",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 4 Segments in Cirlces Notes key.pdf, page 1 (secant-secant example 18(18+x) = 16(16+24))",
+      "issue": "Right side is expanded as 254 + 384 (written with '638'); 16*16 is 256 and the sum is 640.",
+      "correction": "324 + 18x = 256 + 384 = 640, so 18x = 316 and x = 17.5 repeating (the final answer written is correct).",
+      "severity": "typo"
+    },
+    {
+      "location": "Unit 5 Review Packet Key.pdf, page 2 (item 2c; item 2a unclear) and Hints",
+      "issue": "Item 2c (chord-chord, 72x^2 = 72) is boxed as x = -1, 1 with the negative left in; in 2a the -9 root of the tangent-secant quadratic is boxed with an unclear mark through it (it may be struck out). Item 2b (secant-secant) correctly strikes the -1. The hints file lists only x = 4, 1, 1 for 2a-2c.",
+      "correction": "A segment length cannot be negative: 2c is x = 1 only (and 2a is x = 4 only). The teacher models this rejection on Day 4 and in 2b.",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 6 Summary_Sheet_2007.pdf, page 2 summary chart",
+      "issue": "The chart lists Trapezoid and Isosceles Trapezoid diagonals as 'Never' perpendicular and Trapezoid as 'Never' bisecting angles, which is too strong: some trapezoids have perpendicular diagonals (and a diagonal can bisect an angle).",
+      "correction": "Use 'Sometimes' for perpendicular diagonals in trapezoids and isosceles trapezoids, or state that the entry refers to a typical example.",
+      "severity": "error"
+    },
+    {
+      "location": "Day 6 Summary_Sheet_2007.pdf, pages 1-2 (property comparison table)",
+      "issue": "Inconsistent with the Always/Sometimes/Never chart and with the square being a rhombus and a rectangle: the table says 'Rhombus: diagonals NOT congruent', 'Rectangle: diagonals perpendicular No', 'Rectangle equilateral No', 'Rhombus equiangular No', while the chart on the same page says Sometimes for those.",
+      "correction": "Rhombus diagonals are congruent only when the rhombus is a square; rectangle diagonals are perpendicular only when it is a square. State 'Sometimes (when it is a square)'.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 5 Classifying Quadrilaterals Notes.ppt (crude extraction) vs Test 5 Review answer 39-41",
+      "issue": "Trapezoid is defined with 'exactly one pair' of parallel sides, so a parallelogram is not a trapezoid in this course. The relationship diagram on the summary sheet draws the hierarchy but does not state this choice and many other courses use the inclusive definition (at least one pair).",
+      "correction": "Keep the exclusive definition for Unit 5 questions, but note that the Common Core standards do not require a single definition; the app should state the course's convention.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 1 Points of Concurrency Notes key.pdf, page 2 (Orthocenter 'Purpose')",
+      "issue": "Purpose is written as 'find the shortest distance from a triangle to the opposite side', which is not a property of the orthocenter; it is the length of the altitude from a vertex that is the shortest distance to the opposite side line.",
+      "correction": "The orthocenter is simply the intersection of the three altitude lines (the altitudes give vertex-to-opposite-side distances). The orthocenter has no equidistance property.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 1 Points of Concurrency Notes key.pdf, page 1 (circumcenter location, right triangle)",
+      "issue": "Says the circumcenter of a right triangle is 'on' the triangle without specifying where.",
+      "correction": "It lies at the midpoint of the hypotenuse (so the hypotenuse is a diameter of the circumscribed circle).",
+      "severity": "missing-qualification"
+    },
+    {
+      "location": "Day 1 Practice2.pdf, questions 8-9",
+      "issue": "'To inscribe a circle about a triangle' / 'circumscribe a circle about a triangle': the first phrase mixes inscribe with 'about'.",
+      "correction": "A circle is inscribed IN a triangle (incenter) and circumscribed ABOUT a triangle (circumcenter).",
+      "severity": "typo"
+    },
+    {
+      "location": "Day 6 Summary_Sheet_2007.pdf, page 2 summary chart (Kite row)",
+      "issue": "The chart lists kite diagonals as 'Never' congruent. A kite can have congruent diagonals (the diagonals are perpendicular, only one is bisected, and their lengths are independent).",
+      "correction": "Use 'Sometimes' for kite diagonals being congruent.",
+      "severity": "error"
+    },
+    {
+      "location": "Day 2 Angles in Circles Notes key.pdf, page 1 ('circumscribed angle')",
+      "issue": "Uses 'circumscribed angle' for the angle formed by two tangent lines; standard terminology is tangent-tangent angle (circumscribed refers to a polygon or circle). The formula (1/2)(major - minor) is correct.",
+      "correction": "Treat 'circumscribed angle' as the teacher's name for the tangent-tangent angle.",
+      "severity": "ambiguity"
+    },
+    {
+      "location": "Day 3 notes (key and slides), 'major - minor' wording for outside angles",
+      "issue": "The outside-angle rule is stated as major minus minor, but for two secants or a tangent and a secant the two intercepted arcs are generally both minor; the correct rule is far arc minus near arc (major/minor wording is only right for two tangents).",
+      "correction": "Use (1/2)(far intercepted arc - near intercepted arc).",
+      "severity": "ambiguity"
+    }
+  ],
+  "unitTest": {
+    "reviewResources": [
+      "Test 5 Review.pdf (do the odd problems)",
+      "Test 5 Review with answers.pdf",
+      "Unit 5 Review Packet.pdf",
+      "Unit 5 Review Packet Hints.pdf",
+      "Unit 5 Review Packet Key.pdf",
+      "U5D10 Review.mp4 (odd problems; not transcribed)"
+    ],
+    "topicsEmphasized": [
+      "Central and inscribed angles with algebraic arcs",
+      "Angles from chords, tangents and secants (inside vs outside vertex)",
+      "Chord-chord, secant-secant, tangent-secant segment lengths (reject negative roots)",
+      "Arc length and sector area, exact in terms of pi",
+      "Naming quadrilaterals (most specific vs all possible names)",
+      "Parallelogram algebra (diagonals, consecutive angles) and parallelogram proofs",
+      "Centroid 2:1 ratio with medians; naming points of concurrency and lines",
+      "Triangle congruence/similarity and CPCTC proofs (extra packet)"
+    ],
+    "notes": "The Kuta 'Test 5 Review' (49 problems) mirrors the unit test sections in order: arcs and central angles, arc length/sector area, angle theorems, segment lengths, quadrilateral names, parallelogram algebra, medians. Density (Day 9) and point-of-concurrency topics other than a centroid question (49) are not heavily sampled on the Kuta sheet. No unit test copy was available."
+  },
+  "coverageGaps": [
+    "Circle-segment and angle theorems are covered, but there is no formal proof of the inscribed angle theorem or the power-of-a-point theorems in the teacher's materials (supplemental).",
+    "Tangent properties as standalone theorems (radius perpendicular to tangent; two tangent segments from one external point are congruent) are not explicitly taught; only the tangent-secant/tangent-tangent angle and segment formulas appear (supplemental).",
+    "Chord theorems (congruent chords have congruent arcs; perpendicular bisector of a chord passes through the center; equidistant chords) are not in the materials read (supplemental).",
+    "Centroid coordinate formula (average of the vertex coordinates) and the equations of perpendicular bisectors/altitudes to find the circumcenter/orthocenter by algebra are only touched by an outside Pearson worksheet; no taught method (supplemental).",
+    "Euler line (circumcenter, centroid, orthocenter collinear) and incircle/circumcircle radius formulas are not covered (supplemental).",
+    "Arc length and sector area are taught in degrees only; radian versions are in Unit 7.",
+    "Parallelogram proofs cover opposite sides, diagonals and opposite angles; proofs for rectangle/rhombus diagonals and kite/trapezoid properties are not covered (supplemental).",
+    "Density is covered as mass/volume and population/area with science-style worksheets; no area-and-volume density of composite figures or density of 2D regions (e.g., mass per unit area) is developed beyond population density."
+  ]
+}

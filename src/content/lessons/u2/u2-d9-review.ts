@@ -1,0 +1,276 @@
+import type { LessonContent } from "@/lib/content/types";
+
+const r = String.raw;
+
+export const content: LessonContent = {
+  lessonId: "u2-d9-review",
+  objectives: [
+    "I can complete a mixed review of every unit skill: operations and naming, features and graphs, writing, conjugates, division and finding zeros.",
+    "I can choose the right tool when finding all zeros: GCF, cubes, a given zero with synthetic division, or the quadratic formula.",
+    "I can recognize errors in answer keys by checking against the rules.",
+  ],
+  intuition: r`Everything in this unit hangs on one object: the factored form $a(x-r_1)^{m_1}\cdots$. It gives you the degree and the ends, the zeros and the shape at each one, and, run backward, it is how you write a polynomial. Division and the special factoring patterns are just ways to reach the factored form when it isn't given. Review by asking which direction you are going: from factors to features, or from a polynomial back to factors.`,
+  vocabulary: [
+    { term: "Intercept form", definition: r`$a(x-r_1)^{m_1}\cdots$: the factored form that shows zeros and multiplicities.` },
+    { term: "Multiplicity", definition: r`The exponent on a factor. Odd 1 passes, even bounces, odd 3 or more curves.` },
+    { term: "Conjugate pair", definition: r`Zeros like $p\pm qi$ or $p\pm q\sqrt{s}$ that come together in a polynomial with real (rational) coefficients.` },
+    { term: "Synthetic division", definition: r`A shortcut for dividing by $x-c$; the last number is the remainder $f(c)$.` },
+  ],
+  formulaIds: [
+    "u2.degree-of-term",
+    "u2.end-behavior-rule",
+    "u2.intercept-form",
+    "u2.multiplicity-behavior",
+    "u2.solve-for-a",
+    "u2.complex-conjugate-pair",
+    "u2.radical-conjugate-pair",
+    "u2.division-algorithm",
+    "u2.synthetic-division-step",
+    "u2.factor-theorem",
+    "u2.sum-of-cubes",
+    "u2.difference-of-cubes",
+    "u2.complex-quadratic-formula",
+    "u2.fundamental-theorem",
+  ],
+  sections: [
+    {
+      id: "test-map",
+      title: "What the unit test covers",
+      body: r`The Day 9 packet has ten parts, and several say how many items to complete: 1. simplify and name (7 of 9), 2. end behavior, 3. zeros and what happens, 4. write polynomials (4 of 6), 5. graph and complete the table (3 of 4), 6. conjugate table, 7. write polynomials with conjugates, 8. long division (3 of 4), 9. synthetic division, 10. find all zeros (4 of 6). Pick the items where you are accurate rather than trying every one.`,
+      visual: {
+        kind: "polynomial-explorer",
+        props: { roots: [-4, 0, 3], multiplicities: [2, 1, 3], leading: 0.05 },
+        caption: r`Explore how $a$, degree and multiplicities shape the graph.`,
+      },
+    },
+    {
+      id: "recap-features-writing",
+      title: "Recap: features and writing",
+      body: r`**Features.** Degree is the sum of multiplicities. Sign of $a$ and parity of degree give the ends. Pass / bounce / curve from the multiplicity. y-intercept is $f(0)$. Intervals use x-values; range uses brackets only where the extreme is reached.
+
+**Writing.** Zero $r$ gives $(x-r)$. Add conjugates for $i$ and square-root zeros. Substitute one extra point into the factored form to get $a$. Distribute $a$ if you expand.`,
+    },
+    {
+      id: "recap-division-zeros",
+      title: "Recap: division and finding zeros",
+      body: r`**Division.** Long division for anything, with placeholders. Synthetic division for $x-c$ only; the last number is the remainder, and a zero remainder means $c$ is a zero.
+
+**Finding all zeros.** (1) Factor out the GCF. (2) Look for a pattern: sum or difference of cubes, difference of squares, grouping, quadratic form. (3) If a zero is given or found, divide it out. (4) Finish a quadratic by factoring or the quadratic formula. Check that you have as many zeros as the degree.`,
+      visual: {
+        kind: "diagram",
+        diagram: {
+          type: "table",
+          headers: ["Situation", "First move"],
+          rows: [
+            ["Common factor in every term", "Pull out the GCF"],
+            [r`Two perfect cubes, $a^3\pm b^3$`, "Cubes pattern, then quadratic formula"],
+            ["A zero is given or visible on a graph", "Synthetic division to a quadratic"],
+            ["No zero given, integer coefficients", "Rational Root Theorem to list candidates, then test"],
+            [r`Only $x^4$, $x^2$ and a constant`, "Treat $x^2$ as one variable (quadratic form)"],
+          ],
+        },
+      },
+    },
+    {
+      id: "key-warnings",
+      title: "Check the key: known errors",
+      body: r`This unit's review key and hints contain a few errors, so check against the rules. Item 1h actually simplifies to $-3$ (the cubic terms cancel). The conjugate table gives the cube root of 11 a 'conjugate' (it has none). Item 5b's y-intercept is listed as the zero $(-6,0)$. Items 5a and 5c also have a sign typo and rounded or missing interval endpoints. The corrections list at the bottom gives details.`,
+      callout: { tone: "warning", text: r`If your answer disagrees with a posted key, redo it with the rule before assuming you are wrong.` },
+    },
+  ],
+  examples: [
+    {
+      id: "ex-cancel-name",
+      title: "Simplify with cancellation, then name",
+      difficulty: 2,
+      problem: r`Simplify $(4x^4-7)-(-3x^2+2)-(4x^4+3x^2)$ and name the result.`,
+      steps: [
+        { text: "Distribute each minus sign over its whole polynomial.", math: r`4x^4-7+3x^2-2-4x^4-3x^2` },
+        { text: "Group like terms by degree.", math: r`(4x^4-4x^4)+(3x^2-3x^2)+(-7-2)` },
+        { text: "Both the quartic and quadratic terms cancel, leaving a constant.", math: r`-9` },
+      ],
+      answer: r`$-9$, a constant monomial.`,
+    },
+    {
+      id: "ex-features-factored",
+      title: "Features of a high-degree factored polynomial",
+      difficulty: 3,
+      problem: r`For $g(x)=-\tfrac34\,x\,(x-1)^4(x+5)^3$, give the degree, end behavior, and what happens at each zero.`,
+      steps: [
+        { text: "The factor $x$ is $(x-0)^1$. Add multiplicities.", math: r`1+4+3=8` },
+        { text: "Even degree and $a=-\tfrac34<0$: both ends down.", math: r`x\to\pm\infty,\ y\to-\infty` },
+        { text: "Zero $0$ has multiplicity 1: pass. Zero $1$ has multiplicity 4: bounce. Zero $-5$ has multiplicity 3: curve.", math: r`(0,0)\ \text{pass},\ (1,0)^4\ \text{bounce},\ (-5,0)^3\ \text{curve}` },
+      ],
+      answer: r`8th degree; both ends down; passes at $0$, bounces at $1$, curves at $-5$.`,
+    },
+    {
+      id: "ex-write-conjugate",
+      title: "Writing with a conjugate and a point",
+      difficulty: 3,
+      problem: r`Write a cubic with real coefficients that has zeros $-2$ and $3i$ and passes through $(1,-10)$.`,
+      steps: [
+        { text: "Include the conjugate $-3i$. The pair multiplies to $x^2+9$.", math: r`f(x)=a(x+2)(x^2+9)` },
+        { text: "Substitute $(1,-10)$ into the factored form.", math: r`-10=a(3)(10)=30a` },
+        { text: "Solve for $a$.", math: r`a=-\tfrac13` },
+        { text: "Expand $(x+2)(x^2+9)=x^3+2x^2+9x+18$ and distribute $a$.", math: r`f(x)=-\tfrac13x^3-\tfrac23x^2-3x-6` },
+      ],
+      answer: r`$f(x)=-\tfrac13(x+2)(x^2+9)=-\tfrac13x^3-\tfrac23x^2-3x-6$.`,
+    },
+    {
+      id: "ex-division-remainder",
+      title: "Division and the factor test",
+      difficulty: 4,
+      problem: r`Use synthetic division to divide $x^4-5x+10$ by $x-2$. Is $x-2$ a factor?`,
+      steps: [
+        { text: "Insert placeholders for the missing $x^3$ and $x^2$ terms. $c=2$.", math: r`1,\ 0,\ 0,\ -5,\ 10` },
+        { text: "Bring down and repeat: multiply by $2$, add.", math: r`1;\ \ 0+2=2;\ \ 0+4=4;\ \ -5+8=3;\ \ 10+6=16` },
+        { text: "The bottom row is $1,\ 2,\ 4,\ 3,\ 16$: quotient $x^3+2x^2+4x+3$, remainder $16$.", math: r`x^3+2x^2+4x+3+\dfrac{16}{x-2}` },
+        { text: "The remainder is not $0$, so $x-2$ is not a factor and $2$ is not a zero. (Check: $f(2)=16-10+10=16$.)", math: r`f(2)=16` },
+      ],
+      answer: r`$x^3+2x^2+4x+3+\dfrac{16}{x-2}$. Not a factor.`,
+    },
+    {
+      id: "ex-find-all-zeros",
+      title: "Finding all zeros of a quartic",
+      difficulty: 5,
+      problem: r`Find all zeros of $f(x)=x^4-x^3+2x^2-4x-8$. A calculator graph shows x-intercepts at $x=-1$ and $x=2$.`,
+      steps: [
+        { text: "Divide synthetically by $x-2$ ($c=2$).", math: r`1;\ \ -1+2=1;\ \ 2+2=4;\ \ -4+8=4;\ \ -8+8=0` },
+        { text: "The quotient is $x^3+x^2+4x+4$. Divide that by $x+1$ ($c=-1$).", math: r`1;\ \ 1-1=0;\ \ 4+0=4;\ \ 4-4=0` },
+        { text: "The remaining quadratic is $x^2+4$.", math: r`f(x)=(x-2)(x+1)(x^2+4)` },
+        { text: "Solve $x^2+4=0$.", math: r`x=\pm2i` },
+        { text: "Count four zeros, matching the degree.", math: r`x=2,\ -1,\ 2i,\ -2i` },
+      ],
+      answer: r`$x=2,\ -1,\ 2i,\ -2i$.`,
+    },
+  ],
+  checkpoints: [
+    { id: "cp-name", afterSection: "recap-features-writing", question: { templateId: "u2.poly-classify.name-it", difficulty: 3 } },
+    { id: "cp-end", afterSection: "recap-features-writing", question: { templateId: "u2.end-behavior.select-all", difficulty: 3 } },
+    { id: "cp-write", afterSection: "recap-features-writing", question: { templateId: "u2.complex-conjugates.write-polynomial", difficulty: 3 } },
+    {
+      id: "cp-count-zeros",
+      afterSection: "recap-division-zeros",
+      question: {
+        prompt: r`A quartic with real coefficients has the zeros $1$ and $3i$. What are the other two zeros if $1$ is a double zero?`,
+        answer: { kind: "set", values: [1, { re: 0, im: -3 }], exact: ["1", "-3*i"], display: "1,\\ -3i" },
+        answerDisplay: r`1,\ -3i`,
+        hints: [r`Count: a quartic has 4 zeros. You are given $1$ (twice) and $3i$.`, r`A non-real zero brings its conjugate.`],
+        solution: [
+          { text: "A zero of $1$ with multiplicity 2 accounts for two zeros; $3i$ is the third.", math: r`1,\ 1,\ 3i` },
+          { text: "Real coefficients require the conjugate of $3i$, which is $-3i$. So the missing zeros are $1$ (the repeat) and $-3i$.", math: r`1,\ -3i` },
+        ],
+        inputHint: "Separate zeros with commas, like 1, -3*i.",
+      },
+    },
+    { id: "cp-long", afterSection: "recap-division-zeros", question: { templateId: "u2.long-division.by-polynomial", difficulty: 3 } },
+    { id: "cp-zeros", afterSection: "recap-division-zeros", question: { templateId: "u2.find-all-zeros.given-zero", difficulty: 4 } },
+  ],
+  misconceptions: [
+    {
+      mistake: r`Forgetting the 0 placeholder in division (for example $x^3-19x-30$ divided by $x-5$ with coefficients $1,\ -19,\ -30$).`,
+      why: r`The missing $x^2$ term shifts every coefficient into the wrong place.`,
+      fix: r`Write $1,\ 0,\ -19,\ -30$ before dividing.`,
+      id: "concept-misread",
+    },
+    {
+      mistake: r`Treating a cube root as having a conjugate, or giving imaginary zeros a pass or bounce.`,
+      why: r`The pairing rule is for square roots and non-real numbers, and non-real zeros are not x-intercepts.`,
+      fix: r`Pair $\sqrt{s}$ with $-\sqrt{s}$ and $p+qi$ with $p-qi$ only; never draw an imaginary zero.`,
+      id: "multiplicity-behavior",
+    },
+    {
+      mistake: r`Stopping at the real zero of a cube, or listing a double zero once.`,
+      why: r`The count of zeros must equal the degree.`,
+      fix: r`After finding zeros, count them with multiplicity and compare to the degree.`,
+      id: "missed-solution",
+    },
+    {
+      mistake: r`Giving the range of an even-degree polynomial with both ends up as $[0,\infty)$ because its zeros are at $y=0$, when the graph actually dips below the x-axis.`,
+      why: r`The range stops at the lowest (or highest) point of the graph, not at the zeros: a local minimum below the axis lowers the range.`,
+      fix: r`Find the absolute extreme with a calculator and use a bracket only at that y-value.`,
+      id: "interval-notation",
+    },
+    {
+      mistake: r`Spending time on every item of a 'complete 4 of 6' section.`,
+      why: r`Extra items earn no extra credit and cost time and accuracy on the others.`,
+      fix: r`Do the ones you are most sure of first and stop at the required number.`,
+    },
+  ],
+  practice: {
+    templateIds: [
+      "u2.poly-operations.add-subtract",
+      "u2.poly-operations.multiply",
+      "u2.poly-classify.name-it",
+      "u2.end-behavior.statements",
+      "u2.zeros-multiplicity.list-zeros",
+      "u2.zeros-multiplicity.degree-and-intercepts",
+      "u2.poly-graph.match-graph",
+      "u2.poly-extrema-intervals.range-from-graph",
+      "u2.write-from-roots.standard-form",
+      "u2.solve-for-a.from-point",
+      "u2.build-from-graph.intercept-form",
+      "u2.complex-conjugates.write-polynomial",
+      "u2.complex-conjugates.name-conjugate",
+      "u2.long-division.by-polynomial",
+      "u2.long-division.non-monic",
+      "u2.synthetic-division.divide",
+      "u2.remainder-factor-theorem.remainder",
+      "u2.special-factoring.squares-cubes",
+      "u2.find-all-zeros.cubes",
+      "u2.find-all-zeros.given-zero",
+      "u2.find-all-zeros.quartic-quadratic-form",
+      "u2.complex-solutions.solve-quadratic",
+      "u2.rational-root-theorem.find-zeros",
+    ],
+  },
+  mastery: {
+    templateIds: [
+      "u2.poly-operations.multiply",
+      "u2.poly-classify.name-it",
+      "u2.end-behavior.statements",
+      "u2.zeros-multiplicity.behavior-match",
+      "u2.write-from-roots.standard-form",
+      "u2.complex-conjugates.write-polynomial",
+      "u2.long-division.by-polynomial",
+      "u2.synthetic-division.divide",
+      "u2.find-all-zeros.cubes",
+      "u2.find-all-zeros.given-zero",
+    ],
+    count: 5,
+    difficulties: [2, 3, 4],
+  },
+  teacherNotes: r`The 'Unit 3 Review Packet: Polynomials' (old numbering; this is the Unit 2 review) has ten parts: 1. simplify, write in standard form and name nine expressions (complete 7 of 9); 2. an end-behavior table plus six items, including a factored quartic to 8th-degree polynomial with $a=\tfrac58$ and $-2x^5+5x^3+10$; 3. x-intercepts and what happens for six factored polynomials with multiplicities up to 8; 4. write six polynomials in standard form (four verbal, two from graphs; complete 4 of 6); 5. graph and complete the 12-row table for four polynomials (complete 3 of 4); 6. a conjugate table ($\sqrt2$, $i$, $-\sqrt5$, $-10i$, a cube root of 11, $4i+6$, $8-9i$); 7. write polynomials with conjugate roots (a cubic with $-5$ and $i$, $a=-\tfrac12$; a quartic with $0$, $1$, $\sqrt5$ through $(-2,-3)$); 8. long division of four polynomials (complete 3 of 4); 9. synthetic division of three polynomials, including a missing term and a zero remainder; 10. find all zeros of six polynomials (complete 4 of 6), such as $3x^3+9x^2+4x+12$, $x^3+27$, $x^4+125x$, $8x^3-343$, $4x^3-9x^2+6x-1$. In the key, red hints give the first zero for items 10a, 10e and 10f; the rest follows from synthetic division. Naming, end behavior and intervals follow the same conventions as Days 1 to 3. The unit test is on Day 10.`,
+  corrections: [
+    {
+      source: "Day 9 Review Packet Key.pdf, p. 1, item 1h (and Day 9 Review Packet hints.pdf, p. 1)",
+      issue: r`$(3x^5-9)-(-2x^3-6)-(2x^3+3x^5)$ is keyed as $-4x^3-3$, a 'cubic binomial'.`,
+      correction: r`$3x^5-9+2x^3+6-2x^3-3x^5=-3$. The $x^3$ terms cancel, so the result is a constant monomial.`,
+    },
+    {
+      source: "Day 9 Review Packet Key.pdf, p. 5, item 6 (conjugate table)",
+      issue: r`The cube root of 11 is given a 'conjugate root' $-\sqrt[3]{11}$.`,
+      correction: r`Radical conjugates apply to square roots. $\sqrt[3]{11}$ is real, and $x^3-11$ has the real zero $\sqrt[3]{11}$ plus two complex zeros $\sqrt[3]{11}\bigl(-\tfrac12\pm\tfrac{\sqrt3}{2}i\bigr)$.`,
+    },
+    {
+      source: "Day 9 Review Packet Key.pdf, p. 3, item 5b (y-intercept row)",
+      issue: r`The y-intercept of $a(x)=\tfrac1{75}(x-3)^3(x+6)^2$ is entered as $(-6,0)$.`,
+      correction: r`The y-intercept is $(0,f(0))=\left(0,\tfrac{(-27)(36)}{75}\right)=(0,-12.96)$. $(-6,0)$ is the bounce zero.`,
+    },
+    {
+      source: "Day 9 Review Packet Key.pdf, p. 3, item 5a (local min row)",
+      issue: r`The local min is listed as $(-1,5.7)$.`,
+      correction: r`The local minimum is $(-1,-5.7)$ (approximately $-5.69$). The graph label on the same page has the negative sign.`,
+    },
+    {
+      source: "Day 9 Review Packet Key.pdf, p. 4, item 5c",
+      issue: r`The local max is listed as $(-1.5,7.04)$ and $(0.5,0.2)$ with rounded x-values, and several interval endpoints are blank ('[ , inf)', '[0.5, ]').`,
+      correction: r`The turning points are at $x=\tfrac{-5\pm\sqrt{105}}{10}$: approximately local maxes $(-1.525,7.04)$ and $(0.525,0.16)$, and local mins $(0,0)$ and $(1,0)$. Increasing: $(-\infty,-1.525]\cup[0,0.525]\cup[1,\infty)$; decreasing: $[-1.525,0]\cup[0.525,1]$.`,
+    },
+    {
+      source: "Unit 2 lesson files (all)",
+      issue: r`The teacher's file names, headers and left sidebar still say 'Unit 3', and file day numbers drift from the page titles (for example 'Day 7 Building Polynomials' sits on the Day 5 page).`,
+      correction: r`This platform uses the unit page order: Unit 2 Polynomials, Days 1 to 9, with the Quiz Review between Days 4 and 5. Everything labelled 'Unit 3' in these files is this unit.`,
+    },
+  ],
+};
