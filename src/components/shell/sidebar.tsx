@@ -21,10 +21,10 @@ function Brand() {
   const Icon = BRAND_ICON;
   return (
     <Link href="/" className="flex h-8 items-center gap-2 rounded-md px-1.5 text-fg" aria-label="NC Math 3 Mastery, overview">
-      <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-accent text-accent-fg">
-        <Icon className="size-3.5" aria-hidden />
+      <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-accent text-accent-fg">
+        <Icon className="size-4" aria-hidden />
       </span>
-      <span className="truncate text-[14px] font-semibold tracking-tight">NC Math 3 Mastery</span>
+      <span className="truncate text-[15px] font-black tracking-tight text-accent-text">NC Math 3 Mastery</span>
     </Link>
   );
 }
@@ -45,12 +45,14 @@ function NavList({ pathname, collapsed, onNavigate }: { pathname: string; collap
               aria-current={active ? "page" : undefined}
               aria-label={collapsed ? (badge ? `${item.label}, ${badge} open` : item.label) : undefined}
               className={cn(
-                "relative flex h-8 items-center gap-2.5 rounded-md px-2 text-[13.5px] font-medium transition-colors",
+                "relative flex h-9 items-center gap-3 rounded-md px-2.5 text-[14.5px] font-bold transition-colors",
                 collapsed && "justify-center px-0",
-                active ? "bg-accent-soft text-accent-text" : "text-fg-2 hover:bg-surface-2 hover:text-fg",
+                active
+                  ? "bg-accent-soft text-accent-text before:absolute before:inset-y-1.5 before:left-0 before:w-[3px] before:rounded-full before:bg-accent"
+                  : "text-fg-2 hover:bg-surface-2 hover:text-fg",
               )}
             >
-              <Icon className="size-4 shrink-0" aria-hidden />
+              <Icon className="size-[18px] shrink-0" aria-hidden />
               {!collapsed && <span className="min-w-0 flex-1 truncate">{item.label}</span>}
               {badge > 0 && !collapsed && (
                 <span className="rounded-full bg-surface-3 px-1.5 text-[11px] font-semibold tabular-nums leading-[18px] text-fg-2">

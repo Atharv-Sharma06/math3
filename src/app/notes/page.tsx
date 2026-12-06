@@ -24,7 +24,7 @@ export default function NotesIndexPage() {
   return (
     <div className="mx-auto w-full max-w-[1120px] px-4 pb-24 pt-10 sm:px-8 sm:pt-16">
       <section className="max-w-[44rem]">
-        <h1 className="font-serif text-[2.6rem] font-medium leading-[1.04] tracking-[-0.02em] text-fg sm:text-[3.6rem]">
+        <h1 className="text-[2.6rem] font-black leading-[1.06] tracking-[-0.02em] text-fg sm:text-[3.6rem]">
           Math 3 notes, starting from zero
         </h1>
         <p className="mt-5 max-w-[38rem] text-[17px] leading-relaxed text-fg-2">
@@ -47,7 +47,7 @@ export default function NotesIndexPage() {
       </section>
 
       <section aria-labelledby="how-h" className="mt-20 border-t border-border pt-12">
-        <h2 id="how-h" className="font-serif text-[2rem] font-medium leading-tight tracking-[-0.01em] text-fg">
+        <h2 id="how-h" className="text-[1.8rem] font-bold leading-tight tracking-[-0.01em] text-fg">
           Notes built to be understood, not memorized
         </h2>
         <ol className="mt-8 border-t border-border">
@@ -63,7 +63,7 @@ export default function NotesIndexPage() {
 
       <section id="units" aria-labelledby="units-h" className="mt-20 scroll-mt-16">
         <div className="flex items-baseline justify-between gap-4">
-          <h2 id="units-h" className="font-serif text-[2rem] font-medium leading-tight tracking-[-0.01em] text-fg">
+          <h2 id="units-h" className="text-[1.8rem] font-bold leading-tight tracking-[-0.01em] text-fg">
             Topics
           </h2>
           <span className="font-mono text-[12px] text-muted">{total} topics</span>

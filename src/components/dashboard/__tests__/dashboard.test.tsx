@@ -2,7 +2,7 @@
 import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { Dashboard } from "../dashboard";
-import { computeStreak, dailyBuckets } from "../derive";
+import { dailyBuckets } from "../derive";
 import { useStudy } from "@/lib/store/store";
 import { emptyState } from "@/lib/store/types";
 import { att, resetIds } from "@/lib/mastery/testkit";
@@ -75,7 +75,7 @@ describe("dashboard", () => {
 });
 
 describe("derive", () => {
-  it("buckets and streak", () => {
+  it("buckets answers by day", () => {
     const now = new Date(2026, 10, 30, 12).getTime();
     const day = 86_400_000;
     const s = emptyState(now);
@@ -85,7 +85,5 @@ describe("derive", () => {
     expect(b[29]!.questions).toBe(1);
     expect(b[28]!.accuracy).toBe(0);
     expect(b[0]!.accuracy).toBeNull();
-    expect(computeStreak(s, now)).toEqual({ days: 2, activeToday: true });
-    expect(computeStreak(emptyState(now), now).days).toBe(0);
   });
 });

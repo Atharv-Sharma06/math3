@@ -28,6 +28,7 @@ The app can also be installed to the home screen.
 | **Overview** (`/`) | What to study next: recommendations, today's plan, course and unit mastery, weakest concepts, mistake patterns, flashcards due, accuracy history, upcoming exams with readiness. All numbers come from your own activity. |
 | **Curriculum** (`/curriculum`) | All 8 units and 64 lessons in the teacher's order with status (Not started → Mastered), search and filters. |
 | **Notes from scratch** (`/notes`) | 82 notes pages, one for every topic, written for someone starting from zero: 1–3 videos from The Organic Chemistry Tutor (170 in all, each checked to play), every key word defined, every equation read in plain words with each symbol explained, worked examples, "try it" checks, a summary review table and a printable copy. 18 "Math from zero" topics (numbers through statistics) come before Unit 1, and every lesson opens with a "Start here" video and a link to its notes. |
+| **Achievements** (`/achievements`) | Points, a streak flame, 48 badges (12 kinds in bronze, silver, gold and platinum) and four skill levels with their own icons: Attempted, Familiar, Proficient, Mastered. Everything is worked out from what you actually did, so nothing can be claimed or faked. The streak and points show in the top bar, new badges pop up, and the levels appear beside every skill in the curriculum and in practice. |
 | **Lessons** (`/learn/<id>`) | Objectives, an intuitive explanation, vocabulary, step-by-step sections with interactive visuals, 3+ worked examples revealed one step at a time, checkpoints, common mistakes, practice, a mastery check, and links to the teacher's materials. Focus mode included. |
 | **Practice** (`/practice`) | Unlimited questions from ~360 templates across every skill and five difficulty levels, keyboard-first (Enter, H, S, N), adaptive difficulty, hints, full solutions, a contextual tutor and **Fix my weaknesses** mode. |
 | **Exams** (`/exams`) | Unit tests, midterm (Units 1–3), final (configurable; defaults to all 8 units), NC Math 3 EOC-style practice (50 items, domain-weighted), custom exams; timer, navigator, flags, results by unit/skill, time analysis and targeted retakes. |
@@ -82,17 +83,17 @@ npm run notes:index  # rebuild src/content/notes/index.ts after adding a notes f
 npm run notes:videos # re-check every notes video on YouTube (needs network)
 ```
 
-Current status: TypeScript clean, ESLint 0 errors / 0 warnings, **2,235 Vitest tests
-passing** (77 files), **81 Playwright tests passing** across desktop, tablet and mobile,
+Current status: TypeScript clean, ESLint 0 errors / 0 warnings, **2,273 Vitest tests
+passing** (79 files), **90 Playwright tests passing** across desktop, tablet and mobile,
 including the offline flow (3 are skipped by design: the keyboard-shortcut test on mobile,
 and the offline test on tablet and mobile because it runs once, on desktop). The production build prerenders
-205 pages. App updates with a saved offline copy were also tested across two real
+206 pages. App updates with a saved offline copy were also tested across two real
 deploys (see [Offline mode](#offline-mode)).
 
 Content at a glance: 8 units, 64 lessons (316 worked examples, 332 checkpoints),
 124 skills, **368 question templates** across 16 answer formats and 5 difficulty levels
 (365 with an independent `verify()`), 194 formulas, 339 built-in flashcards, 35
-interactive tools, and 82 notes pages.
+interactive tools, 82 notes pages, and 48 badges.
 
 - **Notes.** Every notes page is checked for valid LaTeX, unique section ids, enough
   key words, worked examples and "try it" checks, a full summary table, an explained

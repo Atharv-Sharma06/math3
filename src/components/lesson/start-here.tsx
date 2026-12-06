@@ -16,10 +16,10 @@ export interface LessonNotesLink {
 export function StartHere({ notes }: { notes: LessonNotesLink }) {
   const { video } = notes;
   return (
-    <section aria-labelledby="l-start-h" className="no-print mt-6 overflow-hidden rounded-lg border border-border bg-surface sm:flex">
+    <section aria-labelledby="l-start-h" className="no-print mt-6 overflow-hidden rounded-lg border border-border bg-surface shadow-card sm:flex">
       {video && <VideoPlayer video={video} className="shrink-0 sm:w-[300px]" />}
       <div className="flex min-w-0 flex-col justify-center gap-2 px-4 py-3.5">
-        <h2 id="l-start-h" className="text-[13px] font-medium text-accent-text">
+        <h2 id="l-start-h" className="text-[13px] font-black uppercase tracking-[0.06em] text-accent-text">
           New to this topic? Start here
         </h2>
         <p className="text-[15px] leading-snug text-fg">
@@ -30,8 +30,8 @@ export function StartHere({ notes }: { notes: LessonNotesLink }) {
             {video.title} · {VIDEO_CHANNEL} · {formatDuration(video.seconds)}
           </p>
         )}
-        <div>
-          <Button asChild variant="secondary" size="md">
+        <div className="min-w-0">
+          <Button asChild variant="primary" size="md" className="h-auto min-h-9.5 max-w-full whitespace-normal py-1.5 text-left">
             <Link href={noteHref(notes.noteId)}>
               Read the notes from scratch <ArrowRight />
             </Link>

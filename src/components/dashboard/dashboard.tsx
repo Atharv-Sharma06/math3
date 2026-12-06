@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { ArrowRight, Check, CalendarPlus, Flame, Plus, X } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { StreakCard } from "@/components/gamify/streak-card";
 import { EmptyState, SectionHeader } from "@/components/ui/panel";
 import { UNITS } from "@/lib/curriculum";
 import { cardCounts } from "@/lib/flashcards";
@@ -18,13 +19,13 @@ import {
   recommendNext,
   startOfDay,
 } from "@/lib/mastery";
+import { useGamification } from "@/lib/gamify/use-gamification";
 import { useStudy } from "@/lib/store/store";
 import { useMasteries, useNow } from "@/lib/store/hooks";
 import { cn, dayKey, formatDuration, pct, relativeDay } from "@/lib/utils";
 import { AccuracyChart } from "./accuracy-chart";
 import {
   EXAM_KIND_LABELS,
-  computeStreak,
   dailyBuckets,
   hasAnyActivity,
   recentFeed,
@@ -107,6 +108,7 @@ function DashboardLoaded() {
       ) : (
         <div className="grid items-start gap-x-10 gap-y-8 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div className="min-w-0 space-y-8">
+            <StreakCard />
             <UpNext recs={recs} />
             <TodayPlan />
             <UnitMasteryList />
@@ -149,22 +151,22 @@ function FirstRun({ onAddExam }: { onAddExam: () => void }) {
   ];
   return (
     <section aria-labelledby="welcome-h" className="max-w-2xl">
-      <h2 id="welcome-h" className="text-[15px] font-semibold text-fg">
+      <h2 id="welcome-h" className="text-[20px] font-bold text-fg">
         Your progress will appear here
       </h2>
-      <p className="mt-1 text-sm text-muted">
+      <p className="mt-1 text-[15px] text-muted">
         Everything on this page is computed from the questions you answer and the lessons you open. There is nothing to
         show yet, so pick a way to begin.
       </p>
-      <ul className="mt-5 divide-y divide-border rounded-lg border border-border bg-surface">
+      <ul className="mt-5 divide-y divide-border overflow-hidden rounded-lg border border-border bg-surface shadow-card">
         {options.map((o) => (
           <li key={o.href}>
-            <Link href={o.href} className="group flex items-center justify-between gap-4 px-4 py-3.5 hover:bg-surface-2">
+            <Link href={o.href} className="group flex items-center justify-between gap-4 px-5 py-4 hover:bg-accent-soft">
               <span className="min-w-0">
-                <span className="block text-sm font-medium text-fg">{o.title}</span>
-                <span className="block text-[13px] text-muted">{o.body}</span>
+                <span className="block text-[16px] font-bold text-accent-text group-hover:underline">{o.title}</span>
+                <span className="block text-[14px] text-muted">{o.body}</span>
               </span>
-              <ArrowRight className="size-4 shrink-0 text-faint group-hover:text-fg" />
+              <ArrowRight className="size-5 shrink-0 text-accent" />
             </Link>
           </li>
         ))}
@@ -172,13 +174,13 @@ function FirstRun({ onAddExam }: { onAddExam: () => void }) {
           <button
             type="button"
             onClick={onAddExam}
-            className="group flex w-full items-center justify-between gap-4 px-4 py-3.5 text-left hover:bg-surface-2"
+            className="group flex w-full items-center justify-between gap-4 px-5 py-4 text-left hover:bg-accent-soft"
           >
             <span className="min-w-0">
-              <span className="block text-sm font-medium text-fg">Set an exam date</span>
-              <span className="block text-[13px] text-muted">Get a countdown, and have recommendations and the planner focus on what the exam covers.</span>
+              <span className="block text-[16px] font-bold text-accent-text group-hover:underline">Set an exam date</span>
+              <span className="block text-[14px] text-muted">Get a countdown, and have recommendations and the planner focus on what the exam covers.</span>
             </span>
-            <CalendarPlus className="size-4 shrink-0 text-faint group-hover:text-fg" />
+            <CalendarPlus className="size-5 shrink-0 text-accent" />
           </button>
         </li>
       </ul>
@@ -460,7 +462,7 @@ function Stats() {
   const state = useStudy();
   const now = useNow();
   const week = useMemo(() => weekStats(state, now), [state, now]);
-  const streak = useMemo(() => computeStreak(state, now), [state, now]);
+  const { streak } = useGamification();
   const total = state.attempts.length;
   const cells: { label: string; value: string; sub: string; icon?: boolean }[] = [
     { label: "Questions answered", value: String(total), sub: `${week.questions} this week` },
@@ -472,9 +474,9 @@ function Stats() {
     { label: "Study time this week", value: week.timeMs > 0 ? formatDuration(week.timeMs) : "None yet", sub: `${week.activeDays} active ${week.activeDays === 1 ? "day" : "days"}` },
     {
       label: "Streak",
-      value: `${streak.days} ${streak.days === 1 ? "day" : "days"}`,
-      sub: streak.activeToday ? "Active today" : streak.days > 0 ? "Study today to keep it" : "Study today to start one",
-      icon: streak.days > 0,
+      value: `${streak.current} ${streak.current === 1 ? "day" : "days"}`,
+      sub: streak.todayDone ? "Active today" : streak.current > 0 ? "Study today to keep it" : "Study today to start one",
+      icon: streak.current > 0,
     },
   ];
   return (
@@ -484,7 +486,7 @@ function Stats() {
           <div key={c.label} className="bg-surface p-3.5">
             <dt className="text-[12px] text-muted">{c.label}</dt>
             <dd className="mt-1 flex items-center gap-1 text-lg font-semibold leading-tight tabular-nums text-fg">
-              {c.icon && <Flame className="size-4 text-warning" aria-hidden />}
+              {c.icon && <Flame className="size-4 text-flame" aria-hidden />}
               {c.value}
             </dd>
             <dd className="mt-0.5 text-[12px] tabular-nums text-muted">{c.sub}</dd>

@@ -16,8 +16,8 @@ export const STATUS_META: Record<LessonStatus, { label: string; Icon: LucideIcon
 export function StatusLabel({ status, className, glyphOnly }: { status: LessonStatus; className?: string; glyphOnly?: boolean }) {
   const m = STATUS_META[status];
   return (
-    <span className={cn("inline-flex items-center gap-1.5 text-[13px] font-medium", m.className, className)}>
-      <m.Icon className="size-3.5 shrink-0" aria-hidden />
+    <span className={cn("inline-flex items-center gap-1.5 text-[13px] font-bold", m.className, className)}>
+      <m.Icon className="size-4 shrink-0" aria-hidden />
       <span className={glyphOnly ? "sr-only" : undefined}>{m.label}</span>
     </span>
   );

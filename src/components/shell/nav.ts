@@ -11,6 +11,7 @@ import {
   NotebookPen,
   PencilLine,
   Settings,
+  Trophy,
   FlaskConical,
   type LucideIcon,
 } from "lucide-react";
@@ -32,6 +33,7 @@ export const NAV_ITEMS: readonly NavItem[] = [
   { id: "notes", label: "Notes", href: "/notes", icon: BookText, chord: "r" },
   { id: "practice", label: "Practice", href: "/practice", icon: PencilLine, chord: "p" },
   { id: "exams", label: "Exams", href: "/exams", icon: ClipboardCheck, chord: "e", alsoActiveFor: ["/diagnostic"] },
+  { id: "achievements", label: "Achievements", href: "/achievements", icon: Trophy, chord: "a" },
   { id: "flashcards", label: "Flashcards", href: "/flashcards", icon: Layers, chord: "f" },
   { id: "formulas", label: "Formula Library", href: "/formulas", icon: LibraryBig, chord: "l" },
   { id: "map", label: "Knowledge Map", href: "/map", icon: Network, chord: "k" },

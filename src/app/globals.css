@@ -9,85 +9,102 @@
  * mastery state — never decoration.
  */
 :root {
-  --bg: #fbfbfc;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #f5f5f7;
-  --surface-3: #eeeef1;
-  --border: #e4e4e8;
-  --border-strong: #d2d2d9;
-  --fg: #18181b;
-  --fg-2: #3f3f46;
-  --muted: #6b6b76;
-  --faint: #9a9aa5;
+  --surface-2: #f7f8fa;
+  --surface-3: #e9ebee;
+  --border: #dbdcdf;
+  --border-strong: #b9bcc2;
+  --fg: #21242c;
+  --fg-2: #3b3e45;
+  --muted: #5f6368;
+  --faint: #8d9096;
 
-  --accent: #4c5bf5;
-  --accent-hover: #3b49e0;
+  --accent: #1865f2;
+  --accent-hover: #1b50b3;
   --accent-fg: #ffffff;
-  --accent-soft: #eef0ff;
-  --accent-soft-2: #dfe3ff;
-  --accent-text: #3340d8;
+  --accent-soft: #e8f0fe;
+  --accent-soft-2: #cfdffc;
+  --accent-text: #1b50b3;
 
-  --success: #16865c;
-  --success-soft: #e6f6ef;
-  --danger: #d23f3f;
-  --danger-soft: #fdecec;
-  --warning: #b7790b;
-  --warning-soft: #fdf4e3;
+  --success: #07802e;
+  --success-soft: #e3f5e9;
+  --danger: #d92916;
+  --danger-soft: #fdecea;
+  --warning: #8a5a00;
+  --warning-soft: #fff3d1;
 
-  /* Mastery scale (knowledge map, skill bars) */
-  --m-mastered: #4c5bf5;
-  --m-proficient: #7f8af8;
-  --m-developing: #b9c0fb;
-  --m-weak: #e5484d;
-  --m-untested: #d2d2d9;
+  /* Mastery scale (knowledge map, skill bars): deeper blue = more mastered */
+  --m-mastered: #1b50b3;
+  --m-proficient: #1865f2;
+  --m-developing: #8fb4fa;
+  --m-weak: #d92916;
+  --m-untested: #dbdcdf;
 
-  --plot-grid: #ececf0;
-  --plot-axis: #a1a1aa;
-  --plot-curve: #4c5bf5;
-  --plot-curve-2: #18181b;
+  /* Game-style accents: streak flame, gold, and the four medal tiers */
+  --flame: #f26a1b;
+  --gold: #e8a100;
+  --tier-bronze: #b8732c;
+  --tier-silver: #8791a3;
+  --tier-gold: #e8a100;
+  --tier-platinum: #1f9d97;
 
-  --shadow-pop: 0 12px 32px -8px rgb(24 24 27 / 0.18), 0 2px 6px rgb(24 24 27 / 0.06);
+  --plot-grid: #e9ebee;
+  --plot-axis: #8d9096;
+  --plot-curve: #1865f2;
+  --plot-curve-2: #21242c;
+
+  --shadow-pop: 0 12px 32px -8px rgb(33 36 44 / 0.2), 0 2px 6px rgb(33 36 44 / 0.08);
+  --shadow-card: 0 1px 2px rgb(33 36 44 / 0.06), 0 1px 3px rgb(33 36 44 / 0.04);
   --ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
 }
 
 .dark {
-  --bg: #121318;
-  --surface: #17181d;
-  --surface-2: #1d1e24;
-  --surface-3: #25262d;
-  --border: #2a2b33;
-  --border-strong: #3a3b45;
-  --fg: #ededf0;
-  --fg-2: #c9c9d1;
-  --muted: #9090a0;
-  --faint: #62626e;
+  --bg: #10141f;
+  --surface: #161b29;
+  --surface-2: #1c2233;
+  --surface-3: #2a3248;
+  --border: #2b3248;
+  --border-strong: #404a68;
+  --fg: #f0f2f7;
+  --fg-2: #cfd4e0;
+  --muted: #9aa2b6;
+  --faint: #6b7390;
 
-  --accent: #7380ff;
-  --accent-hover: #8a95ff;
-  --accent-fg: #0d0e14;
-  --accent-soft: #1f2240;
-  --accent-soft-2: #2a2f5c;
-  --accent-text: #a5adff;
+  --accent: #6c9bff;
+  --accent-hover: #8fb4fa;
+  --accent-fg: #0b1020;
+  --accent-soft: #1a2748;
+  --accent-soft-2: #233463;
+  --accent-text: #9fbfff;
 
-  --success: #3fbf8a;
-  --success-soft: #13291f;
-  --danger: #f2685f;
-  --danger-soft: #331b1c;
-  --warning: #e1a73a;
-  --warning-soft: #2e2413;
+  --success: #4cc779;
+  --success-soft: #12281c;
+  --danger: #ff7a6b;
+  --danger-soft: #331a1a;
+  --warning: #ffc14d;
+  --warning-soft: #2e2410;
 
-  --m-mastered: #7380ff;
-  --m-proficient: #5560c9;
-  --m-developing: #353b80;
-  --m-weak: #f2685f;
-  --m-untested: #3a3b45;
+  --m-mastered: #9fbfff;
+  --m-proficient: #6c9bff;
+  --m-developing: #34508f;
+  --m-weak: #ff7a6b;
+  --m-untested: #2b3248;
 
-  --plot-grid: #22232a;
-  --plot-axis: #5a5a66;
-  --plot-curve: #8a95ff;
-  --plot-curve-2: #ededf0;
+  --flame: #ff8a3d;
+  --gold: #ffc14d;
+  --tier-bronze: #d98f4a;
+  --tier-silver: #b4bccb;
+  --tier-gold: #ffc14d;
+  --tier-platinum: #3fc7c0;
+
+  --plot-grid: #232a3f;
+  --plot-axis: #5d6685;
+  --plot-curve: #8fb4fa;
+  --plot-curve-2: #f0f2f7;
 
   --shadow-pop: 0 16px 40px -8px rgb(0 0 0 / 0.6), 0 2px 8px rgb(0 0 0 / 0.4);
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.4);
 }
 
 @theme inline {
@@ -118,16 +135,23 @@
   --color-m-developing: var(--m-developing);
   --color-m-weak: var(--m-weak);
   --color-m-untested: var(--m-untested);
+  --color-flame: var(--flame);
+  --color-gold: var(--gold);
+  --color-tier-bronze: var(--tier-bronze);
+  --color-tier-silver: var(--tier-silver);
+  --color-tier-gold: var(--tier-gold);
+  --color-tier-platinum: var(--tier-platinum);
 
   --font-sans: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-prose), ui-serif, Georgia, serif;
+  --font-serif: var(--font-ui), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-code), ui-monospace, "SF Mono", monospace;
 
-  --radius-sm: 5px;
-  --radius-md: 7px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
   --radius-lg: 10px;
 
   --shadow-pop: var(--shadow-pop);
+  --shadow-card: var(--shadow-card);
 
   /* Type scale (1.2 minor third around a 15px UI base) */
   --text-2xs: 0.6875rem;
@@ -146,11 +170,10 @@
     background: var(--bg);
     color: var(--fg);
     font-family: var(--font-sans);
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    font-feature-settings: "cv11", "ss01";
   }
   ::selection {
     background: var(--accent-soft-2);
@@ -171,7 +194,8 @@
   h2,
   h3,
   h4 {
-    letter-spacing: -0.012em;
+    font-weight: 700;
+    letter-spacing: -0.01em;
     text-wrap: balance;
   }
   p {
@@ -374,6 +398,21 @@ math-field:focus-within {
 .reduce-motion *::after {
   animation-duration: 0.001ms !important;
   transition-duration: 0.001ms !important;
+}
+
+/* Badge pop-ups slide up a little (reduced-motion users get none: see the rule above) */
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.toast-in {
+  animation: toast-in 220ms ease-out;
 }
 
 /* Thin scrollbars inside panels */

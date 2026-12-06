@@ -5,7 +5,7 @@
  * mistake notebook and post-exam review. Exams use QuestionPrompt +
  * AnswerInput directly (no feedback until submission).
  */
-import { AlertTriangle, ArrowRight, Check, ChevronDown, Lightbulb, ListOrdered, RotateCcw, X } from "lucide-react";
+import { AlertTriangle, ArrowRight, Check, ChevronDown, Lightbulb, ListOrdered, RotateCcw, Star, X } from "lucide-react";
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { Question, QuestionBody, Response, SolutionStep, ValidationResult } from "@/lib/questions/types";
 import { gradeResponse } from "@/lib/questions/validate/validate";
@@ -16,6 +16,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Kbd } from "@/components/ui/kbd";
 import { Diagram } from "@/components/viz/diagram/diagram";
+import { attemptPoints } from "@/lib/gamify/points";
 import { useStudy } from "@/lib/store/store";
 import { cn } from "@/lib/utils";
 import { AnswerInput, emptyResponse, hasResponse, serializeResponse } from "./answer-input";
@@ -112,14 +113,21 @@ export function SolutionSteps({ steps, initial = 1, answerDisplay }: { steps: So
   );
 }
 
-export function FeedbackBanner({ result, answerDisplay, showAnswer }: { result: ValidationResult; answerDisplay: string; showAnswer: boolean }) {
+export function FeedbackBanner({ result, answerDisplay, showAnswer, points }: { result: ValidationResult; answerDisplay: string; showAnswer: boolean; points?: number }) {
   const mis = result.misconception ? MISCONCEPTIONS[result.misconception] : undefined;
   if (result.correct) {
     return (
       <div role="status" className="flex items-start gap-2.5 rounded-md border border-success/40 bg-success-soft px-3 py-2.5">
         <Check className="mt-0.5 size-4 shrink-0 text-success" aria-hidden />
         <div className="text-[14px]">
-          <p className="font-medium text-success">Correct</p>
+          <p className="font-bold text-success">
+            Correct
+            {points !== undefined && points > 0 && (
+              <span className="ml-2 inline-flex items-center gap-1 rounded-full bg-gold/15 px-2 py-0.5 align-middle text-[12px] font-bold tabular-nums text-fg">
+                <Star className="size-3 fill-gold text-gold" aria-hidden />+{points} points
+              </span>
+            )}
+          </p>
           {result.interpreted && (
             <p className="mt-0.5 text-muted">
               Your answer: <Tex>{result.interpreted}</Tex>
@@ -335,7 +343,14 @@ function QuestionCardInner({
         )}
       </div>
 
-      {result && <FeedbackBanner result={result} answerDisplay={q.answerDisplay} showAnswer={finished && !result.correct} />}
+      {result && (
+        <FeedbackBanner
+          result={result}
+          answerDisplay={q.answerDisplay}
+          showAnswer={finished && !result.correct}
+          points={result.correct && q.difficulty && !assessment ? attemptPoints({ difficulty: q.difficulty, correct: true, score: 1, hintsUsed, revealed }) : undefined}
+        />
+      )}
 
       <div className="flex flex-wrap items-center gap-2">
         {!finished && (

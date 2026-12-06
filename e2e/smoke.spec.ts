@@ -13,6 +13,7 @@ const ROUTES = [
   "/learn/u7-d2-unit-circle",
   "/practice",
   "/exams",
+  "/achievements",
   "/diagnostic",
   "/flashcards",
   "/formulas",

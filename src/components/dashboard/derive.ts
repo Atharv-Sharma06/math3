@@ -43,29 +43,6 @@ export function dailyBuckets(attempts: readonly Attempt[], now: number, days = 3
   return out;
 }
 
-/** Days (local keys) on which the student did anything: answered, studied, or reviewed cards. */
-export function activeDayKeys(state: StudyState): Set<string> {
-  const keys = new Set<string>();
-  for (const a of state.attempts) keys.add(dayKey(a.ts));
-  for (const [k, ms] of Object.entries(state.activity)) if (ms > 0) keys.add(k);
-  for (const r of state.reviewLog) keys.add(dayKey(r.ts));
-  return keys;
-}
-
-/** Consecutive active days. Today not yet active does not break a streak that reaches yesterday. */
-export function computeStreak(state: StudyState, now: number): { days: number; activeToday: boolean } {
-  const keys = activeDayKeys(state);
-  const today = startOfDay(now);
-  const activeToday = keys.has(dayKey(today));
-  let cursor = activeToday ? today : addDays(today, -1);
-  let days = 0;
-  while (keys.has(dayKey(cursor))) {
-    days++;
-    cursor = addDays(cursor, -1);
-  }
-  return { days, activeToday };
-}
-
 export interface WeekStats {
   questions: number;
   correct: number;

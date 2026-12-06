@@ -72,11 +72,12 @@ test("core screens, practice and progress work offline; unsaved pages fall back;
 
   // ---- Back online: download the whole course ----------------------------
   await context.setOffline(false);
-  // The offline page reloads itself when the connection returns; let that finish
-  // first, or it can interrupt the next navigation.
-  await expect(page.getByRole("heading", { name: /isn't saved for offline use yet/i })).toBeHidden({ timeout: 15_000 });
-  await page.waitForLoadState("networkidle");
-  await page.goto("/settings");
+  // The offline page may reload itself when the connection returns, which can
+  // interrupt this navigation; if so, try again.
+  await expect(async () => {
+    await page.goto("/settings");
+    await expect(page.getByRole("button", { name: /^download$/i })).toBeVisible({ timeout: 5_000 });
+  }).toPass({ timeout: 30_000 });
   await page.getByRole("button", { name: /^download$/i }).click();
   await expect(page.getByText(/the whole course is saved on this device/i)).toBeVisible({ timeout: 180_000 });
 

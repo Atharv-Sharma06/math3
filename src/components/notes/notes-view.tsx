@@ -97,7 +97,7 @@ export function NotesView({ note, existingIds, hasLesson }: { note: TopicNotes; 
             </ol>
           </nav>
 
-          <h1 id="note-title" className="font-serif text-[2.5rem] font-medium leading-[1.06] tracking-[-0.015em] text-fg sm:text-[3.1rem]">
+          <h1 id="note-title" className="text-[2.4rem] font-black leading-[1.08] tracking-[-0.02em] text-fg sm:text-[3rem]">
             {note.title}
           </h1>
           <div className="mt-3 text-[18px] leading-snug text-muted">
@@ -241,7 +241,7 @@ export function NotesView({ note, existingIds, hasLesson }: { note: TopicNotes; 
 function NoteSectionShell({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
   return (
     <section id={id} aria-labelledby={noteAnchors.heading(id)} className="mt-14 scroll-mt-20">
-      <h2 id={noteAnchors.heading(id)} className="mb-6 border-b border-border pb-3 font-serif text-[1.9rem] font-medium leading-tight tracking-[-0.01em] text-fg">
+      <h2 id={noteAnchors.heading(id)} className="mb-6 border-b border-border pb-3 text-[1.75rem] font-bold leading-tight tracking-[-0.01em] text-fg">
         <MathText inline>{title}</MathText>
       </h2>
       {children}

@@ -1,11 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Instrument_Sans, JetBrains_Mono, Newsreader } from "next/font/google";
+import { JetBrains_Mono, Lato } from "next/font/google";
 import "./globals.css";
 import { Providers } from "@/components/shell/providers";
 import { AppShell } from "@/components/shell/app-shell";
 
-const ui = Instrument_Sans({ subsets: ["latin"], variable: "--font-ui", display: "swap" });
-const prose = Newsreader({ subsets: ["latin"], variable: "--font-prose", display: "swap", style: ["normal", "italic"] });
+// One friendly sans for everything, like Khan Academy: Lato, with bold weights for headings and buttons.
+const ui = Lato({ subsets: ["latin"], weight: ["400", "700", "900"], style: ["normal", "italic"], variable: "--font-ui", display: "swap" });
 const code = JetBrains_Mono({ subsets: ["latin"], variable: "--font-code", display: "swap" });
 
 export const metadata: Metadata = {
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#fbfbfc" },
-    { media: "(prefers-color-scheme: dark)", color: "#121318" },
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#10141f" },
   ],
   width: "device-width",
   initialScale: 1,
@@ -28,7 +28,7 @@ const themeScript = `(function(){try{var t=localStorage.getItem('m3-theme')||'sy
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${ui.variable} ${prose.variable} ${code.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${ui.variable} ${code.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>

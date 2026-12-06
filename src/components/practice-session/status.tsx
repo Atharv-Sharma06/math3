@@ -1,23 +1,15 @@
-import { cn } from "@/lib/utils";
+import { LevelIcon } from "@/components/gamify/level-icon";
+import { LEVEL_META, levelOf } from "@/lib/gamify";
 import type { SkillStatus } from "@/lib/mastery";
-import { STATUS_LABEL } from "./config";
+import { cn } from "@/lib/utils";
 
-const DOT: Record<SkillStatus, string> = {
-  untested: "bg-m-untested",
-  insufficient: "bg-m-untested",
-  weak: "bg-m-weak",
-  developing: "bg-m-developing",
-  proficient: "bg-m-proficient",
-  mastered: "bg-m-mastered",
-  "review-due": "bg-warning",
-};
-
-/** Mastery status: a colored dot plus its label (color is never the only signal). */
+/** A skill's level: its icon plus its name (color is never the only signal). */
 export function StatusChip({ status, className }: { status: SkillStatus; className?: string }) {
+  const level = levelOf(status);
   return (
-    <span className={cn("inline-flex items-center gap-1.5 text-[12px] font-medium text-fg-2", className)}>
-      <span className={cn("size-2 rounded-full", DOT[status])} aria-hidden />
-      {STATUS_LABEL[status]}
+    <span className={cn("inline-flex items-center gap-1.5 text-[12px] font-bold text-fg-2", className)}>
+      <LevelIcon level={level} size={16} />
+      {LEVEL_META[level].label}
     </span>
   );
 }

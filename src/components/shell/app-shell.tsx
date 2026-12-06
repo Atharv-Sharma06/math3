@@ -1,5 +1,8 @@
 "use client";
 
+import { BadgeWatcher } from "@/components/gamify/badge-watcher";
+import { ProgressChips } from "@/components/gamify/progress-chips";
+import { Toaster } from "@/components/gamify/toaster";
 import { OfflineIndicator } from "@/components/offline/offline-ui";
 import { Menu, Search } from "lucide-react";
 import { usePathname } from "next/navigation";
@@ -114,6 +117,7 @@ function Shell({ children }: { children: ReactNode }) {
             </Button>
             <span className="text-[14px] font-semibold tracking-tight text-fg md:hidden">NC Math 3 Mastery</span>
             <div className="ml-auto flex items-center gap-1.5">
+              <ProgressChips />
               <OfflineIndicator />
               <button
                 type="button"
@@ -149,6 +153,8 @@ function Shell({ children }: { children: ReactNode }) {
         </Suspense>
       )}
       <ShortcutsDialog open={shortcutsOpen} onOpenChange={setShortcutsOpen} />
+      <BadgeWatcher />
+      <Toaster />
       <style>{`@keyframes shell-load{0%{transform:translateX(-100%)}100%{transform:translateX(300%)}}.shell-load{animation:shell-load 1.2s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.shell-load{animation:none;width:100%;opacity:.35}}.reduce-motion .shell-load{animation:none;width:100%;opacity:.35}`}</style>
     </div>
   );

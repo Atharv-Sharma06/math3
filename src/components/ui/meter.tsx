@@ -27,7 +27,7 @@ export function Meter({
       aria-valuemax={100}
       aria-valuenow={Math.round(v * 100)}
       aria-label={label}
-      className={cn("h-1.5 w-full overflow-hidden rounded-full bg-surface-3", className)}
+      className={cn("h-2.5 w-full overflow-hidden rounded-full bg-surface-3", className)}
     >
       <div className={cn("h-full rounded-full transition-[width] duration-500", color)} style={{ width: `${v * 100}%` }} />
     </div>

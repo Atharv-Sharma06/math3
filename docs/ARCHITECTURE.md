@@ -119,6 +119,28 @@ the right.
   never ships the other notes. Lesson pages receive only the main video and the note
   id for their "Start here" box.
 
+## Points, streaks, badges and levels
+
+`lib/gamify` is a game layer over the study history. It stores **nothing of its own**: points,
+streaks, badges and levels are all computed from `attempts`, `lessons`, `reviewLog`, `mistakes`,
+`exams` and `activity`, so the saved-data format did not change and old progress already counts.
+
+- **Levels** (`levels.ts`) map the existing mastery status to Not started, Attempted (weak or not
+  enough data), Familiar (developing), Proficient, Mastered, and Needs review (mastered or
+  proficient but overdue). The mastery model itself is untouched.
+- **Points** (`points.ts`) are a pure function of the history. A correct answer on your own earns
+  10 to 18 by difficulty, half with a hint, nothing after viewing the solution; lessons,
+  flashcards, fixed mistakes and exams add smaller amounts. The practice feedback uses the same
+  `attemptPoints`, so what you see is what is counted.
+- **Streaks** (`streak.ts`) count consecutive local days with any activity. Today is not required,
+  so a streak stays alive until a whole day is missed. Day arithmetic is DST-safe.
+- **Badges** (`badges.ts`) are 12 families of 4 tiers. Every goal uses a total that can only go up
+  (correct answers, best run, longest streak, lessons finished…), so a badge is never lost when
+  the history changes.
+- **Pop-ups.** `BadgeWatcher` compares the earned badges with a list kept in `localStorage`
+  (`m3-badges-seen`). The first time it runs it records what is already earned without announcing
+  it. This is the only thing the game layer saves, and the app works the same if it can't.
+
 ## Offline support
 
 `public/sw.js` (registered as `/sw.js?build=<id>` in production only):

@@ -3,6 +3,7 @@
 import { Bookmark, ChevronDown, ExternalLink, Search, X } from "lucide-react";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import { LevelIcon } from "@/components/gamify/level-icon";
 import { PageHeader } from "@/components/shell/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,7 @@ import { Meter } from "@/components/ui/meter";
 import { EmptyState } from "@/components/ui/panel";
 import { COURSE_SOURCES, UNITS, getSkill, lessonsForUnit, UNIT_IDS } from "@/lib/curriculum";
 import type { Lesson, LessonKind, Unit, UnitId } from "@/lib/curriculum";
+import { LEVEL_META, skillLevel, type MasteryLevel } from "@/lib/gamify";
 import { lessonStatus, unitMastery, type LessonStatus } from "@/lib/mastery";
 import { useMasteries } from "@/lib/store/hooks";
 import { useStudy } from "@/lib/store/store";
@@ -355,8 +357,8 @@ function UnitSection({
   const um = hydrated ? unitMastery(unit.id, masteries) : null;
   const panelId = `${unit.id}-lessons`;
   return (
-    <section id={unit.id} aria-labelledby={`${unit.id}-title`} className="scroll-mt-20 rounded-lg border border-border bg-surface">
-      <div className="flex flex-wrap items-start gap-x-4 gap-y-3 px-4 py-3.5">
+    <section id={unit.id} aria-labelledby={`${unit.id}-title`} className="scroll-mt-20 overflow-hidden rounded-lg border border-border bg-surface shadow-card">
+      <div className="flex flex-wrap items-start gap-x-4 gap-y-3 border-l-[6px] border-l-accent px-4 py-4">
         <button
           type="button"
           onClick={onToggle}
@@ -366,20 +368,20 @@ function UnitSection({
         >
           <ChevronDown className={cn("mt-1 size-4 shrink-0 text-muted transition-transform", !open && "-rotate-90")} aria-hidden />
           <span className="min-w-0">
-            <span className="block text-[12px] font-medium text-muted">Unit {unit.number}</span>
-            <span id={`${unit.id}-title`} className="block text-[17px] font-semibold leading-snug tracking-tight text-fg">
+            <span className="block text-[12px] font-black uppercase tracking-[0.08em] text-accent-text">Unit {unit.number}</span>
+            <span id={`${unit.id}-title`} className="block text-[21px] font-bold leading-snug tracking-tight text-fg">
               {unit.title}
             </span>
-            <span className="mt-0.5 block text-[13px] leading-relaxed text-muted">{unit.description}</span>
+            <span className="mt-0.5 block text-[14px] leading-relaxed text-muted">{unit.description}</span>
           </span>
         </button>
         <div className="flex w-full items-center gap-x-5 gap-y-2 pl-6.5 sm:w-auto sm:pl-0">
           <div className="w-32" aria-live="polite">
             {um ? (
               <>
-                <div className="mb-1 flex items-baseline justify-between text-[12px] text-muted">
-                  <span>Mastery</span>
-                  <span className="tabular-nums text-fg-2">{pct(um.estimate)}</span>
+                <div className="mb-1 flex items-baseline justify-between text-[12.5px] font-bold text-muted">
+                  <span>Unit mastery</span>
+                  <span className="tabular-nums text-fg">{pct(um.estimate)}</span>
                 </div>
                 <Meter value={um.estimate} label={`Unit ${unit.number} mastery`} />
                 <p className="mt-1 text-[12px] tabular-nums text-muted">
@@ -397,7 +399,7 @@ function UnitSection({
           <div className="flex flex-col items-start gap-1">
             <Link
               href={`/exams?preset=unit-${unit.id}`}
-              className="inline-flex h-7 items-center rounded-md border border-border px-2.5 pointer-coarse:h-9 text-[13px] font-medium text-fg hover:border-border-strong hover:bg-surface-2"
+              className="inline-flex h-8 items-center rounded-md border border-border-strong px-3 pointer-coarse:h-9 text-[13.5px] font-bold text-accent-text hover:border-accent hover:bg-accent-soft"
             >
               Unit test
             </Link>
@@ -415,6 +417,7 @@ function UnitSection({
               key={l.id}
               lesson={l}
               status={hydrated ? statuses[l.id] : undefined}
+              masteries={hydrated ? masteries : undefined}
               bookmarked={bookmarkSet.has(l.id)}
               onBookmark={() => onBookmark(l.id)}
             />
@@ -425,14 +428,26 @@ function UnitSection({
   );
 }
 
+/** A skill's level as an icon, with its name for screen readers. */
+function SkillLevelMark({ level }: { level: MasteryLevel }) {
+  return (
+    <>
+      <LevelIcon level={level} size={14} />
+      <span className="sr-only">{LEVEL_META[level].label}: </span>
+    </>
+  );
+}
+
 function LessonRow({
   lesson,
   status,
+  masteries,
   bookmarked,
   onBookmark,
 }: {
   lesson: Lesson;
   status: LessonStatus | undefined;
+  masteries: ReturnType<typeof useMasteries> | undefined;
   bookmarked: boolean;
   onBookmark: () => void;
 }) {
@@ -442,7 +457,7 @@ function LessonRow({
       <span className="col-span-2 text-[13px] tabular-nums text-muted sm:col-span-1 sm:pt-0.5">{lesson.day}</span>
       <div className="min-w-0">
         <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <Link href={`/learn/${lesson.id}`} className="-my-2 inline-block py-2 text-[15px] font-medium leading-snug text-fg underline-offset-2 hover:text-accent-text hover:underline">
+          <Link href={`/learn/${lesson.id}`} className="-my-2 inline-block py-2 text-[16px] font-bold leading-snug text-accent-text underline-offset-2 hover:underline">
             {lesson.title}
           </Link>
           {lesson.kind !== "lesson" && <Badge tone="outline">{KIND_LABEL[lesson.kind]}</Badge>}
@@ -451,7 +466,8 @@ function LessonRow({
           <ul className="mt-1.5 flex flex-wrap gap-1" aria-label="Skills">
             {skills.map((s) => (
               <li key={s.id}>
-                <Badge tone="neutral" className="font-normal">
+                <Badge tone="neutral" className="gap-1.5 font-normal">
+                  {masteries && <SkillLevelMark level={skillLevel(masteries, s.id)} />}
                   {s.name}
                 </Badge>
               </li>
